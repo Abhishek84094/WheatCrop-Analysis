@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Nunito Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Nunito Sans", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F9F6EE;
+    background-image:
+      radial-gradient(circle at 12% 0%, rgba(212, 148, 36, 0.12), transparent 36%),
+      radial-gradient(circle at 88% 4%, rgba(45, 106, 62, 0.11), transparent 40%);
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}

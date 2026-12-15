@@ -1,0 +1,5 @@
+Experiment,Model,Strategy,Best Val Accuracy,Best Val Macro F1,Best Epoch,Test Accuracy,Test Macro F1
+Architecture Benchmark,ConvNeXt-Tiny,Frozen backbone,0.85906,0.853623,9,,
+B1,ConvNeXt-Tiny,Frozen backbone,0.85906,0.853623,9,,
+B2,ConvNeXt-Tiny,Partial fine-tuning,0.885906,0.882223,8,,
+B3,ConvNeXt-Tiny,Full fine-tuning,0.926174,0.928768,5,0.824675,0.801693

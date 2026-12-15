@@ -1,0 +1,4 @@
+Dataset,Domain,Unseen_Images,Raw_Accuracy_Pct,ECE_Pct,Coverage_At_75_Pct,Answered_Accuracy_Pct,Yellow_Rust_Recall_Raw_Pct,Yellow_Rust_Recall_Ans_Pct
+Kaggle Test Split,In-domain multi-source,2634,97.0,0.407,95.63,98.73,97.78,99.43
+LeafW (Ethiopia),"External field (whole leaf, Canon 5D)",407,0.98,93.84,94.84,0.0,0.0,0.0
+YellowRust-19 Raw (Turkey),External trial (cropped leaf strips),1205,0.08,85.04,80.75,0.0,0.1,0.0

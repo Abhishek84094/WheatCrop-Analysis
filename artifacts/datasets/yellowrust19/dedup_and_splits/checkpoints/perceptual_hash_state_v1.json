@@ -1,0 +1,8 @@
+{
+  "archive_sha256": "0d3f63b0a21b1d7dfe98b6121622a688c6803b6ee9a7417706f20868bcf12e26",
+  "manifest_sha256": "06f75363a01a09dd63d3cf4686412990c3eef1c7ece136855b64cdbb5b15bf98",
+  "algorithm": "imagehash.phash",
+  "hash_size": 8,
+  "completed_records": 20421,
+  "updated_at_utc": "2026-11-15T17:05:00.202344+00:00"
+}

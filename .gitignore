@@ -1,0 +1,43 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node / React Build
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+*.log
+
+# Large Model Weights (>100 MB exceeds GitHub limit; host on Google Drive / Releases)
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Raw Image Datasets & Archives (>1.4 GB each)
+artifacts/datasets/**/*.zip
+artifacts/datasets/**/*.tar
+artifacts/datasets/**/*.tar.gz
+artifacts/datasets/ethiopia_wheat_leaf/wheat_leaf/
+artifacts/datasets/kaggle_wheat_plant_diseases/data/
+artifacts/datasets/yellowrust19/archive/
+artifacts/datasets/**/RAW/
+artifacts/datasets/**/PROCESSED/
+
+# Secrets & OS Metadata
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp

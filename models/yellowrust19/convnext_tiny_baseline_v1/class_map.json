@@ -1,0 +1,18 @@
+{
+  "class_to_idx": {
+    "Immune": 0,
+    "R": 1,
+    "MR": 2,
+    "MR-MS": 3,
+    "MS": 4,
+    "S": 5
+  },
+  "idx_to_class": {
+    "0": "Immune",
+    "1": "R",
+    "2": "MR",
+    "3": "MR-MS",
+    "4": "MS",
+    "5": "S"
+  }
+}

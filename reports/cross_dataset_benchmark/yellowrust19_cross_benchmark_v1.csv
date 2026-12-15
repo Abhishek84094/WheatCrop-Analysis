@@ -1,0 +1,1206 @@
+member_path,yr_stage,true_label,predicted_raw,max_confidence,answered,predicted_gated,correct_raw,prob_healthy,prob_yellow_rust,prob_septoria,prob_other_wheat_condition
+RAW/RAW/0/155.jpg,Immune,healthy,other_wheat_condition,0.9523,True,other_wheat_condition,False,0.0302,0.0047,0.0129,0.9523
+RAW/RAW/0/131.jpg,Immune,healthy,other_wheat_condition,0.7271,False,ABSTAIN,False,0.0677,0.0042,0.201,0.7271
+RAW/RAW/0/94.jpg,Immune,healthy,other_wheat_condition,0.8336,True,other_wheat_condition,False,0.0468,0.003,0.1166,0.8336
+RAW/RAW/0/47.jpg,Immune,healthy,other_wheat_condition,0.813,True,other_wheat_condition,False,0.0295,0.0358,0.1217,0.813
+RAW/RAW/0/216.jpg,Immune,healthy,other_wheat_condition,0.6546,False,ABSTAIN,False,0.1748,0.0082,0.1625,0.6546
+RAW/RAW/0/121.jpg,Immune,healthy,other_wheat_condition,0.8806,True,other_wheat_condition,False,0.0579,0.0101,0.0514,0.8806
+RAW/RAW/0/218 (3).jpg,Immune,healthy,other_wheat_condition,0.4765,False,ABSTAIN,False,0.0675,0.0071,0.4489,0.4765
+RAW/RAW/0/144 (2).jpg,Immune,healthy,other_wheat_condition,0.8052,True,other_wheat_condition,False,0.0945,0.0069,0.0935,0.8052
+RAW/RAW/0/194.jpg,Immune,healthy,other_wheat_condition,0.9471,True,other_wheat_condition,False,0.0178,0.0018,0.0333,0.9471
+RAW/RAW/0/567.jpg,Immune,healthy,other_wheat_condition,0.8083,True,other_wheat_condition,False,0.0184,0.0235,0.1498,0.8083
+RAW/RAW/0/214.jpg,Immune,healthy,other_wheat_condition,0.8768,True,other_wheat_condition,False,0.0806,0.0139,0.0287,0.8768
+RAW/RAW/0/251.jpg,Immune,healthy,other_wheat_condition,0.9375,True,other_wheat_condition,False,0.0289,0.0085,0.0251,0.9375
+RAW/RAW/0/271.jpg,Immune,healthy,other_wheat_condition,0.875,True,other_wheat_condition,False,0.0832,0.0049,0.0369,0.875
+RAW/RAW/0/905.jpg,Immune,healthy,other_wheat_condition,0.6148,False,ABSTAIN,False,0.1496,0.0108,0.2247,0.6148
+RAW/RAW/0/156.jpg,Immune,healthy,other_wheat_condition,0.8277,True,other_wheat_condition,False,0.0379,0.0331,0.1013,0.8277
+RAW/RAW/0/877.jpg,Immune,healthy,other_wheat_condition,0.8629,True,other_wheat_condition,False,0.047,0.0074,0.0827,0.8629
+RAW/RAW/0/43.jpg,Immune,healthy,other_wheat_condition,0.9703,True,other_wheat_condition,False,0.0155,0.0009,0.0133,0.9703
+RAW/RAW/0/164.jpg,Immune,healthy,other_wheat_condition,0.8741,True,other_wheat_condition,False,0.0517,0.0033,0.0708,0.8741
+RAW/RAW/0/1340.jpg,Immune,healthy,other_wheat_condition,0.9887,True,other_wheat_condition,False,0.0013,0.0007,0.0093,0.9887
+RAW/RAW/0/93.jpg,Immune,healthy,other_wheat_condition,0.6652,False,ABSTAIN,False,0.0707,0.0082,0.2559,0.6652
+RAW/RAW/0/114.jpg,Immune,healthy,other_wheat_condition,0.5366,False,ABSTAIN,False,0.0214,0.0261,0.4159,0.5366
+RAW/RAW/0/59.jpg,Immune,healthy,other_wheat_condition,0.7269,False,ABSTAIN,False,0.0422,0.002,0.2289,0.7269
+RAW/RAW/0/764.jpg,Immune,healthy,other_wheat_condition,0.6793,False,ABSTAIN,False,0.1264,0.0318,0.1625,0.6793
+RAW/RAW/0/163 (2).jpg,Immune,healthy,other_wheat_condition,0.8554,True,other_wheat_condition,False,0.0555,0.0026,0.0865,0.8554
+RAW/RAW/0/47 (2).jpg,Immune,healthy,other_wheat_condition,0.7433,False,ABSTAIN,False,0.053,0.0091,0.1947,0.7433
+RAW/RAW/0/880.jpg,Immune,healthy,other_wheat_condition,0.5135,False,ABSTAIN,False,0.2979,0.0028,0.1858,0.5135
+RAW/RAW/0/879.jpg,Immune,healthy,other_wheat_condition,0.9493,True,other_wheat_condition,False,0.0227,0.0011,0.0269,0.9493
+RAW/RAW/0/997.jpg,Immune,healthy,other_wheat_condition,0.9019,True,other_wheat_condition,False,0.0551,0.0058,0.0372,0.9019
+RAW/RAW/0/56.jpg,Immune,healthy,other_wheat_condition,0.8103,True,other_wheat_condition,False,0.0745,0.0041,0.1111,0.8103
+RAW/RAW/0/83.jpg,Immune,healthy,other_wheat_condition,0.6988,False,ABSTAIN,False,0.1412,0.0106,0.1494,0.6988
+RAW/RAW/0/116.jpg,Immune,healthy,other_wheat_condition,0.6927,False,ABSTAIN,False,0.1339,0.0061,0.1673,0.6927
+RAW/RAW/0/249.jpg,Immune,healthy,other_wheat_condition,0.8221,True,other_wheat_condition,False,0.0374,0.0372,0.1033,0.8221
+RAW/RAW/0/583.jpg,Immune,healthy,other_wheat_condition,0.8294,True,other_wheat_condition,False,0.0566,0.007,0.107,0.8294
+RAW/RAW/0/236 (2).jpg,Immune,healthy,other_wheat_condition,0.9372,True,other_wheat_condition,False,0.0402,0.0034,0.0192,0.9372
+RAW/RAW/0/42 (2).jpg,Immune,healthy,other_wheat_condition,0.9433,True,other_wheat_condition,False,0.025,0.0022,0.0296,0.9433
+RAW/RAW/0/731.jpg,Immune,healthy,other_wheat_condition,0.8493,True,other_wheat_condition,False,0.0153,0.0618,0.0736,0.8493
+RAW/RAW/0/243.jpg,Immune,healthy,other_wheat_condition,0.7965,True,other_wheat_condition,False,0.1021,0.0071,0.0944,0.7965
+RAW/RAW/0/878.jpg,Immune,healthy,other_wheat_condition,0.727,False,ABSTAIN,False,0.1392,0.0065,0.1273,0.727
+RAW/RAW/0/806.jpg,Immune,healthy,other_wheat_condition,0.9525,True,other_wheat_condition,False,0.0243,0.0011,0.0221,0.9525
+RAW/RAW/0/1285.jpg,Immune,healthy,other_wheat_condition,0.9258,True,other_wheat_condition,False,0.0469,0.0007,0.0266,0.9258
+RAW/RAW/0/130.jpg,Immune,healthy,other_wheat_condition,0.6947,False,ABSTAIN,False,0.1562,0.0136,0.1355,0.6947
+RAW/RAW/0/16.jpg,Immune,healthy,other_wheat_condition,0.764,True,other_wheat_condition,False,0.0889,0.0094,0.1377,0.764
+RAW/RAW/0/176.jpg,Immune,healthy,other_wheat_condition,0.8055,True,other_wheat_condition,False,0.1005,0.0184,0.0756,0.8055
+RAW/RAW/0/165.jpg,Immune,healthy,other_wheat_condition,0.6,False,ABSTAIN,False,0.04,0.0246,0.3354,0.6
+RAW/RAW/0/254.jpg,Immune,healthy,other_wheat_condition,0.6588,False,ABSTAIN,False,0.2088,0.0189,0.1135,0.6588
+RAW/RAW/0/33.jpg,Immune,healthy,other_wheat_condition,0.7343,False,ABSTAIN,False,0.0501,0.0091,0.2064,0.7343
+RAW/RAW/0/240.jpg,Immune,healthy,other_wheat_condition,0.599,False,ABSTAIN,False,0.1725,0.0133,0.2153,0.599
+RAW/RAW/0/905 (2).jpg,Immune,healthy,other_wheat_condition,0.6977,False,ABSTAIN,False,0.1789,0.0024,0.121,0.6977
+RAW/RAW/0/241.jpg,Immune,healthy,other_wheat_condition,0.6608,False,ABSTAIN,False,0.1297,0.0021,0.2074,0.6608
+RAW/RAW/0/23.jpg,Immune,healthy,other_wheat_condition,0.8191,True,other_wheat_condition,False,0.0637,0.0033,0.1139,0.8191
+RAW/RAW/0/219 (2).jpg,Immune,healthy,other_wheat_condition,0.8929,True,other_wheat_condition,False,0.057,0.0062,0.0439,0.8929
+RAW/RAW/0/1341.jpg,Immune,healthy,septoria,0.4563,False,ABSTAIN,False,0.1381,0.0143,0.4563,0.3912
+RAW/RAW/0/576.jpg,Immune,healthy,other_wheat_condition,0.926,True,other_wheat_condition,False,0.0427,0.0024,0.0289,0.926
+RAW/RAW/0/303 (2).jpg,Immune,healthy,other_wheat_condition,0.9746,True,other_wheat_condition,False,0.0151,0.0011,0.0091,0.9746
+RAW/RAW/0/108.jpg,Immune,healthy,other_wheat_condition,0.7872,True,other_wheat_condition,False,0.0842,0.0018,0.1268,0.7872
+RAW/RAW/0/44.jpg,Immune,healthy,other_wheat_condition,0.9425,True,other_wheat_condition,False,0.0344,0.0015,0.0216,0.9425
+RAW/RAW/0/1286.jpg,Immune,healthy,other_wheat_condition,0.9597,True,other_wheat_condition,False,0.0295,0.0023,0.0086,0.9597
+RAW/RAW/0/45 (2).jpg,Immune,healthy,other_wheat_condition,0.6344,False,ABSTAIN,False,0.1188,0.0214,0.2254,0.6344
+RAW/RAW/0/612.jpg,Immune,healthy,other_wheat_condition,0.9077,True,other_wheat_condition,False,0.0463,0.0032,0.0428,0.9077
+RAW/RAW/0/446.jpg,Immune,healthy,other_wheat_condition,0.9668,True,other_wheat_condition,False,0.0249,0.0014,0.0068,0.9668
+RAW/RAW/0/1397.jpg,Immune,healthy,other_wheat_condition,0.7542,True,other_wheat_condition,False,0.062,0.0231,0.1607,0.7542
+RAW/RAW/0/614.jpg,Immune,healthy,other_wheat_condition,0.6816,False,ABSTAIN,False,0.1356,0.0077,0.175,0.6816
+RAW/RAW/0/95.jpg,Immune,healthy,other_wheat_condition,0.8679,True,other_wheat_condition,False,0.0673,0.0035,0.0612,0.8679
+RAW/RAW/0/431.jpg,Immune,healthy,other_wheat_condition,0.7627,True,other_wheat_condition,False,0.18,0.007,0.0503,0.7627
+RAW/RAW/0/699.jpg,Immune,healthy,other_wheat_condition,0.7815,True,other_wheat_condition,False,0.073,0.0177,0.1278,0.7815
+RAW/RAW/0/838.jpg,Immune,healthy,other_wheat_condition,0.8806,True,other_wheat_condition,False,0.0584,0.0064,0.0545,0.8806
+RAW/RAW/0/148.jpg,Immune,healthy,other_wheat_condition,0.704,False,ABSTAIN,False,0.1266,0.0069,0.1625,0.704
+RAW/RAW/0/730.jpg,Immune,healthy,other_wheat_condition,0.6827,False,ABSTAIN,False,0.091,0.0071,0.2192,0.6827
+RAW/RAW/0/54.jpg,Immune,healthy,other_wheat_condition,0.741,False,ABSTAIN,False,0.1185,0.0142,0.1262,0.741
+RAW/RAW/0/53.jpg,Immune,healthy,other_wheat_condition,0.7436,False,ABSTAIN,False,0.1135,0.0093,0.1336,0.7436
+RAW/RAW/0/684.jpg,Immune,healthy,other_wheat_condition,0.7241,False,ABSTAIN,False,0.0459,0.0134,0.2165,0.7241
+RAW/RAW/0/427.jpg,Immune,healthy,other_wheat_condition,0.9076,True,other_wheat_condition,False,0.0089,0.0025,0.081,0.9076
+RAW/RAW/0/259.jpg,Immune,healthy,other_wheat_condition,0.7783,True,other_wheat_condition,False,0.116,0.0057,0.1,0.7783
+RAW/RAW/0/558.jpg,Immune,healthy,other_wheat_condition,0.8205,True,other_wheat_condition,False,0.0355,0.0205,0.1235,0.8205
+RAW/RAW/0/139 (2).jpg,Immune,healthy,other_wheat_condition,0.8556,True,other_wheat_condition,False,0.0126,0.0045,0.1272,0.8556
+RAW/RAW/0/132.jpg,Immune,healthy,other_wheat_condition,0.7198,False,ABSTAIN,False,0.0374,0.0251,0.2177,0.7198
+RAW/RAW/0/882.jpg,Immune,healthy,other_wheat_condition,0.9092,True,other_wheat_condition,False,0.0164,0.0062,0.0681,0.9092
+RAW/RAW/0/66.jpg,Immune,healthy,other_wheat_condition,0.8033,True,other_wheat_condition,False,0.114,0.0017,0.081,0.8033
+RAW/RAW/0/617.jpg,Immune,healthy,other_wheat_condition,0.8309,True,other_wheat_condition,False,0.0876,0.0043,0.0771,0.8309
+RAW/RAW/0/218.jpg,Immune,healthy,other_wheat_condition,0.6325,False,ABSTAIN,False,0.0708,0.006,0.2908,0.6325
+RAW/RAW/0/41.jpg,Immune,healthy,other_wheat_condition,0.852,True,other_wheat_condition,False,0.0294,0.0036,0.115,0.852
+RAW/RAW/0/50.jpg,Immune,healthy,other_wheat_condition,0.7758,True,other_wheat_condition,False,0.1694,0.0066,0.0482,0.7758
+RAW/RAW/0/17.jpg,Immune,healthy,other_wheat_condition,0.8875,True,other_wheat_condition,False,0.0536,0.01,0.0488,0.8875
+RAW/RAW/0/43 (2).jpg,Immune,healthy,other_wheat_condition,0.791,True,other_wheat_condition,False,0.1096,0.0028,0.0967,0.791
+RAW/RAW/0/82.jpg,Immune,healthy,other_wheat_condition,0.5946,False,ABSTAIN,False,0.0913,0.0073,0.3068,0.5946
+RAW/RAW/0/198.jpg,Immune,healthy,other_wheat_condition,0.8788,True,other_wheat_condition,False,0.041,0.0118,0.0684,0.8788
+RAW/RAW/0/63.jpg,Immune,healthy,other_wheat_condition,0.8052,True,other_wheat_condition,False,0.0452,0.0342,0.1154,0.8052
+RAW/RAW/0/693.jpg,Immune,healthy,other_wheat_condition,0.6934,False,ABSTAIN,False,0.1886,0.0029,0.1152,0.6934
+RAW/RAW/0/575.jpg,Immune,healthy,other_wheat_condition,0.822,True,other_wheat_condition,False,0.0464,0.0139,0.1177,0.822
+RAW/RAW/0/46.jpg,Immune,healthy,other_wheat_condition,0.8968,True,other_wheat_condition,False,0.0525,0.0057,0.045,0.8968
+RAW/RAW/0/713.jpg,Immune,healthy,other_wheat_condition,0.7239,False,ABSTAIN,False,0.093,0.0056,0.1775,0.7239
+RAW/RAW/0/683.jpg,Immune,healthy,other_wheat_condition,0.6654,False,ABSTAIN,False,0.0588,0.0436,0.2322,0.6654
+RAW/RAW/0/150.jpg,Immune,healthy,other_wheat_condition,0.692,False,ABSTAIN,False,0.119,0.0244,0.1646,0.692
+RAW/RAW/0/883.jpg,Immune,healthy,other_wheat_condition,0.713,False,ABSTAIN,False,0.0603,0.0108,0.2159,0.713
+RAW/RAW/0/881.jpg,Immune,healthy,other_wheat_condition,0.8398,True,other_wheat_condition,False,0.0754,0.0263,0.0585,0.8398
+RAW/RAW/0/252.jpg,Immune,healthy,other_wheat_condition,0.7773,True,other_wheat_condition,False,0.1125,0.0148,0.0954,0.7773
+RAW/RAW/0/881 (2).jpg,Immune,healthy,other_wheat_condition,0.9139,True,other_wheat_condition,False,0.022,0.0008,0.0634,0.9139
+RAW/RAW/0/218 (2).jpg,Immune,healthy,other_wheat_condition,0.7601,True,other_wheat_condition,False,0.1069,0.0191,0.1139,0.7601
+RAW/RAW/0/253.jpg,Immune,healthy,other_wheat_condition,0.7928,True,other_wheat_condition,False,0.1457,0.0074,0.0541,0.7928
+RAW/RAW/0/832.jpg,Immune,healthy,other_wheat_condition,0.5836,False,ABSTAIN,False,0.1326,0.0066,0.2772,0.5836
+RAW/RAW/0/45.jpg,Immune,healthy,other_wheat_condition,0.8155,True,other_wheat_condition,False,0.0762,0.0108,0.0974,0.8155
+RAW/RAW/0/749.jpg,Immune,healthy,other_wheat_condition,0.9448,True,other_wheat_condition,False,0.0038,0.0013,0.0501,0.9448
+RAW/RAW/0/233.jpg,Immune,healthy,other_wheat_condition,0.8281,True,other_wheat_condition,False,0.0474,0.0125,0.112,0.8281
+RAW/RAW/0/142.jpg,Immune,healthy,other_wheat_condition,0.8605,True,other_wheat_condition,False,0.074,0.002,0.0634,0.8605
+RAW/RAW/0/910.jpg,Immune,healthy,other_wheat_condition,0.8931,True,other_wheat_condition,False,0.0585,0.0052,0.0431,0.8931
+RAW/RAW/0/529.jpg,Immune,healthy,other_wheat_condition,0.804,True,other_wheat_condition,False,0.077,0.0107,0.1082,0.804
+RAW/RAW/0/188.jpg,Immune,healthy,other_wheat_condition,0.922,True,other_wheat_condition,False,0.0275,0.001,0.0495,0.922
+RAW/RAW/0/834.jpg,Immune,healthy,other_wheat_condition,0.7017,False,ABSTAIN,False,0.1512,0.0159,0.1312,0.7017
+RAW/RAW/0/42.jpg,Immune,healthy,other_wheat_condition,0.9236,True,other_wheat_condition,False,0.0375,0.0015,0.0374,0.9236
+RAW/RAW/0/119.jpg,Immune,healthy,other_wheat_condition,0.8842,True,other_wheat_condition,False,0.0184,0.0034,0.0941,0.8842
+RAW/RAW/0/428.jpg,Immune,healthy,other_wheat_condition,0.8621,True,other_wheat_condition,False,0.0771,0.0077,0.0531,0.8621
+RAW/RAW/0/143.jpg,Immune,healthy,other_wheat_condition,0.432,False,ABSTAIN,False,0.2392,0.0063,0.3226,0.432
+RAW/RAW/0/9.jpg,Immune,healthy,other_wheat_condition,0.6243,False,ABSTAIN,False,0.1465,0.0195,0.2097,0.6243
+RAW/RAW/0/329.jpg,Immune,healthy,other_wheat_condition,0.9022,True,other_wheat_condition,False,0.0297,0.0042,0.0639,0.9022
+RAW/RAW/0/324.jpg,Immune,healthy,other_wheat_condition,0.9416,True,other_wheat_condition,False,0.0264,0.0013,0.0307,0.9416
+RAW/RAW/0/879 (2).jpg,Immune,healthy,other_wheat_condition,0.7249,False,ABSTAIN,False,0.1779,0.0102,0.087,0.7249
+RAW/RAW/0/6.jpg,Immune,healthy,other_wheat_condition,0.5315,False,ABSTAIN,False,0.2423,0.0032,0.223,0.5315
+RAW/RAW/0/831.jpg,Immune,healthy,other_wheat_condition,0.9073,True,other_wheat_condition,False,0.0489,0.0055,0.0383,0.9073
+RAW/RAW/0/995.jpg,Immune,healthy,other_wheat_condition,0.9779,True,other_wheat_condition,False,0.0102,0.0006,0.0114,0.9779
+RAW/RAW/0/719.jpg,Immune,healthy,other_wheat_condition,0.6099,False,ABSTAIN,False,0.1184,0.0207,0.251,0.6099
+RAW/RAW/0/748.jpg,Immune,healthy,other_wheat_condition,0.6686,False,ABSTAIN,False,0.1843,0.0055,0.1416,0.6686
+RAW/RAW/0/252 (2).jpg,Immune,healthy,other_wheat_condition,0.9245,True,other_wheat_condition,False,0.0312,0.0099,0.0344,0.9245
+RAW/RAW/0/454.jpg,Immune,healthy,other_wheat_condition,0.6323,False,ABSTAIN,False,0.2045,0.0251,0.1381,0.6323
+RAW/RAW/0/153.jpg,Immune,healthy,other_wheat_condition,0.8632,True,other_wheat_condition,False,0.0922,0.0037,0.0409,0.8632
+RAW/RAW/0/177.jpg,Immune,healthy,other_wheat_condition,0.7668,True,other_wheat_condition,False,0.1034,0.0197,0.1101,0.7668
+RAW/RAW/0/62 (2).jpg,Immune,healthy,other_wheat_condition,0.6723,False,ABSTAIN,False,0.0901,0.0074,0.2302,0.6723
+RAW/RAW/0/7.jpg,Immune,healthy,other_wheat_condition,0.8417,True,other_wheat_condition,False,0.0728,0.0051,0.0804,0.8417
+RAW/RAW/0/95 (2).jpg,Immune,healthy,other_wheat_condition,0.7804,True,other_wheat_condition,False,0.0401,0.0141,0.1654,0.7804
+RAW/RAW/0/163.jpg,Immune,healthy,other_wheat_condition,0.8224,True,other_wheat_condition,False,0.0648,0.0043,0.1084,0.8224
+RAW/RAW/0/137.jpg,Immune,healthy,other_wheat_condition,0.6032,False,ABSTAIN,False,0.046,0.0153,0.3356,0.6032
+RAW/RAW/0/226.jpg,Immune,healthy,other_wheat_condition,0.766,True,other_wheat_condition,False,0.1148,0.005,0.1142,0.766
+RAW/RAW/0/195.jpg,Immune,healthy,other_wheat_condition,0.799,True,other_wheat_condition,False,0.0943,0.0255,0.0812,0.799
+RAW/RAW/0/292.jpg,Immune,healthy,other_wheat_condition,0.7281,False,ABSTAIN,False,0.1089,0.0301,0.1329,0.7281
+RAW/RAW/0/301.jpg,Immune,healthy,other_wheat_condition,0.7588,True,other_wheat_condition,False,0.204,0.0028,0.0343,0.7588
+RAW/RAW/0/162.jpg,Immune,healthy,other_wheat_condition,0.7995,True,other_wheat_condition,False,0.0829,0.0033,0.1142,0.7995
+RAW/RAW/0/300.jpg,Immune,healthy,other_wheat_condition,0.8555,True,other_wheat_condition,False,0.0526,0.0067,0.0852,0.8555
+RAW/RAW/0/451.jpg,Immune,healthy,other_wheat_condition,0.8035,True,other_wheat_condition,False,0.0506,0.0188,0.1271,0.8035
+RAW/RAW/0/831 (2).jpg,Immune,healthy,other_wheat_condition,0.8604,True,other_wheat_condition,False,0.0249,0.0097,0.1051,0.8604
+RAW/RAW/0/8.jpg,Immune,healthy,other_wheat_condition,0.9498,True,other_wheat_condition,False,0.0388,0.0012,0.0102,0.9498
+RAW/RAW/0/141.jpg,Immune,healthy,other_wheat_condition,0.7454,False,ABSTAIN,False,0.121,0.0224,0.1112,0.7454
+RAW/RAW/0/884.jpg,Immune,healthy,other_wheat_condition,0.8254,True,other_wheat_condition,False,0.0987,0.0013,0.0746,0.8254
+RAW/RAW/0/908.jpg,Immune,healthy,other_wheat_condition,0.8674,True,other_wheat_condition,False,0.0363,0.0051,0.0912,0.8674
+RAW/RAW/0/236.jpg,Immune,healthy,other_wheat_condition,0.9085,True,other_wheat_condition,False,0.0395,0.008,0.044,0.9085
+RAW/RAW/0/204.jpg,Immune,healthy,other_wheat_condition,0.3773,False,ABSTAIN,False,0.2785,0.0128,0.3314,0.3773
+RAW/RAW/0/722.jpg,Immune,healthy,other_wheat_condition,0.9747,True,other_wheat_condition,False,0.0064,0.0011,0.0178,0.9747
+RAW/RAW/0/136.jpg,Immune,healthy,other_wheat_condition,0.6156,False,ABSTAIN,False,0.1879,0.0057,0.1907,0.6156
+RAW/RAW/0/180.jpg,Immune,healthy,other_wheat_condition,0.8851,True,other_wheat_condition,False,0.0477,0.0223,0.045,0.8851
+RAW/RAW/0/30.jpg,Immune,healthy,other_wheat_condition,0.5836,False,ABSTAIN,False,0.1057,0.0133,0.2974,0.5836
+RAW/RAW/0/238.jpg,Immune,healthy,other_wheat_condition,0.7405,False,ABSTAIN,False,0.0731,0.0091,0.1773,0.7405
+RAW/RAW/0/62.jpg,Immune,healthy,other_wheat_condition,0.863,True,other_wheat_condition,False,0.0429,0.0008,0.0934,0.863
+RAW/RAW/0/139.jpg,Immune,healthy,other_wheat_condition,0.7775,True,other_wheat_condition,False,0.0462,0.0519,0.1245,0.7775
+RAW/RAW/0/303.jpg,Immune,healthy,other_wheat_condition,0.9387,True,other_wheat_condition,False,0.0235,0.0027,0.0351,0.9387
+RAW/RAW/0/144.jpg,Immune,healthy,other_wheat_condition,0.8002,True,other_wheat_condition,False,0.1378,0.0058,0.0562,0.8002
+RAW/RAW/0/615.jpg,Immune,healthy,other_wheat_condition,0.8199,True,other_wheat_condition,False,0.1012,0.008,0.071,0.8199
+RAW/RAW/0/452.jpg,Immune,healthy,other_wheat_condition,0.874,True,other_wheat_condition,False,0.0936,0.0099,0.0226,0.874
+RAW/RAW/0/129.jpg,Immune,healthy,other_wheat_condition,0.7547,True,other_wheat_condition,False,0.1079,0.0183,0.1191,0.7547
+RAW/RAW/0/219.jpg,Immune,healthy,other_wheat_condition,0.7532,True,other_wheat_condition,False,0.0375,0.0166,0.1926,0.7532
+RAW/RAW/0/883 (2).jpg,Immune,healthy,other_wheat_condition,0.7905,True,other_wheat_condition,False,0.0782,0.002,0.1293,0.7905
+RAW/RAW/0/269.jpg,Immune,healthy,other_wheat_condition,0.9779,True,other_wheat_condition,False,0.0047,0.0011,0.0164,0.9779
+RAW/RAW/0/293.jpg,Immune,healthy,other_wheat_condition,0.4133,False,ABSTAIN,False,0.3824,0.0026,0.2017,0.4133
+RAW/RAW/0/141 (3).jpg,Immune,healthy,other_wheat_condition,0.8282,True,other_wheat_condition,False,0.0703,0.012,0.0895,0.8282
+RAW/RAW/0/310.jpg,Immune,healthy,other_wheat_condition,0.9191,True,other_wheat_condition,False,0.0585,0.0014,0.021,0.9191
+RAW/RAW/0/9 (2).jpg,Immune,healthy,other_wheat_condition,0.6405,False,ABSTAIN,False,0.2584,0.005,0.0962,0.6405
+RAW/RAW/0/909.jpg,Immune,healthy,other_wheat_condition,0.8077,True,other_wheat_condition,False,0.0648,0.007,0.1204,0.8077
+RAW/RAW/0/261.jpg,Immune,healthy,other_wheat_condition,0.859,True,other_wheat_condition,False,0.0869,0.0009,0.0532,0.859
+RAW/RAW/0/890.jpg,Immune,healthy,other_wheat_condition,0.7776,True,other_wheat_condition,False,0.074,0.0034,0.145,0.7776
+RAW/RAW/0/161 (2).jpg,Immune,healthy,other_wheat_condition,0.6628,False,ABSTAIN,False,0.1252,0.004,0.208,0.6628
+RAW/RAW/0/84.jpg,Immune,healthy,other_wheat_condition,0.7474,False,ABSTAIN,False,0.0476,0.0039,0.2011,0.7474
+RAW/RAW/0/267.jpg,Immune,healthy,other_wheat_condition,0.9102,True,other_wheat_condition,False,0.0219,0.002,0.0658,0.9102
+RAW/RAW/0/907.jpg,Immune,healthy,other_wheat_condition,0.9186,True,other_wheat_condition,False,0.0132,0.0039,0.0643,0.9186
+RAW/RAW/0/161.jpg,Immune,healthy,other_wheat_condition,0.9,True,other_wheat_condition,False,0.0254,0.0061,0.0685,0.9
+RAW/RAW/0/111.jpg,Immune,healthy,other_wheat_condition,0.5901,False,ABSTAIN,False,0.217,0.0157,0.1772,0.5901
+RAW/RAW/0/232.jpg,Immune,healthy,other_wheat_condition,0.9705,True,other_wheat_condition,False,0.0191,0.0007,0.0098,0.9705
+RAW/RAW/0/701.jpg,Immune,healthy,other_wheat_condition,0.8893,True,other_wheat_condition,False,0.0486,0.0008,0.0613,0.8893
+RAW/RAW/0/45 (3).jpg,Immune,healthy,other_wheat_condition,0.8976,True,other_wheat_condition,False,0.0675,0.0024,0.0325,0.8976
+RAW/RAW/0/200.jpg,Immune,healthy,other_wheat_condition,0.8469,True,other_wheat_condition,False,0.0565,0.0032,0.0933,0.8469
+RAW/RAW/0/43 (3).jpg,Immune,healthy,other_wheat_condition,0.7735,True,other_wheat_condition,False,0.097,0.0068,0.1226,0.7735
+RAW/RAW/0/906.jpg,Immune,healthy,other_wheat_condition,0.9392,True,other_wheat_condition,False,0.0256,0.0046,0.0306,0.9392
+RAW/RAW/0/830.jpg,Immune,healthy,other_wheat_condition,0.9184,True,other_wheat_condition,False,0.028,0.0153,0.0383,0.9184
+RAW/RAW/0/186.jpg,Immune,healthy,other_wheat_condition,0.7759,True,other_wheat_condition,False,0.1254,0.0035,0.0953,0.7759
+RAW/RAW/0/65.jpg,Immune,healthy,other_wheat_condition,0.7807,True,other_wheat_condition,False,0.0492,0.0097,0.1605,0.7807
+RAW/RAW/0/994.jpg,Immune,healthy,other_wheat_condition,0.9391,True,other_wheat_condition,False,0.0484,0.0026,0.01,0.9391
+RAW/RAW/0/72.jpg,Immune,healthy,other_wheat_condition,0.5809,False,ABSTAIN,False,0.1382,0.0083,0.2726,0.5809
+RAW/RAW/0/574.jpg,Immune,healthy,other_wheat_condition,0.9222,True,other_wheat_condition,False,0.0256,0.0034,0.0488,0.9222
+RAW/RAW/0/213.jpg,Immune,healthy,other_wheat_condition,0.6744,False,ABSTAIN,False,0.2143,0.0124,0.0989,0.6744
+RAW/RAW/0/199.jpg,Immune,healthy,other_wheat_condition,0.8046,True,other_wheat_condition,False,0.085,0.0116,0.0988,0.8046
+RAW/RAW/0/141 (2).jpg,Immune,healthy,other_wheat_condition,0.827,True,other_wheat_condition,False,0.0482,0.0033,0.1215,0.827
+RAW/RAW/0/1283.jpg,Immune,healthy,other_wheat_condition,0.9275,True,other_wheat_condition,False,0.0381,0.0051,0.0293,0.9275
+RAW/RAW/0/1284.jpg,Immune,healthy,other_wheat_condition,0.9252,True,other_wheat_condition,False,0.0665,0.0007,0.0076,0.9252
+RAW/RAW/0/43 (4).jpg,Immune,healthy,other_wheat_condition,0.878,True,other_wheat_condition,False,0.0585,0.0058,0.0578,0.878
+RAW/RAW/0/712.jpg,Immune,healthy,other_wheat_condition,0.8219,True,other_wheat_condition,False,0.1097,0.0023,0.066,0.8219
+RAW/RAW/0/140.jpg,Immune,healthy,other_wheat_condition,0.9492,True,other_wheat_condition,False,0.0325,0.0037,0.0146,0.9492
+RAW/RAW/0/618.jpg,Immune,healthy,other_wheat_condition,0.9013,True,other_wheat_condition,False,0.024,0.0134,0.0613,0.9013
+RAW/RAW/0/993.jpg,Immune,healthy,other_wheat_condition,0.9041,True,other_wheat_condition,False,0.0899,0.0001,0.0059,0.9041
+RAW/RAW/0/876.jpg,Immune,healthy,other_wheat_condition,0.6039,False,ABSTAIN,False,0.2097,0.0043,0.1821,0.6039
+RAW/RAW/0/142 (2).jpg,Immune,healthy,other_wheat_condition,0.8614,True,other_wheat_condition,False,0.0866,0.007,0.045,0.8614
+RAW/RAW/0/900.jpg,Immune,healthy,other_wheat_condition,0.8358,True,other_wheat_condition,False,0.0436,0.0085,0.112,0.8358
+RAW/RAW/0/154.jpg,Immune,healthy,other_wheat_condition,0.8399,True,other_wheat_condition,False,0.0659,0.0093,0.085,0.8399
+RAW/RAW/0/202.jpg,Immune,healthy,other_wheat_condition,0.4844,False,ABSTAIN,False,0.111,0.0669,0.3377,0.4844
+RAW/RAW/0/217.jpg,Immune,healthy,other_wheat_condition,0.8169,True,other_wheat_condition,False,0.0284,0.0034,0.1514,0.8169
+RAW/RAW/0/231.jpg,Immune,healthy,other_wheat_condition,0.9419,True,other_wheat_condition,False,0.0321,0.0009,0.0251,0.9419
+RAW/RAW/0/904.jpg,Immune,healthy,other_wheat_condition,0.6437,False,ABSTAIN,False,0.0568,0.0079,0.2915,0.6437
+RAW/RAW/0/125.jpg,Immune,healthy,other_wheat_condition,0.8741,True,other_wheat_condition,False,0.0687,0.0066,0.0506,0.8741
+RAW/RAW/0/143 (2).jpg,Immune,healthy,other_wheat_condition,0.758,True,other_wheat_condition,False,0.1128,0.0098,0.1193,0.758
+RAW/RAW/0/814.jpg,Immune,healthy,other_wheat_condition,0.8605,True,other_wheat_condition,False,0.0945,0.0052,0.0398,0.8605
+RAW/RAW/R/6.jpg,R,yellow_rust,other_wheat_condition,0.6423,False,ABSTAIN,False,0.1326,0.0025,0.2225,0.6423
+RAW/RAW/R/555.jpg,R,yellow_rust,other_wheat_condition,0.9618,True,other_wheat_condition,False,0.007,0.0034,0.0277,0.9618
+RAW/RAW/R/514.jpg,R,yellow_rust,other_wheat_condition,0.8181,True,other_wheat_condition,False,0.0204,0.0015,0.16,0.8181
+RAW/RAW/R/989.jpg,R,yellow_rust,other_wheat_condition,0.528,False,ABSTAIN,False,0.17,0.1086,0.1934,0.528
+RAW/RAW/R/346.jpg,R,yellow_rust,other_wheat_condition,0.9603,True,other_wheat_condition,False,0.0026,0.0032,0.0339,0.9603
+RAW/RAW/R/820.jpg,R,yellow_rust,other_wheat_condition,0.8331,True,other_wheat_condition,False,0.0147,0.0032,0.149,0.8331
+RAW/RAW/R/41.jpg,R,yellow_rust,other_wheat_condition,0.8156,True,other_wheat_condition,False,0.079,0.0031,0.1022,0.8156
+RAW/RAW/R/723.jpg,R,yellow_rust,other_wheat_condition,0.9123,True,other_wheat_condition,False,0.0095,0.0147,0.0635,0.9123
+RAW/RAW/R/373.jpg,R,yellow_rust,other_wheat_condition,0.8484,True,other_wheat_condition,False,0.0205,0.0193,0.1118,0.8484
+RAW/RAW/R/751.jpg,R,yellow_rust,other_wheat_condition,0.8383,True,other_wheat_condition,False,0.0059,0.0021,0.1537,0.8383
+RAW/RAW/R/832.jpg,R,yellow_rust,other_wheat_condition,0.9848,True,other_wheat_condition,False,0.0018,0.0011,0.0122,0.9848
+RAW/RAW/R/715.jpg,R,yellow_rust,other_wheat_condition,0.6728,False,ABSTAIN,False,0.005,0.0066,0.3155,0.6728
+RAW/RAW/R/705.jpg,R,yellow_rust,other_wheat_condition,0.883,True,other_wheat_condition,False,0.0509,0.0055,0.0607,0.883
+RAW/RAW/R/819.jpg,R,yellow_rust,other_wheat_condition,0.9219,True,other_wheat_condition,False,0.026,0.0077,0.0444,0.9219
+RAW/RAW/R/616.jpg,R,yellow_rust,other_wheat_condition,0.9793,True,other_wheat_condition,False,0.004,0.0012,0.0155,0.9793
+RAW/RAW/R/41 (2).jpg,R,yellow_rust,other_wheat_condition,0.9551,True,other_wheat_condition,False,0.0081,0.0047,0.0321,0.9551
+RAW/RAW/R/739.jpg,R,yellow_rust,other_wheat_condition,0.9624,True,other_wheat_condition,False,0.0123,0.002,0.0232,0.9624
+RAW/RAW/R/582 (2).jpg,R,yellow_rust,other_wheat_condition,0.72,False,ABSTAIN,False,0.0702,0.0067,0.2031,0.72
+RAW/RAW/R/123.jpg,R,yellow_rust,other_wheat_condition,0.7979,True,other_wheat_condition,False,0.069,0.0038,0.1293,0.7979
+RAW/RAW/R/892.jpg,R,yellow_rust,other_wheat_condition,0.8484,True,other_wheat_condition,False,0.034,0.0022,0.1155,0.8484
+RAW/RAW/R/343.jpg,R,yellow_rust,other_wheat_condition,0.9787,True,other_wheat_condition,False,0.0052,0.0014,0.0147,0.9787
+RAW/RAW/R/193.jpg,R,yellow_rust,other_wheat_condition,0.8727,True,other_wheat_condition,False,0.0619,0.0055,0.0599,0.8727
+RAW/RAW/R/825.jpg,R,yellow_rust,other_wheat_condition,0.8769,True,other_wheat_condition,False,0.0135,0.0072,0.1023,0.8769
+RAW/RAW/R/608.jpg,R,yellow_rust,other_wheat_condition,0.8238,True,other_wheat_condition,False,0.0321,0.0077,0.1363,0.8238
+RAW/RAW/R/242.jpg,R,yellow_rust,other_wheat_condition,0.9284,True,other_wheat_condition,False,0.0229,0.0072,0.0414,0.9284
+RAW/RAW/R/834.jpg,R,yellow_rust,other_wheat_condition,0.7559,True,other_wheat_condition,False,0.0151,0.0109,0.2181,0.7559
+RAW/RAW/R/873.jpg,R,yellow_rust,other_wheat_condition,0.6137,False,ABSTAIN,False,0.0786,0.0102,0.2975,0.6137
+RAW/RAW/R/50.jpg,R,yellow_rust,other_wheat_condition,0.8282,True,other_wheat_condition,False,0.008,0.0086,0.1552,0.8282
+RAW/RAW/R/740.jpg,R,yellow_rust,other_wheat_condition,0.9219,True,other_wheat_condition,False,0.0383,0.0059,0.0338,0.9219
+RAW/RAW/R/150.jpg,R,yellow_rust,other_wheat_condition,0.8058,True,other_wheat_condition,False,0.0742,0.0562,0.0638,0.8058
+RAW/RAW/R/717.jpg,R,yellow_rust,other_wheat_condition,0.9362,True,other_wheat_condition,False,0.0193,0.0022,0.0424,0.9362
+RAW/RAW/R/268 (2).jpg,R,yellow_rust,other_wheat_condition,0.9341,True,other_wheat_condition,False,0.0176,0.0043,0.044,0.9341
+RAW/RAW/R/342.jpg,R,yellow_rust,other_wheat_condition,0.4899,False,ABSTAIN,False,0.0746,0.0152,0.4202,0.4899
+RAW/RAW/R/72.jpg,R,yellow_rust,septoria,0.5258,False,ABSTAIN,False,0.0445,0.0255,0.5258,0.4043
+RAW/RAW/R/279.jpg,R,yellow_rust,septoria,0.463,False,ABSTAIN,False,0.2491,0.0107,0.463,0.2773
+RAW/RAW/R/396.jpg,R,yellow_rust,other_wheat_condition,0.7992,True,other_wheat_condition,False,0.0061,0.0057,0.189,0.7992
+RAW/RAW/R/750.jpg,R,yellow_rust,other_wheat_condition,0.9216,True,other_wheat_condition,False,0.0187,0.0137,0.0461,0.9216
+RAW/RAW/R/889.jpg,R,yellow_rust,other_wheat_condition,0.8748,True,other_wheat_condition,False,0.0091,0.0024,0.1137,0.8748
+RAW/RAW/R/734.jpg,R,yellow_rust,other_wheat_condition,0.7613,True,other_wheat_condition,False,0.0375,0.0147,0.1865,0.7613
+RAW/RAW/R/525.jpg,R,yellow_rust,other_wheat_condition,0.7055,False,ABSTAIN,False,0.0947,0.0644,0.1354,0.7055
+RAW/RAW/R/743.jpg,R,yellow_rust,other_wheat_condition,0.9372,True,other_wheat_condition,False,0.0185,0.0012,0.0431,0.9372
+RAW/RAW/R/1188.jpg,R,yellow_rust,other_wheat_condition,0.5081,False,ABSTAIN,False,0.2745,0.0839,0.1335,0.5081
+RAW/RAW/R/762.jpg,R,yellow_rust,other_wheat_condition,0.9594,True,other_wheat_condition,False,0.0029,0.0032,0.0346,0.9594
+RAW/RAW/R/290.jpg,R,yellow_rust,other_wheat_condition,0.6191,False,ABSTAIN,False,0.1087,0.0023,0.2699,0.6191
+RAW/RAW/R/613 (2).jpg,R,yellow_rust,other_wheat_condition,0.4585,False,ABSTAIN,False,0.2247,0.0055,0.3114,0.4585
+RAW/RAW/R/63 (2).jpg,R,yellow_rust,other_wheat_condition,0.9727,True,other_wheat_condition,False,0.0017,0.0019,0.0237,0.9727
+RAW/RAW/R/44 (2).jpg,R,yellow_rust,other_wheat_condition,0.9192,True,other_wheat_condition,False,0.0296,0.0031,0.0481,0.9192
+RAW/RAW/R/191.jpg,R,yellow_rust,other_wheat_condition,0.8901,True,other_wheat_condition,False,0.0337,0.0006,0.0756,0.8901
+RAW/RAW/R/52.jpg,R,yellow_rust,other_wheat_condition,0.8366,True,other_wheat_condition,False,0.0233,0.0048,0.1352,0.8366
+RAW/RAW/R/190.jpg,R,yellow_rust,other_wheat_condition,0.8398,True,other_wheat_condition,False,0.0198,0.0072,0.1332,0.8398
+RAW/RAW/R/833.jpg,R,yellow_rust,other_wheat_condition,0.8121,True,other_wheat_condition,False,0.1006,0.0076,0.0797,0.8121
+RAW/RAW/R/807.jpg,R,yellow_rust,other_wheat_condition,0.9445,True,other_wheat_condition,False,0.0029,0.0066,0.046,0.9445
+RAW/RAW/R/584.jpg,R,yellow_rust,other_wheat_condition,0.8049,True,other_wheat_condition,False,0.0086,0.0122,0.1743,0.8049
+RAW/RAW/R/284.jpg,R,yellow_rust,other_wheat_condition,0.7328,False,ABSTAIN,False,0.1102,0.0367,0.1203,0.7328
+RAW/RAW/R/745.jpg,R,yellow_rust,other_wheat_condition,0.8933,True,other_wheat_condition,False,0.0089,0.0108,0.087,0.8933
+RAW/RAW/R/611 (2).jpg,R,yellow_rust,other_wheat_condition,0.9216,True,other_wheat_condition,False,0.0276,0.0069,0.0438,0.9216
+RAW/RAW/R/654.jpg,R,yellow_rust,other_wheat_condition,0.7923,True,other_wheat_condition,False,0.106,0.0145,0.0872,0.7923
+RAW/RAW/R/5.jpg,R,yellow_rust,other_wheat_condition,0.8192,True,other_wheat_condition,False,0.0135,0.0418,0.1254,0.8192
+RAW/RAW/R/707.jpg,R,yellow_rust,other_wheat_condition,0.5828,False,ABSTAIN,False,0.2319,0.0162,0.1691,0.5828
+RAW/RAW/R/1343.jpg,R,yellow_rust,other_wheat_condition,0.8618,True,other_wheat_condition,False,0.0163,0.0024,0.1195,0.8618
+RAW/RAW/R/47.jpg,R,yellow_rust,other_wheat_condition,0.755,True,other_wheat_condition,False,0.1015,0.0151,0.1283,0.755
+RAW/RAW/R/765.jpg,R,yellow_rust,other_wheat_condition,0.8513,True,other_wheat_condition,False,0.0176,0.0105,0.1206,0.8513
+RAW/RAW/R/62.jpg,R,yellow_rust,other_wheat_condition,0.8173,True,other_wheat_condition,False,0.0433,0.0067,0.1327,0.8173
+RAW/RAW/R/870.jpg,R,yellow_rust,other_wheat_condition,0.7062,False,ABSTAIN,False,0.118,0.0093,0.1665,0.7062
+RAW/RAW/R/526.jpg,R,yellow_rust,other_wheat_condition,0.731,False,ABSTAIN,False,0.0286,0.0049,0.2354,0.731
+RAW/RAW/R/155.jpg,R,yellow_rust,other_wheat_condition,0.8169,True,other_wheat_condition,False,0.0697,0.0163,0.0971,0.8169
+RAW/RAW/R/988.jpg,R,yellow_rust,other_wheat_condition,0.9253,True,other_wheat_condition,False,0.0222,0.0117,0.0408,0.9253
+RAW/RAW/R/663.jpg,R,yellow_rust,other_wheat_condition,0.7992,True,other_wheat_condition,False,0.0294,0.0053,0.1661,0.7992
+RAW/RAW/R/689.jpg,R,yellow_rust,other_wheat_condition,0.5825,False,ABSTAIN,False,0.13,0.0074,0.2802,0.5825
+RAW/RAW/R/700.jpg,R,yellow_rust,other_wheat_condition,0.8507,True,other_wheat_condition,False,0.0889,0.0087,0.0518,0.8507
+RAW/RAW/R/1044.jpg,R,yellow_rust,other_wheat_condition,0.9202,True,other_wheat_condition,False,0.0047,0.0263,0.0487,0.9202
+RAW/RAW/R/393.jpg,R,yellow_rust,other_wheat_condition,0.9403,True,other_wheat_condition,False,0.0027,0.0087,0.0482,0.9403
+RAW/RAW/R/32.jpg,R,yellow_rust,other_wheat_condition,0.8719,True,other_wheat_condition,False,0.0835,0.0061,0.0385,0.8719
+RAW/RAW/R/230.jpg,R,yellow_rust,other_wheat_condition,0.9436,True,other_wheat_condition,False,0.0207,0.0029,0.0329,0.9436
+RAW/RAW/R/835.jpg,R,yellow_rust,other_wheat_condition,0.9539,True,other_wheat_condition,False,0.0177,0.0016,0.0268,0.9539
+RAW/RAW/R/33.jpg,R,yellow_rust,other_wheat_condition,0.782,True,other_wheat_condition,False,0.1221,0.0139,0.082,0.782
+RAW/RAW/R/71.jpg,R,yellow_rust,other_wheat_condition,0.9521,True,other_wheat_condition,False,0.031,0.0011,0.0159,0.9521
+RAW/RAW/R/6 (2).jpg,R,yellow_rust,other_wheat_condition,0.9001,True,other_wheat_condition,False,0.0139,0.0104,0.0755,0.9001
+RAW/RAW/R/258.jpg,R,yellow_rust,other_wheat_condition,0.6341,False,ABSTAIN,False,0.2444,0.0088,0.1126,0.6341
+RAW/RAW/R/706.jpg,R,yellow_rust,other_wheat_condition,0.9786,True,other_wheat_condition,False,0.0183,0.0002,0.0028,0.9786
+RAW/RAW/R/720.jpg,R,yellow_rust,other_wheat_condition,0.7601,True,other_wheat_condition,False,0.0339,0.0203,0.1857,0.7601
+RAW/RAW/R/824.jpg,R,yellow_rust,other_wheat_condition,0.9458,True,other_wheat_condition,False,0.0029,0.0075,0.0438,0.9458
+RAW/RAW/R/581 (2).jpg,R,yellow_rust,other_wheat_condition,0.945,True,other_wheat_condition,False,0.0124,0.0012,0.0414,0.945
+RAW/RAW/R/329.jpg,R,yellow_rust,other_wheat_condition,0.8763,True,other_wheat_condition,False,0.0457,0.0204,0.0575,0.8763
+RAW/RAW/R/327.jpg,R,yellow_rust,other_wheat_condition,0.4834,False,ABSTAIN,False,0.1466,0.0171,0.3529,0.4834
+RAW/RAW/R/275.jpg,R,yellow_rust,other_wheat_condition,0.5331,False,ABSTAIN,False,0.0749,0.0074,0.3846,0.5331
+RAW/RAW/R/240.jpg,R,yellow_rust,other_wheat_condition,0.7616,True,other_wheat_condition,False,0.1169,0.0237,0.0978,0.7616
+RAW/RAW/R/135.jpg,R,yellow_rust,other_wheat_condition,0.9679,True,other_wheat_condition,False,0.0152,0.0036,0.0132,0.9679
+RAW/RAW/R/447.jpg,R,yellow_rust,other_wheat_condition,0.9525,True,other_wheat_condition,False,0.0272,0.0096,0.0108,0.9525
+RAW/RAW/R/1217.jpg,R,yellow_rust,other_wheat_condition,0.6152,False,ABSTAIN,False,0.0789,0.013,0.2929,0.6152
+RAW/RAW/R/306 (2).jpg,R,yellow_rust,other_wheat_condition,0.8937,True,other_wheat_condition,False,0.062,0.0088,0.0356,0.8937
+RAW/RAW/R/302.jpg,R,yellow_rust,other_wheat_condition,0.8177,True,other_wheat_condition,False,0.0603,0.0054,0.1165,0.8177
+RAW/RAW/R/205.jpg,R,yellow_rust,other_wheat_condition,0.9497,True,other_wheat_condition,False,0.0028,0.0011,0.0463,0.9497
+RAW/RAW/R/270 (2).jpg,R,yellow_rust,other_wheat_condition,0.6839,False,ABSTAIN,False,0.044,0.0024,0.2696,0.6839
+RAW/RAW/R/304.jpg,R,yellow_rust,other_wheat_condition,0.8299,True,other_wheat_condition,False,0.1088,0.0018,0.0594,0.8299
+RAW/RAW/R/199.jpg,R,yellow_rust,other_wheat_condition,0.8335,True,other_wheat_condition,False,0.0145,0.0075,0.1446,0.8335
+RAW/RAW/R/266.jpg,R,yellow_rust,other_wheat_condition,0.9533,True,other_wheat_condition,False,0.0095,0.001,0.0362,0.9533
+RAW/RAW/R/737.jpg,R,yellow_rust,other_wheat_condition,0.7948,True,other_wheat_condition,False,0.112,0.0092,0.0841,0.7948
+RAW/RAW/R/326.jpg,R,yellow_rust,other_wheat_condition,0.8271,True,other_wheat_condition,False,0.0206,0.02,0.1323,0.8271
+RAW/RAW/R/822.jpg,R,yellow_rust,other_wheat_condition,0.7242,False,ABSTAIN,False,0.036,0.0213,0.2184,0.7242
+RAW/RAW/R/1047.jpg,R,yellow_rust,other_wheat_condition,0.9147,True,other_wheat_condition,False,0.0035,0.0028,0.079,0.9147
+RAW/RAW/R/709.jpg,R,yellow_rust,other_wheat_condition,0.6875,False,ABSTAIN,False,0.0604,0.0088,0.2434,0.6875
+RAW/RAW/R/150 (2).jpg,R,yellow_rust,other_wheat_condition,0.8837,True,other_wheat_condition,False,0.0281,0.0044,0.0838,0.8837
+RAW/RAW/R/186.jpg,R,yellow_rust,other_wheat_condition,0.9462,True,other_wheat_condition,False,0.0152,0.0005,0.0381,0.9462
+RAW/RAW/R/136.jpg,R,yellow_rust,other_wheat_condition,0.7956,True,other_wheat_condition,False,0.098,0.0109,0.0955,0.7956
+RAW/RAW/R/95.jpg,R,yellow_rust,other_wheat_condition,0.9049,True,other_wheat_condition,False,0.0157,0.0162,0.0631,0.9049
+RAW/RAW/R/91.jpg,R,yellow_rust,other_wheat_condition,0.7758,True,other_wheat_condition,False,0.03,0.0038,0.1904,0.7758
+RAW/RAW/R/325.jpg,R,yellow_rust,other_wheat_condition,0.9236,True,other_wheat_condition,False,0.0061,0.0063,0.0641,0.9236
+RAW/RAW/R/556.jpg,R,yellow_rust,other_wheat_condition,0.873,True,other_wheat_condition,False,0.0264,0.0213,0.0794,0.873
+RAW/RAW/R/991.jpg,R,yellow_rust,other_wheat_condition,0.7181,False,ABSTAIN,False,0.0489,0.016,0.217,0.7181
+RAW/RAW/R/334.jpg,R,yellow_rust,other_wheat_condition,0.9613,True,other_wheat_condition,False,0.0099,0.0031,0.0257,0.9613
+RAW/RAW/R/35.jpg,R,yellow_rust,other_wheat_condition,0.8767,True,other_wheat_condition,False,0.0545,0.0083,0.0606,0.8767
+RAW/RAW/R/151.jpg,R,yellow_rust,other_wheat_condition,0.9442,True,other_wheat_condition,False,0.0035,0.0035,0.0488,0.9442
+RAW/RAW/R/192.jpg,R,yellow_rust,other_wheat_condition,0.5726,False,ABSTAIN,False,0.1913,0.0099,0.2262,0.5726
+RAW/RAW/R/746.jpg,R,yellow_rust,other_wheat_condition,0.8178,True,other_wheat_condition,False,0.0249,0.0325,0.1248,0.8178
+RAW/RAW/R/613.jpg,R,yellow_rust,other_wheat_condition,0.8773,True,other_wheat_condition,False,0.0016,0.0024,0.1186,0.8773
+RAW/RAW/R/411.jpg,R,yellow_rust,other_wheat_condition,0.7912,True,other_wheat_condition,False,0.0308,0.015,0.163,0.7912
+RAW/RAW/R/732.jpg,R,yellow_rust,other_wheat_condition,0.8368,True,other_wheat_condition,False,0.0236,0.0219,0.1177,0.8368
+RAW/RAW/R/717 (2).jpg,R,yellow_rust,septoria,0.4629,False,ABSTAIN,False,0.1624,0.0081,0.4629,0.3665
+RAW/RAW/R/104.jpg,R,yellow_rust,other_wheat_condition,0.9248,True,other_wheat_condition,False,0.0482,0.0026,0.0244,0.9248
+RAW/RAW/R/718.jpg,R,yellow_rust,other_wheat_condition,0.8173,True,other_wheat_condition,False,0.1047,0.0239,0.0541,0.8173
+RAW/RAW/R/903.jpg,R,yellow_rust,other_wheat_condition,0.9485,True,other_wheat_condition,False,0.011,0.0035,0.037,0.9485
+RAW/RAW/R/49 (2).jpg,R,yellow_rust,other_wheat_condition,0.934,True,other_wheat_condition,False,0.0314,0.0029,0.0317,0.934
+RAW/RAW/R/609.jpg,R,yellow_rust,other_wheat_condition,0.9653,True,other_wheat_condition,False,0.0107,0.0033,0.0208,0.9653
+RAW/RAW/R/291.jpg,R,yellow_rust,other_wheat_condition,0.7252,False,ABSTAIN,False,0.0688,0.0192,0.1867,0.7252
+RAW/RAW/R/696.jpg,R,yellow_rust,other_wheat_condition,0.6453,False,ABSTAIN,False,0.2182,0.009,0.1274,0.6453
+RAW/RAW/R/996.jpg,R,yellow_rust,other_wheat_condition,0.8631,True,other_wheat_condition,False,0.0464,0.0053,0.0852,0.8631
+RAW/RAW/R/375.jpg,R,yellow_rust,other_wheat_condition,0.8742,True,other_wheat_condition,False,0.0563,0.0239,0.0456,0.8742
+RAW/RAW/R/344.jpg,R,yellow_rust,other_wheat_condition,0.9037,True,other_wheat_condition,False,0.0052,0.0518,0.0393,0.9037
+RAW/RAW/R/584 (2).jpg,R,yellow_rust,other_wheat_condition,0.7352,False,ABSTAIN,False,0.0732,0.0183,0.1733,0.7352
+RAW/RAW/R/685.jpg,R,yellow_rust,other_wheat_condition,0.6976,False,ABSTAIN,False,0.0612,0.0018,0.2395,0.6976
+RAW/RAW/R/1045.jpg,R,yellow_rust,other_wheat_condition,0.945,True,other_wheat_condition,False,0.0057,0.0206,0.0287,0.945
+RAW/RAW/R/305.jpg,R,yellow_rust,other_wheat_condition,0.8827,True,other_wheat_condition,False,0.0075,0.0038,0.1061,0.8827
+RAW/RAW/R/155 (2).jpg,R,yellow_rust,other_wheat_condition,0.9133,True,other_wheat_condition,False,0.0337,0.0037,0.0493,0.9133
+RAW/RAW/R/636.jpg,R,yellow_rust,other_wheat_condition,0.9395,True,other_wheat_condition,False,0.0099,0.0069,0.0437,0.9395
+RAW/RAW/R/195.jpg,R,yellow_rust,other_wheat_condition,0.9463,True,other_wheat_condition,False,0.0305,0.0043,0.0188,0.9463
+RAW/RAW/R/528.jpg,R,yellow_rust,other_wheat_condition,0.5425,False,ABSTAIN,False,0.1051,0.0286,0.3239,0.5425
+RAW/RAW/R/305 (2).jpg,R,yellow_rust,other_wheat_condition,0.8331,True,other_wheat_condition,False,0.044,0.0197,0.1031,0.8331
+RAW/RAW/R/277.jpg,R,yellow_rust,other_wheat_condition,0.9017,True,other_wheat_condition,False,0.0331,0.0042,0.061,0.9017
+RAW/RAW/R/577.jpg,R,yellow_rust,other_wheat_condition,0.4583,False,ABSTAIN,False,0.0818,0.0162,0.4437,0.4583
+RAW/RAW/R/7.jpg,R,yellow_rust,other_wheat_condition,0.8929,True,other_wheat_condition,False,0.0592,0.0009,0.047,0.8929
+RAW/RAW/R/660.jpg,R,yellow_rust,other_wheat_condition,0.877,True,other_wheat_condition,False,0.0202,0.0133,0.0894,0.877
+RAW/RAW/R/278.jpg,R,yellow_rust,other_wheat_condition,0.6338,False,ABSTAIN,False,0.076,0.0282,0.2621,0.6338
+RAW/RAW/R/730.jpg,R,yellow_rust,other_wheat_condition,0.9843,True,other_wheat_condition,False,0.0034,0.003,0.0093,0.9843
+RAW/RAW/R/79.jpg,R,yellow_rust,other_wheat_condition,0.9302,True,other_wheat_condition,False,0.0094,0.0059,0.0545,0.9302
+RAW/RAW/R/255 (2).jpg,R,yellow_rust,other_wheat_condition,0.9134,True,other_wheat_condition,False,0.0531,0.0018,0.0317,0.9134
+RAW/RAW/R/698.jpg,R,yellow_rust,other_wheat_condition,0.926,True,other_wheat_condition,False,0.0154,0.0075,0.0511,0.926
+RAW/RAW/R/97.jpg,R,yellow_rust,septoria,0.545,False,ABSTAIN,False,0.011,0.04,0.545,0.404
+RAW/RAW/R/309.jpg,R,yellow_rust,other_wheat_condition,0.9766,True,other_wheat_condition,False,0.0123,0.001,0.0101,0.9766
+RAW/RAW/R/145.jpg,R,yellow_rust,other_wheat_condition,0.9615,True,other_wheat_condition,False,0.0195,0.0029,0.0161,0.9615
+RAW/RAW/R/423.jpg,R,yellow_rust,other_wheat_condition,0.8252,True,other_wheat_condition,False,0.1036,0.0142,0.057,0.8252
+RAW/RAW/R/87.jpg,R,yellow_rust,other_wheat_condition,0.8101,True,other_wheat_condition,False,0.0175,0.0048,0.1675,0.8101
+RAW/RAW/R/742 (2).jpg,R,yellow_rust,other_wheat_condition,0.572,False,ABSTAIN,False,0.0998,0.0383,0.2899,0.572
+RAW/RAW/R/106.jpg,R,yellow_rust,other_wheat_condition,0.578,False,ABSTAIN,False,0.111,0.0023,0.3087,0.578
+RAW/RAW/R/60 (2).jpg,R,yellow_rust,other_wheat_condition,0.7634,True,other_wheat_condition,False,0.0038,0.0215,0.2113,0.7634
+RAW/RAW/R/759.jpg,R,yellow_rust,other_wheat_condition,0.8999,True,other_wheat_condition,False,0.0186,0.0274,0.0541,0.8999
+RAW/RAW/R/1295.jpg,R,yellow_rust,other_wheat_condition,0.8752,True,other_wheat_condition,False,0.0364,0.0028,0.0856,0.8752
+RAW/RAW/R/138 (3).jpg,R,yellow_rust,other_wheat_condition,0.9118,True,other_wheat_condition,False,0.0133,0.009,0.0658,0.9118
+RAW/RAW/R/582.jpg,R,yellow_rust,other_wheat_condition,0.9944,True,other_wheat_condition,False,0.0025,0.0012,0.002,0.9944
+RAW/RAW/R/38.jpg,R,yellow_rust,other_wheat_condition,0.7962,True,other_wheat_condition,False,0.0508,0.0074,0.1456,0.7962
+RAW/RAW/R/738.jpg,R,yellow_rust,other_wheat_condition,0.6714,False,ABSTAIN,False,0.1047,0.0206,0.2033,0.6714
+RAW/RAW/R/53.jpg,R,yellow_rust,other_wheat_condition,0.5242,False,ABSTAIN,False,0.3811,0.009,0.0857,0.5242
+RAW/RAW/R/313.jpg,R,yellow_rust,other_wheat_condition,0.9613,True,other_wheat_condition,False,0.0271,0.0015,0.0101,0.9613
+RAW/RAW/R/712.jpg,R,yellow_rust,other_wheat_condition,0.7728,True,other_wheat_condition,False,0.0389,0.0158,0.1724,0.7728
+RAW/RAW/R/51.jpg,R,yellow_rust,other_wheat_condition,0.9322,True,other_wheat_condition,False,0.0257,0.0008,0.0414,0.9322
+RAW/RAW/R/430.jpg,R,yellow_rust,other_wheat_condition,0.8182,True,other_wheat_condition,False,0.0436,0.0066,0.1316,0.8182
+RAW/RAW/R/61 (2).jpg,R,yellow_rust,other_wheat_condition,0.9601,True,other_wheat_condition,False,0.0047,0.0103,0.0248,0.9601
+RAW/RAW/R/742.jpg,R,yellow_rust,other_wheat_condition,0.9153,True,other_wheat_condition,False,0.033,0.0052,0.0465,0.9153
+RAW/RAW/R/10.jpg,R,yellow_rust,other_wheat_condition,0.5475,False,ABSTAIN,False,0.1195,0.0095,0.3236,0.5475
+RAW/RAW/R/118.jpg,R,yellow_rust,other_wheat_condition,0.8795,True,other_wheat_condition,False,0.0312,0.0175,0.0718,0.8795
+RAW/RAW/R/215.jpg,R,yellow_rust,other_wheat_condition,0.9109,True,other_wheat_condition,False,0.0081,0.0016,0.0794,0.9109
+RAW/RAW/R/307.jpg,R,yellow_rust,other_wheat_condition,0.9759,True,other_wheat_condition,False,0.015,0.0003,0.0088,0.9759
+RAW/RAW/R/511.jpg,R,yellow_rust,other_wheat_condition,0.7949,True,other_wheat_condition,False,0.0817,0.0274,0.096,0.7949
+RAW/RAW/R/136 (2).jpg,R,yellow_rust,other_wheat_condition,0.9132,True,other_wheat_condition,False,0.047,0.0106,0.0292,0.9132
+RAW/RAW/R/120.jpg,R,yellow_rust,other_wheat_condition,0.7463,False,ABSTAIN,False,0.083,0.0049,0.1658,0.7463
+RAW/RAW/R/198.jpg,R,yellow_rust,other_wheat_condition,0.8603,True,other_wheat_condition,False,0.0269,0.0092,0.1036,0.8603
+RAW/RAW/R/330.jpg,R,yellow_rust,other_wheat_condition,0.7226,False,ABSTAIN,False,0.0272,0.0038,0.2464,0.7226
+RAW/RAW/R/610.jpg,R,yellow_rust,other_wheat_condition,0.7547,True,other_wheat_condition,False,0.0495,0.0155,0.1803,0.7547
+RAW/RAW/R/557.jpg,R,yellow_rust,other_wheat_condition,0.8285,True,other_wheat_condition,False,0.0706,0.0009,0.0999,0.8285
+RAW/RAW/R/429.jpg,R,yellow_rust,other_wheat_condition,0.872,True,other_wheat_condition,False,0.0651,0.0105,0.0525,0.872
+RAW/RAW/R/49.jpg,R,yellow_rust,other_wheat_condition,0.7048,False,ABSTAIN,False,0.0758,0.0171,0.2023,0.7048
+RAW/RAW/R/662.jpg,R,yellow_rust,other_wheat_condition,0.8844,True,other_wheat_condition,False,0.0766,0.0045,0.0346,0.8844
+RAW/RAW/R/270.jpg,R,yellow_rust,other_wheat_condition,0.8517,True,other_wheat_condition,False,0.0729,0.009,0.0664,0.8517
+RAW/RAW/R/189.jpg,R,yellow_rust,other_wheat_condition,0.9076,True,other_wheat_condition,False,0.0403,0.0184,0.0338,0.9076
+RAW/RAW/R/41 (3).jpg,R,yellow_rust,other_wheat_condition,0.5852,False,ABSTAIN,False,0.0714,0.0287,0.3147,0.5852
+RAW/RAW/R/607.jpg,R,yellow_rust,other_wheat_condition,0.9041,True,other_wheat_condition,False,0.0278,0.0043,0.0638,0.9041
+RAW/RAW/R/21.jpg,R,yellow_rust,other_wheat_condition,0.9123,True,other_wheat_condition,False,0.0503,0.0064,0.0309,0.9123
+RAW/RAW/R/146.jpg,R,yellow_rust,other_wheat_condition,0.9623,True,other_wheat_condition,False,0.0247,0.0003,0.0127,0.9623
+RAW/RAW/R/581.jpg,R,yellow_rust,other_wheat_condition,0.9765,True,other_wheat_condition,False,0.0079,0.0027,0.0128,0.9765
+RAW/RAW/R/829.jpg,R,yellow_rust,septoria,0.3636,False,ABSTAIN,False,0.2797,0.0121,0.3636,0.3446
+RAW/RAW/R/713.jpg,R,yellow_rust,other_wheat_condition,0.9734,True,other_wheat_condition,False,0.0033,0.0046,0.0187,0.9734
+RAW/RAW/R/61.jpg,R,yellow_rust,other_wheat_condition,0.697,False,ABSTAIN,False,0.0499,0.0224,0.2308,0.697
+RAW/RAW/R/992.jpg,R,yellow_rust,other_wheat_condition,0.862,True,other_wheat_condition,False,0.0648,0.0036,0.0696,0.862
+RAW/RAW/R/137.jpg,R,yellow_rust,other_wheat_condition,0.9782,True,other_wheat_condition,False,0.0054,0.0011,0.0153,0.9782
+RAW/RAW/R/891.jpg,R,yellow_rust,other_wheat_condition,0.4698,False,ABSTAIN,False,0.1095,0.0187,0.402,0.4698
+RAW/RAW/R/703.jpg,R,yellow_rust,other_wheat_condition,0.9563,True,other_wheat_condition,False,0.0125,0.0015,0.0297,0.9563
+RAW/RAW/R/376.jpg,R,yellow_rust,other_wheat_condition,0.7789,True,other_wheat_condition,False,0.0219,0.0065,0.1928,0.7789
+RAW/RAW/R/46 (2).jpg,R,yellow_rust,other_wheat_condition,0.7813,True,other_wheat_condition,False,0.1227,0.007,0.089,0.7813
+RAW/RAW/R/620.jpg,R,yellow_rust,other_wheat_condition,0.9557,True,other_wheat_condition,False,0.0168,0.0007,0.0267,0.9557
+RAW/RAW/R/732 (2).jpg,R,yellow_rust,other_wheat_condition,0.8588,True,other_wheat_condition,False,0.0347,0.0175,0.089,0.8588
+RAW/RAW/MR/74.jpg,MR,yellow_rust,other_wheat_condition,0.9772,True,other_wheat_condition,False,0.0056,0.0005,0.0167,0.9772
+RAW/RAW/MR/92 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7979,True,other_wheat_condition,False,0.0508,0.003,0.1483,0.7979
+RAW/RAW/MR/197 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8546,True,other_wheat_condition,False,0.0799,0.0202,0.0452,0.8546
+RAW/RAW/MR/55 (2).jpg,MR,yellow_rust,other_wheat_condition,0.6308,False,ABSTAIN,False,0.0866,0.0073,0.2753,0.6308
+RAW/RAW/MR/202.jpg,MR,yellow_rust,other_wheat_condition,0.7377,False,ABSTAIN,False,0.0101,0.0106,0.2415,0.7377
+RAW/RAW/MR/49 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8913,True,other_wheat_condition,False,0.0091,0.005,0.0945,0.8913
+RAW/RAW/MR/200.jpg,MR,yellow_rust,other_wheat_condition,0.8135,True,other_wheat_condition,False,0.0575,0.0064,0.1226,0.8135
+RAW/RAW/MR/119 (3).jpg,MR,yellow_rust,other_wheat_condition,0.997,True,other_wheat_condition,False,0.0008,0.0002,0.002,0.997
+RAW/RAW/MR/494.jpg,MR,yellow_rust,other_wheat_condition,0.9663,True,other_wheat_condition,False,0.0172,0.004,0.0125,0.9663
+RAW/RAW/MR/1182.jpg,MR,yellow_rust,septoria,0.7572,True,septoria,False,0.0192,0.0275,0.7572,0.1961
+RAW/RAW/MR/225.jpg,MR,yellow_rust,other_wheat_condition,0.741,False,ABSTAIN,False,0.0134,0.0471,0.1986,0.741
+RAW/RAW/MR/198 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9593,True,other_wheat_condition,False,0.0112,0.0047,0.0249,0.9593
+RAW/RAW/MR/46.jpg,MR,yellow_rust,other_wheat_condition,0.6888,False,ABSTAIN,False,0.0375,0.0053,0.2684,0.6888
+RAW/RAW/MR/54 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7357,False,ABSTAIN,False,0.0436,0.0356,0.1851,0.7357
+RAW/RAW/MR/30.jpg,MR,yellow_rust,other_wheat_condition,0.9494,True,other_wheat_condition,False,0.0054,0.0166,0.0286,0.9494
+RAW/RAW/MR/123 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9426,True,other_wheat_condition,False,0.0063,0.0086,0.0425,0.9426
+RAW/RAW/MR/146 (3).jpg,MR,yellow_rust,other_wheat_condition,0.8387,True,other_wheat_condition,False,0.0245,0.0172,0.1196,0.8387
+RAW/RAW/MR/491.jpg,MR,yellow_rust,other_wheat_condition,0.8211,True,other_wheat_condition,False,0.076,0.0088,0.0941,0.8211
+RAW/RAW/MR/18 (2).jpg,MR,yellow_rust,other_wheat_condition,0.918,True,other_wheat_condition,False,0.0109,0.0012,0.0699,0.918
+RAW/RAW/MR/22 (2).jpg,MR,yellow_rust,other_wheat_condition,0.6721,False,ABSTAIN,False,0.0595,0.0384,0.23,0.6721
+RAW/RAW/MR/173 (2).jpg,MR,yellow_rust,other_wheat_condition,0.959,True,other_wheat_condition,False,0.005,0.0125,0.0235,0.959
+RAW/RAW/MR/187.jpg,MR,yellow_rust,other_wheat_condition,0.9566,True,other_wheat_condition,False,0.0078,0.0009,0.0347,0.9566
+RAW/RAW/MR/112 (2).jpg,MR,yellow_rust,other_wheat_condition,0.4713,False,ABSTAIN,False,0.0155,0.0447,0.4684,0.4713
+RAW/RAW/MR/89.jpg,MR,yellow_rust,other_wheat_condition,0.8265,True,other_wheat_condition,False,0.0683,0.0095,0.0957,0.8265
+RAW/RAW/MR/194.jpg,MR,yellow_rust,other_wheat_condition,0.7899,True,other_wheat_condition,False,0.0262,0.0161,0.1677,0.7899
+RAW/RAW/MR/213.jpg,MR,yellow_rust,other_wheat_condition,0.8786,True,other_wheat_condition,False,0.0436,0.0103,0.0676,0.8786
+RAW/RAW/MR/51.jpg,MR,yellow_rust,septoria,0.4953,False,ABSTAIN,False,0.0299,0.0479,0.4953,0.4268
+RAW/RAW/MR/114.jpg,MR,yellow_rust,other_wheat_condition,0.6788,False,ABSTAIN,False,0.0189,0.0509,0.2514,0.6788
+RAW/RAW/MR/249 (2).jpg,MR,yellow_rust,other_wheat_condition,0.876,True,other_wheat_condition,False,0.0117,0.01,0.1023,0.876
+RAW/RAW/MR/10 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9872,True,other_wheat_condition,False,0.001,0.0006,0.0112,0.9872
+RAW/RAW/MR/111.jpg,MR,yellow_rust,other_wheat_condition,0.8809,True,other_wheat_condition,False,0.0083,0.025,0.0857,0.8809
+RAW/RAW/MR/186 (3).jpg,MR,yellow_rust,other_wheat_condition,0.8976,True,other_wheat_condition,False,0.0489,0.0091,0.0444,0.8976
+RAW/RAW/MR/104 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8087,True,other_wheat_condition,False,0.0389,0.0419,0.1105,0.8087
+RAW/RAW/MR/14.jpg,MR,yellow_rust,other_wheat_condition,0.7555,True,other_wheat_condition,False,0.1351,0.0019,0.1075,0.7555
+RAW/RAW/MR/728 (2).jpg,MR,yellow_rust,septoria,0.4976,False,ABSTAIN,False,0.0501,0.0057,0.4976,0.4466
+RAW/RAW/MR/202 (3).jpg,MR,yellow_rust,other_wheat_condition,0.7022,False,ABSTAIN,False,0.0972,0.024,0.1767,0.7022
+RAW/RAW/MR/149.jpg,MR,yellow_rust,other_wheat_condition,0.8329,True,other_wheat_condition,False,0.0754,0.02,0.0717,0.8329
+RAW/RAW/MR/232 (2).jpg,MR,yellow_rust,other_wheat_condition,0.6937,False,ABSTAIN,False,0.0361,0.0767,0.1936,0.6937
+RAW/RAW/MR/195.jpg,MR,yellow_rust,other_wheat_condition,0.8274,True,other_wheat_condition,False,0.0162,0.0128,0.1436,0.8274
+RAW/RAW/MR/171.jpg,MR,yellow_rust,other_wheat_condition,0.9066,True,other_wheat_condition,False,0.0043,0.0054,0.0837,0.9066
+RAW/RAW/MR/105 (3).jpg,MR,yellow_rust,septoria,0.6061,False,ABSTAIN,False,0.055,0.0337,0.6061,0.3052
+RAW/RAW/MR/151.jpg,MR,yellow_rust,other_wheat_condition,0.7833,True,other_wheat_condition,False,0.0967,0.0173,0.1027,0.7833
+RAW/RAW/MR/213 (3).jpg,MR,yellow_rust,other_wheat_condition,0.9401,True,other_wheat_condition,False,0.0011,0.0164,0.0424,0.9401
+RAW/RAW/MR/36 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8976,True,other_wheat_condition,False,0.0361,0.007,0.0594,0.8976
+RAW/RAW/MR/54.jpg,MR,yellow_rust,other_wheat_condition,0.8856,True,other_wheat_condition,False,0.0192,0.0029,0.0922,0.8856
+RAW/RAW/MR/147 (3).jpg,MR,yellow_rust,other_wheat_condition,0.9495,True,other_wheat_condition,False,0.0162,0.0081,0.0262,0.9495
+RAW/RAW/MR/122.jpg,MR,yellow_rust,other_wheat_condition,0.9409,True,other_wheat_condition,False,0.0114,0.0031,0.0446,0.9409
+RAW/RAW/MR/174 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9749,True,other_wheat_condition,False,0.0046,0.0021,0.0183,0.9749
+RAW/RAW/MR/211.jpg,MR,yellow_rust,other_wheat_condition,0.7604,True,other_wheat_condition,False,0.0263,0.034,0.1793,0.7604
+RAW/RAW/MR/180.jpg,MR,yellow_rust,other_wheat_condition,0.8075,True,other_wheat_condition,False,0.0087,0.0076,0.1761,0.8075
+RAW/RAW/MR/16 (2).jpg,MR,yellow_rust,other_wheat_condition,0.936,True,other_wheat_condition,False,0.0236,0.0026,0.0379,0.936
+RAW/RAW/MR/86.jpg,MR,yellow_rust,other_wheat_condition,0.6756,False,ABSTAIN,False,0.0196,0.0187,0.2862,0.6756
+RAW/RAW/MR/64.jpg,MR,yellow_rust,other_wheat_condition,0.865,True,other_wheat_condition,False,0.0515,0.0026,0.0808,0.865
+RAW/RAW/MR/142 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8603,True,other_wheat_condition,False,0.0579,0.0173,0.0645,0.8603
+RAW/RAW/MR/193 (2).jpg,MR,yellow_rust,other_wheat_condition,0.5995,False,ABSTAIN,False,0.0235,0.0585,0.3185,0.5995
+RAW/RAW/MR/40 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8577,True,other_wheat_condition,False,0.0573,0.0082,0.0768,0.8577
+RAW/RAW/MR/164.jpg,MR,yellow_rust,other_wheat_condition,0.7904,True,other_wheat_condition,False,0.1119,0.0116,0.0861,0.7904
+RAW/RAW/MR/120.jpg,MR,yellow_rust,other_wheat_condition,0.8028,True,other_wheat_condition,False,0.0832,0.0038,0.1102,0.8028
+RAW/RAW/MR/5 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8794,True,other_wheat_condition,False,0.0637,0.0059,0.0511,0.8794
+RAW/RAW/MR/26.jpg,MR,yellow_rust,other_wheat_condition,0.9278,True,other_wheat_condition,False,0.0305,0.0039,0.0377,0.9278
+RAW/RAW/MR/212 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7858,True,other_wheat_condition,False,0.0163,0.0195,0.1784,0.7858
+RAW/RAW/MR/959.jpg,MR,yellow_rust,other_wheat_condition,0.7927,True,other_wheat_condition,False,0.0408,0.039,0.1275,0.7927
+RAW/RAW/MR/1.jpg,MR,yellow_rust,other_wheat_condition,0.8654,True,other_wheat_condition,False,0.0684,0.0049,0.0614,0.8654
+RAW/RAW/MR/34.jpg,MR,yellow_rust,other_wheat_condition,0.8007,True,other_wheat_condition,False,0.1004,0.0013,0.0976,0.8007
+RAW/RAW/MR/153.jpg,MR,yellow_rust,other_wheat_condition,0.944,True,other_wheat_condition,False,0.0077,0.0091,0.0392,0.944
+RAW/RAW/MR/139 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8742,True,other_wheat_condition,False,0.067,0.0034,0.0554,0.8742
+RAW/RAW/MR/27 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7982,True,other_wheat_condition,False,0.0116,0.0161,0.1741,0.7982
+RAW/RAW/MR/20.jpg,MR,yellow_rust,other_wheat_condition,0.7976,True,other_wheat_condition,False,0.034,0.0016,0.1668,0.7976
+RAW/RAW/MR/767.jpg,MR,yellow_rust,other_wheat_condition,0.9426,True,other_wheat_condition,False,0.0295,0.0035,0.0243,0.9426
+RAW/RAW/MR/230 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8015,True,other_wheat_condition,False,0.0675,0.0137,0.1174,0.8015
+RAW/RAW/MR/190 (2).jpg,MR,yellow_rust,other_wheat_condition,0.981,True,other_wheat_condition,False,0.0056,0.0021,0.0113,0.981
+RAW/RAW/MR/52.jpg,MR,yellow_rust,other_wheat_condition,0.9702,True,other_wheat_condition,False,0.0053,0.0016,0.0229,0.9702
+RAW/RAW/MR/22.jpg,MR,yellow_rust,other_wheat_condition,0.6393,False,ABSTAIN,False,0.1864,0.0196,0.1547,0.6393
+RAW/RAW/MR/121 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9673,True,other_wheat_condition,False,0.004,0.0032,0.0255,0.9673
+RAW/RAW/MR/37 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8095,True,other_wheat_condition,False,0.01,0.012,0.1686,0.8095
+RAW/RAW/MR/110 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7818,True,other_wheat_condition,False,0.0393,0.0393,0.1396,0.7818
+RAW/RAW/MR/163 (3).jpg,MR,yellow_rust,other_wheat_condition,0.9156,True,other_wheat_condition,False,0.015,0.0056,0.0638,0.9156
+RAW/RAW/MR/26 (3).jpg,MR,yellow_rust,other_wheat_condition,0.8635,True,other_wheat_condition,False,0.0273,0.0097,0.0996,0.8635
+RAW/RAW/MR/208.jpg,MR,yellow_rust,other_wheat_condition,0.9178,True,other_wheat_condition,False,0.0216,0.0082,0.0524,0.9178
+RAW/RAW/MR/94 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7681,True,other_wheat_condition,False,0.0859,0.0061,0.1398,0.7681
+RAW/RAW/MR/842.jpg,MR,yellow_rust,other_wheat_condition,0.5829,False,ABSTAIN,False,0.013,0.0109,0.3932,0.5829
+RAW/RAW/MR/630.jpg,MR,yellow_rust,other_wheat_condition,0.6134,False,ABSTAIN,False,0.0317,0.1821,0.1728,0.6134
+RAW/RAW/MR/37.jpg,MR,yellow_rust,other_wheat_condition,0.6273,False,ABSTAIN,False,0.0934,0.0169,0.2624,0.6273
+RAW/RAW/MR/27.jpg,MR,yellow_rust,other_wheat_condition,0.8936,True,other_wheat_condition,False,0.0026,0.0758,0.0281,0.8936
+RAW/RAW/MR/447.jpg,MR,yellow_rust,other_wheat_condition,0.9463,True,other_wheat_condition,False,0.0026,0.0015,0.0495,0.9463
+RAW/RAW/MR/31.jpg,MR,yellow_rust,other_wheat_condition,0.9071,True,other_wheat_condition,False,0.0366,0.0058,0.0505,0.9071
+RAW/RAW/MR/241.jpg,MR,yellow_rust,other_wheat_condition,0.8752,True,other_wheat_condition,False,0.0286,0.0051,0.0911,0.8752
+RAW/RAW/MR/247.jpg,MR,yellow_rust,other_wheat_condition,0.5585,False,ABSTAIN,False,0.0362,0.0105,0.3948,0.5585
+RAW/RAW/MR/189 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8886,True,other_wheat_condition,False,0.0229,0.01,0.0785,0.8886
+RAW/RAW/MR/100.jpg,MR,yellow_rust,other_wheat_condition,0.824,True,other_wheat_condition,False,0.0227,0.0179,0.1353,0.824
+RAW/RAW/MR/138.jpg,MR,yellow_rust,other_wheat_condition,0.9377,True,other_wheat_condition,False,0.0333,0.0031,0.0259,0.9377
+RAW/RAW/MR/25 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9436,True,other_wheat_condition,False,0.0326,0.003,0.0208,0.9436
+RAW/RAW/MR/634.jpg,MR,yellow_rust,other_wheat_condition,0.6244,False,ABSTAIN,False,0.0824,0.0178,0.2754,0.6244
+RAW/RAW/MR/437.jpg,MR,yellow_rust,other_wheat_condition,0.9308,True,other_wheat_condition,False,0.0162,0.0087,0.0443,0.9308
+RAW/RAW/MR/977.jpg,MR,yellow_rust,septoria,0.555,False,ABSTAIN,False,0.0195,0.0006,0.555,0.425
+RAW/RAW/MR/146 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9721,True,other_wheat_condition,False,0.0068,0.0085,0.0126,0.9721
+RAW/RAW/MR/27 (4).jpg,MR,yellow_rust,other_wheat_condition,0.6101,False,ABSTAIN,False,0.005,0.1098,0.2751,0.6101
+RAW/RAW/MR/20 (3).jpg,MR,yellow_rust,other_wheat_condition,0.9083,True,other_wheat_condition,False,0.0209,0.0023,0.0686,0.9083
+RAW/RAW/MR/165.jpg,MR,yellow_rust,other_wheat_condition,0.8554,True,other_wheat_condition,False,0.0504,0.0193,0.0749,0.8554
+RAW/RAW/MR/39.jpg,MR,yellow_rust,other_wheat_condition,0.9215,True,other_wheat_condition,False,0.017,0.0022,0.0594,0.9215
+RAW/RAW/MR/770.jpg,MR,yellow_rust,other_wheat_condition,0.8832,True,other_wheat_condition,False,0.02,0.0015,0.0953,0.8832
+RAW/RAW/MR/817.jpg,MR,yellow_rust,other_wheat_condition,0.7081,False,ABSTAIN,False,0.0306,0.0082,0.2531,0.7081
+RAW/RAW/MR/172 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7828,True,other_wheat_condition,False,0.0671,0.0194,0.1307,0.7828
+RAW/RAW/MR/43 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8071,True,other_wheat_condition,False,0.1159,0.0035,0.0734,0.8071
+RAW/RAW/MR/523.jpg,MR,yellow_rust,other_wheat_condition,0.701,False,ABSTAIN,False,0.0859,0.0266,0.1865,0.701
+RAW/RAW/MR/158 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8763,True,other_wheat_condition,False,0.0319,0.0107,0.0811,0.8763
+RAW/RAW/MR/210 (3).jpg,MR,yellow_rust,other_wheat_condition,0.8283,True,other_wheat_condition,False,0.0241,0.0182,0.1294,0.8283
+RAW/RAW/MR/131.jpg,MR,yellow_rust,other_wheat_condition,0.9049,True,other_wheat_condition,False,0.006,0.0447,0.0443,0.9049
+RAW/RAW/MR/28 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8432,True,other_wheat_condition,False,0.0699,0.0084,0.0784,0.8432
+RAW/RAW/MR/142.jpg,MR,yellow_rust,other_wheat_condition,0.8368,True,other_wheat_condition,False,0.0667,0.0026,0.0939,0.8368
+RAW/RAW/MR/47.jpg,MR,yellow_rust,other_wheat_condition,0.9025,True,other_wheat_condition,False,0.0234,0.0058,0.0683,0.9025
+RAW/RAW/MR/179.jpg,MR,yellow_rust,other_wheat_condition,0.8897,True,other_wheat_condition,False,0.0103,0.0036,0.0964,0.8897
+RAW/RAW/MR/7 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8401,True,other_wheat_condition,False,0.0795,0.0163,0.0642,0.8401
+RAW/RAW/MR/42.jpg,MR,yellow_rust,other_wheat_condition,0.9154,True,other_wheat_condition,False,0.009,0.0032,0.0724,0.9154
+RAW/RAW/MR/128.jpg,MR,yellow_rust,other_wheat_condition,0.8874,True,other_wheat_condition,False,0.0157,0.0264,0.0704,0.8874
+RAW/RAW/MR/51 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9243,True,other_wheat_condition,False,0.0087,0.0016,0.0655,0.9243
+RAW/RAW/MR/136.jpg,MR,yellow_rust,other_wheat_condition,0.9025,True,other_wheat_condition,False,0.0158,0.0281,0.0536,0.9025
+RAW/RAW/MR/13 (2).jpg,MR,yellow_rust,other_wheat_condition,0.6398,False,ABSTAIN,False,0.1985,0.0219,0.1398,0.6398
+RAW/RAW/MR/11 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9824,True,other_wheat_condition,False,0.0019,0.0033,0.0124,0.9824
+RAW/RAW/MR/15 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9396,True,other_wheat_condition,False,0.0189,0.0037,0.0378,0.9396
+RAW/RAW/MR/52 (3).jpg,MR,yellow_rust,septoria,0.4816,False,ABSTAIN,False,0.0437,0.0092,0.4816,0.4655
+RAW/RAW/MR/162 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8703,True,other_wheat_condition,False,0.0268,0.0028,0.1001,0.8703
+RAW/RAW/MR/632.jpg,MR,yellow_rust,septoria,0.7219,False,ABSTAIN,False,0.0172,0.0092,0.7219,0.2517
+RAW/RAW/MR/115.jpg,MR,yellow_rust,other_wheat_condition,0.8872,True,other_wheat_condition,False,0.059,0.0053,0.0485,0.8872
+RAW/RAW/MR/8 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8118,True,other_wheat_condition,False,0.0549,0.0288,0.1045,0.8118
+RAW/RAW/MR/145 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9096,True,other_wheat_condition,False,0.0302,0.023,0.0372,0.9096
+RAW/RAW/MR/191 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7282,False,ABSTAIN,False,0.0927,0.0124,0.1668,0.7282
+RAW/RAW/MR/41.jpg,MR,yellow_rust,other_wheat_condition,0.887,True,other_wheat_condition,False,0.0086,0.0078,0.0966,0.887
+RAW/RAW/MR/48 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9835,True,other_wheat_condition,False,0.0045,0.0046,0.0074,0.9835
+RAW/RAW/MR/11.jpg,MR,yellow_rust,other_wheat_condition,0.6646,False,ABSTAIN,False,0.1156,0.0016,0.2182,0.6646
+RAW/RAW/MR/36 (3).jpg,MR,yellow_rust,other_wheat_condition,0.9345,True,other_wheat_condition,False,0.0074,0.0011,0.0571,0.9345
+RAW/RAW/MR/201.jpg,MR,yellow_rust,other_wheat_condition,0.7993,True,other_wheat_condition,False,0.0219,0.033,0.1458,0.7993
+RAW/RAW/MR/841.jpg,MR,yellow_rust,other_wheat_condition,0.8589,True,other_wheat_condition,False,0.0247,0.0045,0.1118,0.8589
+RAW/RAW/MR/218.jpg,MR,yellow_rust,other_wheat_condition,0.7886,True,other_wheat_condition,False,0.0685,0.0208,0.1221,0.7886
+RAW/RAW/MR/5.jpg,MR,yellow_rust,other_wheat_condition,0.9596,True,other_wheat_condition,False,0.0209,0.0019,0.0177,0.9596
+RAW/RAW/MR/186 (2).jpg,MR,yellow_rust,other_wheat_condition,0.6189,False,ABSTAIN,False,0.1307,0.0197,0.2306,0.6189
+RAW/RAW/MR/208 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8548,True,other_wheat_condition,False,0.0454,0.0077,0.0921,0.8548
+RAW/RAW/MR/680.jpg,MR,yellow_rust,other_wheat_condition,0.8241,True,other_wheat_condition,False,0.0319,0.0224,0.1217,0.8241
+RAW/RAW/MR/85.jpg,MR,yellow_rust,other_wheat_condition,0.6166,False,ABSTAIN,False,0.1706,0.0182,0.1945,0.6166
+RAW/RAW/MR/53.jpg,MR,yellow_rust,other_wheat_condition,0.7086,False,ABSTAIN,False,0.0428,0.0197,0.229,0.7086
+RAW/RAW/MR/61.jpg,MR,yellow_rust,other_wheat_condition,0.6834,False,ABSTAIN,False,0.0947,0.0012,0.2207,0.6834
+RAW/RAW/MR/152 (4).jpg,MR,yellow_rust,other_wheat_condition,0.9387,True,other_wheat_condition,False,0.0269,0.0171,0.0173,0.9387
+RAW/RAW/MR/694.jpg,MR,yellow_rust,other_wheat_condition,0.7854,True,other_wheat_condition,False,0.0166,0.0225,0.1755,0.7854
+RAW/RAW/MR/159 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8017,True,other_wheat_condition,False,0.0626,0.0415,0.0941,0.8017
+RAW/RAW/MR/8.jpg,MR,yellow_rust,other_wheat_condition,0.7854,True,other_wheat_condition,False,0.0687,0.01,0.1358,0.7854
+RAW/RAW/MR/333.jpg,MR,yellow_rust,other_wheat_condition,0.7311,False,ABSTAIN,False,0.02,0.0217,0.2272,0.7311
+RAW/RAW/MR/58 (2).jpg,MR,yellow_rust,other_wheat_condition,0.816,True,other_wheat_condition,False,0.0473,0.0108,0.1259,0.816
+RAW/RAW/MR/189.jpg,MR,yellow_rust,septoria,0.6109,False,ABSTAIN,False,0.0092,0.0308,0.6109,0.3491
+RAW/RAW/MR/276.jpg,MR,yellow_rust,other_wheat_condition,0.9481,True,other_wheat_condition,False,0.0146,0.0107,0.0266,0.9481
+RAW/RAW/MR/62 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8764,True,other_wheat_condition,False,0.0313,0.0082,0.0841,0.8764
+RAW/RAW/MR/189 (3).jpg,MR,yellow_rust,other_wheat_condition,0.8299,True,other_wheat_condition,False,0.048,0.0076,0.1145,0.8299
+RAW/RAW/MR/176 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9642,True,other_wheat_condition,False,0.0102,0.012,0.0137,0.9642
+RAW/RAW/MR/117.jpg,MR,yellow_rust,other_wheat_condition,0.7671,True,other_wheat_condition,False,0.0303,0.0105,0.1921,0.7671
+RAW/RAW/MR/138 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9006,True,other_wheat_condition,False,0.011,0.0037,0.0847,0.9006
+RAW/RAW/MR/23.jpg,MR,yellow_rust,other_wheat_condition,0.9249,True,other_wheat_condition,False,0.0186,0.0079,0.0486,0.9249
+RAW/RAW/MR/45 (2).jpg,MR,yellow_rust,other_wheat_condition,0.916,True,other_wheat_condition,False,0.0336,0.0025,0.0478,0.916
+RAW/RAW/MR/67.jpg,MR,yellow_rust,other_wheat_condition,0.5441,False,ABSTAIN,False,0.1423,0.0102,0.3034,0.5441
+RAW/RAW/MR/201 (2).jpg,MR,yellow_rust,other_wheat_condition,0.7136,False,ABSTAIN,False,0.1058,0.028,0.1526,0.7136
+RAW/RAW/MR/49.jpg,MR,yellow_rust,other_wheat_condition,0.8859,True,other_wheat_condition,False,0.0491,0.0014,0.0636,0.8859
+RAW/RAW/MR/123 (3).jpg,MR,yellow_rust,other_wheat_condition,0.9932,True,other_wheat_condition,False,0.0005,0.0007,0.0056,0.9932
+RAW/RAW/MR/19.jpg,MR,yellow_rust,other_wheat_condition,0.7904,True,other_wheat_condition,False,0.0635,0.0124,0.1337,0.7904
+RAW/RAW/MR/187 (3).jpg,MR,yellow_rust,other_wheat_condition,0.7983,True,other_wheat_condition,False,0.0951,0.0109,0.0957,0.7983
+RAW/RAW/MR/212.jpg,MR,yellow_rust,other_wheat_condition,0.8934,True,other_wheat_condition,False,0.0345,0.0078,0.0643,0.8934
+RAW/RAW/MR/178 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8415,True,other_wheat_condition,False,0.0375,0.0068,0.1141,0.8415
+RAW/RAW/MR/99 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8496,True,other_wheat_condition,False,0.0205,0.003,0.1269,0.8496
+RAW/RAW/MR/213 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9585,True,other_wheat_condition,False,0.0192,0.0049,0.0174,0.9585
+RAW/RAW/MR/30 (4).jpg,MR,yellow_rust,other_wheat_condition,0.8323,True,other_wheat_condition,False,0.004,0.0073,0.1563,0.8323
+RAW/RAW/MR/14 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9429,True,other_wheat_condition,False,0.0059,0.005,0.0462,0.9429
+RAW/RAW/MR/1292.jpg,MR,yellow_rust,other_wheat_condition,0.9689,True,other_wheat_condition,False,0.005,0.0004,0.0258,0.9689
+RAW/RAW/MR/237.jpg,MR,yellow_rust,other_wheat_condition,0.7782,True,other_wheat_condition,False,0.0307,0.0194,0.1717,0.7782
+RAW/RAW/MR/243.jpg,MR,yellow_rust,other_wheat_condition,0.4541,False,ABSTAIN,False,0.2819,0.0235,0.2405,0.4541
+RAW/RAW/MR/46 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8573,True,other_wheat_condition,False,0.0473,0.0034,0.0921,0.8573
+RAW/RAW/MR/193.jpg,MR,yellow_rust,other_wheat_condition,0.9525,True,other_wheat_condition,False,0.0059,0.0068,0.0348,0.9525
+RAW/RAW/MR/66.jpg,MR,yellow_rust,other_wheat_condition,0.9465,True,other_wheat_condition,False,0.0078,0.003,0.0426,0.9465
+RAW/RAW/MR/152.jpg,MR,yellow_rust,other_wheat_condition,0.9193,True,other_wheat_condition,False,0.0049,0.0099,0.0658,0.9193
+RAW/RAW/MR/1 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8414,True,other_wheat_condition,False,0.023,0.008,0.1276,0.8414
+RAW/RAW/MR/260.jpg,MR,yellow_rust,other_wheat_condition,0.6909,False,ABSTAIN,False,0.0115,0.0036,0.294,0.6909
+RAW/RAW/MR/106 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9886,True,other_wheat_condition,False,0.0018,0.0004,0.0092,0.9886
+RAW/RAW/MR/24 (2).jpg,MR,yellow_rust,other_wheat_condition,0.876,True,other_wheat_condition,False,0.0218,0.0134,0.0888,0.876
+RAW/RAW/MR/612.jpg,MR,yellow_rust,other_wheat_condition,0.5316,False,ABSTAIN,False,0.0373,0.0676,0.3635,0.5316
+RAW/RAW/MR/23 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9617,True,other_wheat_condition,False,0.001,0.0001,0.0372,0.9617
+RAW/RAW/MR/119 (4).jpg,MR,yellow_rust,other_wheat_condition,0.8929,True,other_wheat_condition,False,0.0082,0.003,0.0958,0.8929
+RAW/RAW/MR/51 (3).jpg,MR,yellow_rust,other_wheat_condition,0.7059,False,ABSTAIN,False,0.0691,0.0034,0.2216,0.7059
+RAW/RAW/MR/227.jpg,MR,yellow_rust,other_wheat_condition,0.5469,False,ABSTAIN,False,0.1156,0.0111,0.3264,0.5469
+RAW/RAW/MR/137.jpg,MR,yellow_rust,other_wheat_condition,0.8516,True,other_wheat_condition,False,0.0239,0.0119,0.1126,0.8516
+RAW/RAW/MR/35 (2).jpg,MR,yellow_rust,other_wheat_condition,0.8049,True,other_wheat_condition,False,0.0536,0.013,0.1284,0.8049
+RAW/RAW/MR/174.jpg,MR,yellow_rust,other_wheat_condition,0.7483,False,ABSTAIN,False,0.0481,0.0271,0.1765,0.7483
+RAW/RAW/MR/124.jpg,MR,yellow_rust,other_wheat_condition,0.5848,False,ABSTAIN,False,0.0782,0.0125,0.3244,0.5848
+RAW/RAW/MR/60 (2).jpg,MR,yellow_rust,other_wheat_condition,0.9942,True,other_wheat_condition,False,0.0009,0.0002,0.0047,0.9942
+RAW/RAW/MR/39 (2).jpg,MR,yellow_rust,other_wheat_condition,0.85,True,other_wheat_condition,False,0.0292,0.0143,0.1065,0.85
+RAW/RAW/MR/815 (2).jpg,MR,yellow_rust,other_wheat_condition,0.976,True,other_wheat_condition,False,0.0009,0.0049,0.0181,0.976
+RAW/RAW/MR/501.jpg,MR,yellow_rust,other_wheat_condition,0.8601,True,other_wheat_condition,False,0.0083,0.0055,0.1261,0.8601
+RAW/RAW/MR/192.jpg,MR,yellow_rust,other_wheat_condition,0.9644,True,other_wheat_condition,False,0.0082,0.0014,0.0259,0.9644
+RAW/RAW/MR/170.jpg,MR,yellow_rust,other_wheat_condition,0.9447,True,other_wheat_condition,False,0.0147,0.0025,0.0382,0.9447
+RAW/RAW/MR/321.jpg,MR,yellow_rust,other_wheat_condition,0.66,False,ABSTAIN,False,0.0061,0.0042,0.3297,0.66
+RAW/RAW/MR/96 (3).jpg,MR,yellow_rust,other_wheat_condition,0.599,False,ABSTAIN,False,0.036,0.0649,0.3001,0.599
+RAW/RAW/MR/235 (2).jpg,MR,yellow_rust,other_wheat_condition,0.84,True,other_wheat_condition,False,0.0191,0.0182,0.1227,0.84
+RAW/RAW/MR/140 (2).jpg,MR,yellow_rust,other_wheat_condition,0.923,True,other_wheat_condition,False,0.012,0.0166,0.0483,0.923
+RAW/RAW/MR/86 (3).jpg,MR,yellow_rust,other_wheat_condition,0.9921,True,other_wheat_condition,False,0.0006,0.0012,0.0061,0.9921
+RAW/RAW/MR/157 (4).jpg,MR,yellow_rust,other_wheat_condition,0.789,True,other_wheat_condition,False,0.0133,0.0145,0.1832,0.789
+RAW/RAW/MRMS/120 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9339,True,other_wheat_condition,False,0.0125,0.0077,0.0458,0.9339
+RAW/RAW/MRMS/178 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6948,False,ABSTAIN,False,0.0473,0.0351,0.2228,0.6948
+RAW/RAW/MRMS/69 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.964,True,other_wheat_condition,False,0.0044,0.0127,0.0189,0.964
+RAW/RAW/MRMS/168 (2).jpg,MR-MS,yellow_rust,septoria,0.5782,False,ABSTAIN,False,0.0217,0.0563,0.5782,0.3438
+RAW/RAW/MRMS/92.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8703,True,other_wheat_condition,False,0.0056,0.0055,0.1187,0.8703
+RAW/RAW/MRMS/169.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8978,True,other_wheat_condition,False,0.0249,0.0048,0.0725,0.8978
+RAW/RAW/MRMS/161 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9636,True,other_wheat_condition,False,0.0129,0.0065,0.0171,0.9636
+RAW/RAW/MRMS/16 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7145,False,ABSTAIN,False,0.0211,0.0131,0.2513,0.7145
+RAW/RAW/MRMS/346.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8576,True,other_wheat_condition,False,0.0115,0.0357,0.0953,0.8576
+RAW/RAW/MRMS/71 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6134,False,ABSTAIN,False,0.0071,0.0851,0.2944,0.6134
+RAW/RAW/MRMS/265.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7022,False,ABSTAIN,False,0.0799,0.0115,0.2064,0.7022
+RAW/RAW/MRMS/1.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9141,True,other_wheat_condition,False,0.0044,0.0045,0.077,0.9141
+RAW/RAW/MRMS/819.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9894,True,other_wheat_condition,False,0.0016,0.0017,0.0074,0.9894
+RAW/RAW/MRMS/228.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7783,True,other_wheat_condition,False,0.0122,0.0335,0.176,0.7783
+RAW/RAW/MRMS/112 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.5133,False,ABSTAIN,False,0.0121,0.0051,0.4696,0.5133
+RAW/RAW/MRMS/5 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8856,True,other_wheat_condition,False,0.0182,0.0241,0.0721,0.8856
+RAW/RAW/MRMS/1206.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9504,True,other_wheat_condition,False,0.0014,0.0239,0.0243,0.9504
+RAW/RAW/MRMS/768.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9872,True,other_wheat_condition,False,0.0014,0.0004,0.0111,0.9872
+RAW/RAW/MRMS/16 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9246,True,other_wheat_condition,False,0.0029,0.0011,0.0714,0.9246
+RAW/RAW/MRMS/127.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7509,True,other_wheat_condition,False,0.0212,0.0412,0.1866,0.7509
+RAW/RAW/MRMS/867 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6024,False,ABSTAIN,False,0.0159,0.0348,0.3468,0.6024
+RAW/RAW/MRMS/40.jpg,MR-MS,yellow_rust,other_wheat_condition,0.5838,False,ABSTAIN,False,0.0114,0.0671,0.3377,0.5838
+RAW/RAW/MRMS/125 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9274,True,other_wheat_condition,False,0.0061,0.0108,0.0557,0.9274
+RAW/RAW/MRMS/177.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7501,True,other_wheat_condition,False,0.0641,0.0166,0.1691,0.7501
+RAW/RAW/MRMS/637.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9679,True,other_wheat_condition,False,0.0023,0.0106,0.0192,0.9679
+RAW/RAW/MRMS/72.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7206,False,ABSTAIN,False,0.0383,0.0534,0.1877,0.7206
+RAW/RAW/MRMS/52 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8305,True,other_wheat_condition,False,0.0353,0.0094,0.1248,0.8305
+RAW/RAW/MRMS/1 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9192,True,other_wheat_condition,False,0.0306,0.0164,0.0337,0.9192
+RAW/RAW/MRMS/45.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9244,True,other_wheat_condition,False,0.0221,0.0034,0.0501,0.9244
+RAW/RAW/MRMS/718.jpg,MR-MS,yellow_rust,septoria,0.5635,False,ABSTAIN,False,0.0134,0.0278,0.5635,0.3953
+RAW/RAW/MRMS/91.jpg,MR-MS,yellow_rust,other_wheat_condition,0.6377,False,ABSTAIN,False,0.0057,0.042,0.3147,0.6377
+RAW/RAW/MRMS/643.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9654,True,other_wheat_condition,False,0.006,0.0054,0.0233,0.9654
+RAW/RAW/MRMS/141 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8815,True,other_wheat_condition,False,0.0136,0.0089,0.096,0.8815
+RAW/RAW/MRMS/9.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8456,True,other_wheat_condition,False,0.0024,0.0079,0.1441,0.8456
+RAW/RAW/MRMS/17.jpg,MR-MS,yellow_rust,other_wheat_condition,0.6907,False,ABSTAIN,False,0.0028,0.0223,0.2843,0.6907
+RAW/RAW/MRMS/40 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7981,True,other_wheat_condition,False,0.0084,0.0089,0.1846,0.7981
+RAW/RAW/MRMS/21 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8329,True,other_wheat_condition,False,0.0036,0.0063,0.1572,0.8329
+RAW/RAW/MRMS/441 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8243,True,other_wheat_condition,False,0.0125,0.0842,0.079,0.8243
+RAW/RAW/MRMS/73.jpg,MR-MS,yellow_rust,septoria,0.8984,True,septoria,False,0.0053,0.0129,0.8984,0.0834
+RAW/RAW/MRMS/89 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9397,True,other_wheat_condition,False,0.0042,0.0093,0.0467,0.9397
+RAW/RAW/MRMS/246.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9151,True,other_wheat_condition,False,0.0041,0.0197,0.0612,0.9151
+RAW/RAW/MRMS/219 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8728,True,other_wheat_condition,False,0.0106,0.0111,0.1056,0.8728
+RAW/RAW/MRMS/79 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8479,True,other_wheat_condition,False,0.0033,0.0195,0.1294,0.8479
+RAW/RAW/MRMS/500 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7714,True,other_wheat_condition,False,0.0324,0.0337,0.1625,0.7714
+RAW/RAW/MRMS/152 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6361,False,ABSTAIN,False,0.0215,0.0154,0.327,0.6361
+RAW/RAW/MRMS/10 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9352,True,other_wheat_condition,False,0.0114,0.0014,0.0521,0.9352
+RAW/RAW/MRMS/56.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9066,True,other_wheat_condition,False,0.0035,0.0329,0.057,0.9066
+RAW/RAW/MRMS/167.jpg,MR-MS,yellow_rust,other_wheat_condition,0.881,True,other_wheat_condition,False,0.0317,0.0061,0.0812,0.881
+RAW/RAW/MRMS/2 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.5058,False,ABSTAIN,False,0.0204,0.0358,0.4381,0.5058
+RAW/RAW/MRMS/226 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9215,True,other_wheat_condition,False,0.0043,0.0075,0.0668,0.9215
+RAW/RAW/MRMS/1100.jpg,MR-MS,yellow_rust,other_wheat_condition,0.658,False,ABSTAIN,False,0.0901,0.0089,0.2431,0.658
+RAW/RAW/MRMS/1212.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9733,True,other_wheat_condition,False,0.0015,0.0014,0.0238,0.9733
+RAW/RAW/MRMS/211 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.5868,False,ABSTAIN,False,0.0244,0.0395,0.3492,0.5868
+RAW/RAW/MRMS/228 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7921,True,other_wheat_condition,False,0.0089,0.0215,0.1774,0.7921
+RAW/RAW/MRMS/129 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9785,True,other_wheat_condition,False,0.0021,0.0018,0.0176,0.9785
+RAW/RAW/MRMS/130 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7512,True,other_wheat_condition,False,0.0134,0.0143,0.2211,0.7512
+RAW/RAW/MRMS/232 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6958,False,ABSTAIN,False,0.0103,0.0505,0.2434,0.6958
+RAW/RAW/MRMS/705 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6691,False,ABSTAIN,False,0.0941,0.0071,0.2297,0.6691
+RAW/RAW/MRMS/62 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.902,True,other_wheat_condition,False,0.0177,0.0066,0.0737,0.902
+RAW/RAW/MRMS/236.jpg,MR-MS,yellow_rust,septoria,0.5963,False,ABSTAIN,False,0.0065,0.0297,0.5963,0.3675
+RAW/RAW/MRMS/601.jpg,MR-MS,yellow_rust,septoria,0.6592,False,ABSTAIN,False,0.061,0.0286,0.6592,0.2512
+RAW/RAW/MRMS/25 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9484,True,other_wheat_condition,False,0.0051,0.0069,0.0396,0.9484
+RAW/RAW/MRMS/132 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7901,True,other_wheat_condition,False,0.0379,0.0515,0.1206,0.7901
+RAW/RAW/MRMS/114 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9391,True,other_wheat_condition,False,0.0043,0.0163,0.0402,0.9391
+RAW/RAW/MRMS/39 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9645,True,other_wheat_condition,False,0.0014,0.0124,0.0217,0.9645
+RAW/RAW/MRMS/107.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7463,False,ABSTAIN,False,0.0064,0.0075,0.2397,0.7463
+RAW/RAW/MRMS/139 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9587,True,other_wheat_condition,False,0.0029,0.0174,0.021,0.9587
+RAW/RAW/MRMS/124 (4).jpg,MR-MS,yellow_rust,septoria,0.6301,False,ABSTAIN,False,0.0243,0.0259,0.6301,0.3197
+RAW/RAW/MRMS/164 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8244,True,other_wheat_condition,False,0.011,0.0345,0.1302,0.8244
+RAW/RAW/MRMS/234.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8467,True,other_wheat_condition,False,0.0242,0.0032,0.1258,0.8467
+RAW/RAW/MRMS/739.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9041,True,other_wheat_condition,False,0.0073,0.0172,0.0713,0.9041
+RAW/RAW/MRMS/219.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8355,True,other_wheat_condition,False,0.0061,0.01,0.1483,0.8355
+RAW/RAW/MRMS/533.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7307,False,ABSTAIN,False,0.0196,0.0037,0.246,0.7307
+RAW/RAW/MRMS/289.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9817,True,other_wheat_condition,False,0.0016,0.0018,0.0149,0.9817
+RAW/RAW/MRMS/173 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7873,True,other_wheat_condition,False,0.0254,0.0053,0.182,0.7873
+RAW/RAW/MRMS/121.jpg,MR-MS,yellow_rust,other_wheat_condition,0.859,True,other_wheat_condition,False,0.0226,0.0176,0.1008,0.859
+RAW/RAW/MRMS/813.jpg,MR-MS,yellow_rust,other_wheat_condition,0.6204,False,ABSTAIN,False,0.0112,0.0118,0.3566,0.6204
+RAW/RAW/MRMS/229.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7865,True,other_wheat_condition,False,0.026,0.0256,0.162,0.7865
+RAW/RAW/MRMS/1264.jpg,MR-MS,yellow_rust,other_wheat_condition,0.899,True,other_wheat_condition,False,0.0442,0.0041,0.0527,0.899
+RAW/RAW/MRMS/48.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8813,True,other_wheat_condition,False,0.0361,0.0176,0.065,0.8813
+RAW/RAW/MRMS/29.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8835,True,other_wheat_condition,False,0.0136,0.0104,0.0926,0.8835
+RAW/RAW/MRMS/74 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.5541,False,ABSTAIN,False,0.0665,0.0324,0.347,0.5541
+RAW/RAW/MRMS/91 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.952,True,other_wheat_condition,False,0.0072,0.0286,0.0123,0.952
+RAW/RAW/MRMS/59.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8926,True,other_wheat_condition,False,0.0072,0.0351,0.065,0.8926
+RAW/RAW/MRMS/188.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8573,True,other_wheat_condition,False,0.0139,0.054,0.0749,0.8573
+RAW/RAW/MRMS/588.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9222,True,other_wheat_condition,False,0.0026,0.0415,0.0336,0.9222
+RAW/RAW/MRMS/24 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9638,True,other_wheat_condition,False,0.0052,0.0141,0.0168,0.9638
+RAW/RAW/MRMS/88.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8995,True,other_wheat_condition,False,0.0116,0.0254,0.0635,0.8995
+RAW/RAW/MRMS/127 (6).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8284,True,other_wheat_condition,False,0.0122,0.0061,0.1532,0.8284
+RAW/RAW/MRMS/140 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6298,False,ABSTAIN,False,0.031,0.0173,0.3219,0.6298
+RAW/RAW/MRMS/22 (6).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9048,True,other_wheat_condition,False,0.0116,0.0057,0.0779,0.9048
+RAW/RAW/MRMS/811.jpg,MR-MS,yellow_rust,septoria,0.6677,False,ABSTAIN,False,0.0184,0.0469,0.6677,0.267
+RAW/RAW/MRMS/1 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9244,True,other_wheat_condition,False,0.0051,0.0149,0.0555,0.9244
+RAW/RAW/MRMS/195 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9291,True,other_wheat_condition,False,0.0101,0.0209,0.0399,0.9291
+RAW/RAW/MRMS/127 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9123,True,other_wheat_condition,False,0.0054,0.0047,0.0776,0.9123
+RAW/RAW/MRMS/720.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8738,True,other_wheat_condition,False,0.007,0.0035,0.1157,0.8738
+RAW/RAW/MRMS/72 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9378,True,other_wheat_condition,False,0.0172,0.0029,0.0421,0.9378
+RAW/RAW/MRMS/595.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9012,True,other_wheat_condition,False,0.0142,0.0117,0.073,0.9012
+RAW/RAW/MRMS/108 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7953,True,other_wheat_condition,False,0.0025,0.1025,0.0998,0.7953
+RAW/RAW/MRMS/968.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8648,True,other_wheat_condition,False,0.0124,0.0024,0.1203,0.8648
+RAW/RAW/MRMS/196 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6924,False,ABSTAIN,False,0.0722,0.0417,0.1938,0.6924
+RAW/RAW/MRMS/169 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.518,False,ABSTAIN,False,0.1351,0.0266,0.3203,0.518
+RAW/RAW/MRMS/158.jpg,MR-MS,yellow_rust,other_wheat_condition,0.6935,False,ABSTAIN,False,0.0127,0.0106,0.2832,0.6935
+RAW/RAW/MRMS/1194.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8523,True,other_wheat_condition,False,0.0608,0.0152,0.0717,0.8523
+RAW/RAW/MRMS/136.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7973,True,other_wheat_condition,False,0.0257,0.0039,0.1731,0.7973
+RAW/RAW/MRMS/729 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.5776,False,ABSTAIN,False,0.0712,0.0184,0.3329,0.5776
+RAW/RAW/MRMS/159 (7).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8294,True,other_wheat_condition,False,0.0273,0.002,0.1412,0.8294
+RAW/RAW/MRMS/230.jpg,MR-MS,yellow_rust,septoria,0.5151,False,ABSTAIN,False,0.0202,0.0577,0.5151,0.407
+RAW/RAW/MRMS/696.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7169,False,ABSTAIN,False,0.0175,0.0467,0.219,0.7169
+RAW/RAW/MRMS/25 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9758,True,other_wheat_condition,False,0.0028,0.0031,0.0183,0.9758
+RAW/RAW/MRMS/109 (7).jpg,MR-MS,yellow_rust,other_wheat_condition,0.931,True,other_wheat_condition,False,0.0074,0.0025,0.0591,0.931
+RAW/RAW/MRMS/659 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7869,True,other_wheat_condition,False,0.0431,0.0157,0.1544,0.7869
+RAW/RAW/MRMS/624 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9368,True,other_wheat_condition,False,0.0085,0.0133,0.0414,0.9368
+RAW/RAW/MRMS/400.jpg,MR-MS,yellow_rust,other_wheat_condition,0.6548,False,ABSTAIN,False,0.0784,0.0297,0.2371,0.6548
+RAW/RAW/MRMS/38.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8597,True,other_wheat_condition,False,0.0233,0.0312,0.0858,0.8597
+RAW/RAW/MRMS/56 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8071,True,other_wheat_condition,False,0.0273,0.0042,0.1615,0.8071
+RAW/RAW/MRMS/1199.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7391,False,ABSTAIN,False,0.0104,0.0228,0.2278,0.7391
+RAW/RAW/MRMS/50.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8043,True,other_wheat_condition,False,0.0282,0.0424,0.1251,0.8043
+RAW/RAW/MRMS/315.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8133,True,other_wheat_condition,False,0.0471,0.0125,0.1271,0.8133
+RAW/RAW/MRMS/49.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7252,False,ABSTAIN,False,0.0163,0.032,0.2266,0.7252
+RAW/RAW/MRMS/317.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7399,False,ABSTAIN,False,0.0533,0.0041,0.2026,0.7399
+RAW/RAW/MRMS/101.jpg,MR-MS,yellow_rust,other_wheat_condition,0.5847,False,ABSTAIN,False,0.062,0.0183,0.3351,0.5847
+RAW/RAW/MRMS/206.jpg,MR-MS,yellow_rust,other_wheat_condition,0.791,True,other_wheat_condition,False,0.0065,0.1223,0.0802,0.791
+RAW/RAW/MRMS/19 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8207,True,other_wheat_condition,False,0.0404,0.0207,0.1182,0.8207
+RAW/RAW/MRMS/272.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8919,True,other_wheat_condition,False,0.0528,0.0013,0.054,0.8919
+RAW/RAW/MRMS/243.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8433,True,other_wheat_condition,False,0.0108,0.0265,0.1194,0.8433
+RAW/RAW/MRMS/253 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8468,True,other_wheat_condition,False,0.0308,0.0114,0.111,0.8468
+RAW/RAW/MRMS/97.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7528,True,other_wheat_condition,False,0.0325,0.0169,0.1979,0.7528
+RAW/RAW/MRMS/27 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8737,True,other_wheat_condition,False,0.0083,0.0085,0.1095,0.8737
+RAW/RAW/MRMS/149 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9358,True,other_wheat_condition,False,0.0053,0.0165,0.0424,0.9358
+RAW/RAW/MRMS/52.jpg,MR-MS,yellow_rust,other_wheat_condition,0.904,True,other_wheat_condition,False,0.0186,0.0235,0.0539,0.904
+RAW/RAW/MRMS/47 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8259,True,other_wheat_condition,False,0.0223,0.0148,0.1371,0.8259
+RAW/RAW/MRMS/233 (3).jpg,MR-MS,yellow_rust,septoria,0.4593,False,ABSTAIN,False,0.0235,0.0956,0.4593,0.4215
+RAW/RAW/MRMS/1132.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9804,True,other_wheat_condition,False,0.0018,0.0012,0.0166,0.9804
+RAW/RAW/MRMS/43 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6792,False,ABSTAIN,False,0.0715,0.0323,0.2169,0.6792
+RAW/RAW/MRMS/473.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9354,True,other_wheat_condition,False,0.0261,0.0159,0.0226,0.9354
+RAW/RAW/MRMS/53 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7894,True,other_wheat_condition,False,0.0089,0.017,0.1846,0.7894
+RAW/RAW/MRMS/108 (6).jpg,MR-MS,yellow_rust,other_wheat_condition,0.776,True,other_wheat_condition,False,0.0109,0.0241,0.189,0.776
+RAW/RAW/MRMS/190.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8767,True,other_wheat_condition,False,0.0052,0.0116,0.1066,0.8767
+RAW/RAW/MRMS/165 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9469,True,other_wheat_condition,False,0.0059,0.0054,0.0418,0.9469
+RAW/RAW/MRMS/33 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.973,True,other_wheat_condition,False,0.0009,0.0061,0.02,0.973
+RAW/RAW/MRMS/164 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9468,True,other_wheat_condition,False,0.0122,0.0107,0.0304,0.9468
+RAW/RAW/MRMS/422.jpg,MR-MS,yellow_rust,other_wheat_condition,0.7649,True,other_wheat_condition,False,0.0132,0.0149,0.207,0.7649
+RAW/RAW/MRMS/90.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9066,True,other_wheat_condition,False,0.0011,0.0038,0.0885,0.9066
+RAW/RAW/MRMS/896.jpg,MR-MS,yellow_rust,other_wheat_condition,0.5557,False,ABSTAIN,False,0.0659,0.0223,0.356,0.5557
+RAW/RAW/MRMS/172.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9656,True,other_wheat_condition,False,0.0078,0.0038,0.0228,0.9656
+RAW/RAW/MRMS/154.jpg,MR-MS,yellow_rust,other_wheat_condition,0.6535,False,ABSTAIN,False,0.013,0.0429,0.2906,0.6535
+RAW/RAW/MRMS/182.jpg,MR-MS,yellow_rust,other_wheat_condition,0.849,True,other_wheat_condition,False,0.0194,0.0061,0.1254,0.849
+RAW/RAW/MRMS/137 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.5272,False,ABSTAIN,False,0.0707,0.1083,0.2938,0.5272
+RAW/RAW/MRMS/79 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7912,True,other_wheat_condition,False,0.0377,0.0231,0.148,0.7912
+RAW/RAW/MRMS/109 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8598,True,other_wheat_condition,False,0.0131,0.0077,0.1195,0.8598
+RAW/RAW/MRMS/225 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7125,False,ABSTAIN,False,0.0218,0.0744,0.1914,0.7125
+RAW/RAW/MRMS/178 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6069,False,ABSTAIN,False,0.0139,0.0538,0.3253,0.6069
+RAW/RAW/MRMS/982.jpg,MR-MS,yellow_rust,other_wheat_condition,0.783,True,other_wheat_condition,False,0.1211,0.0132,0.0827,0.783
+RAW/RAW/MRMS/573 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8699,True,other_wheat_condition,False,0.0255,0.0205,0.0841,0.8699
+RAW/RAW/MRMS/145 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.5323,False,ABSTAIN,False,0.0472,0.0051,0.4155,0.5323
+RAW/RAW/MRMS/797.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9501,True,other_wheat_condition,False,0.006,0.0178,0.0261,0.9501
+RAW/RAW/MRMS/816.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9911,True,other_wheat_condition,False,0.0022,0.0013,0.0054,0.9911
+RAW/RAW/MRMS/138 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8593,True,other_wheat_condition,False,0.0301,0.0065,0.1041,0.8593
+RAW/RAW/MRMS/44 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6688,False,ABSTAIN,False,0.0741,0.0078,0.2493,0.6688
+RAW/RAW/MRMS/593.jpg,MR-MS,yellow_rust,other_wheat_condition,0.5297,False,ABSTAIN,False,0.0413,0.0453,0.3837,0.5297
+RAW/RAW/MRMS/15 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.765,True,other_wheat_condition,False,0.0108,0.0017,0.2226,0.765
+RAW/RAW/MRMS/200.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8494,True,other_wheat_condition,False,0.0136,0.0187,0.1184,0.8494
+RAW/RAW/MRMS/211.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9003,True,other_wheat_condition,False,0.006,0.009,0.0846,0.9003
+RAW/RAW/MRMS/116 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7675,True,other_wheat_condition,False,0.0021,0.0007,0.2297,0.7675
+RAW/RAW/MRMS/105.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9709,True,other_wheat_condition,False,0.0032,0.004,0.0218,0.9709
+RAW/RAW/MRMS/26.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8018,True,other_wheat_condition,False,0.0292,0.0163,0.1527,0.8018
+RAW/RAW/MRMS/420 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9115,True,other_wheat_condition,False,0.001,0.0257,0.0619,0.9115
+RAW/RAW/MRMS/80 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.5824,False,ABSTAIN,False,0.0166,0.0158,0.3852,0.5824
+RAW/RAW/MRMS/1296.jpg,MR-MS,yellow_rust,other_wheat_condition,0.6779,False,ABSTAIN,False,0.068,0.0146,0.2395,0.6779
+RAW/RAW/MRMS/109 (6).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8634,True,other_wheat_condition,False,0.0245,0.0065,0.1056,0.8634
+RAW/RAW/MRMS/716.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8565,True,other_wheat_condition,False,0.0244,0.0033,0.1158,0.8565
+RAW/RAW/MRMS/741.jpg,MR-MS,yellow_rust,other_wheat_condition,0.5892,False,ABSTAIN,False,0.0014,0.0037,0.4057,0.5892
+RAW/RAW/MRMS/154 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9052,True,other_wheat_condition,False,0.0489,0.0071,0.0389,0.9052
+RAW/RAW/MRMS/179 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8784,True,other_wheat_condition,False,0.0101,0.0049,0.1066,0.8784
+RAW/RAW/MRMS/6.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8835,True,other_wheat_condition,False,0.0379,0.0155,0.0631,0.8835
+RAW/RAW/MRMS/159 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9418,True,other_wheat_condition,False,0.005,0.0219,0.0314,0.9418
+RAW/RAW/MRMS/224 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8414,True,other_wheat_condition,False,0.0222,0.021,0.1155,0.8414
+RAW/RAW/MRMS/229 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8355,True,other_wheat_condition,False,0.0407,0.0096,0.1143,0.8355
+RAW/RAW/MRMS/254.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8513,True,other_wheat_condition,False,0.0228,0.0087,0.1171,0.8513
+RAW/RAW/MRMS/175 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.7964,True,other_wheat_condition,False,0.0097,0.0609,0.133,0.7964
+RAW/RAW/MRMS/472.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8554,True,other_wheat_condition,False,0.0136,0.0191,0.1119,0.8554
+RAW/RAW/MRMS/19 (4).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8846,True,other_wheat_condition,False,0.0138,0.0237,0.0778,0.8846
+RAW/RAW/MRMS/13 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9542,True,other_wheat_condition,False,0.005,0.0008,0.04,0.9542
+RAW/RAW/MRMS/31.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8919,True,other_wheat_condition,False,0.0096,0.0443,0.0542,0.8919
+RAW/RAW/MRMS/155 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9283,True,other_wheat_condition,False,0.0087,0.0374,0.0256,0.9283
+RAW/RAW/MRMS/64.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8492,True,other_wheat_condition,False,0.0049,0.0029,0.143,0.8492
+RAW/RAW/MRMS/158 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9572,True,other_wheat_condition,False,0.0025,0.0209,0.0194,0.9572
+RAW/RAW/MRMS/268.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8694,True,other_wheat_condition,False,0.0163,0.0119,0.1023,0.8694
+RAW/RAW/MRMS/193 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8113,True,other_wheat_condition,False,0.0026,0.0095,0.1767,0.8113
+RAW/RAW/MRMS/18 (3).jpg,MR-MS,yellow_rust,other_wheat_condition,0.6864,False,ABSTAIN,False,0.0745,0.0144,0.2248,0.6864
+RAW/RAW/MRMS/212 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.9256,True,other_wheat_condition,False,0.0095,0.0123,0.0527,0.9256
+RAW/RAW/MRMS/135.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8159,True,other_wheat_condition,False,0.0348,0.023,0.1264,0.8159
+RAW/RAW/MRMS/144 (2).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8388,True,other_wheat_condition,False,0.0253,0.0422,0.0937,0.8388
+RAW/RAW/MRMS/175.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9974,True,other_wheat_condition,False,0.0011,0.0003,0.0013,0.9974
+RAW/RAW/MRMS/656.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9337,True,other_wheat_condition,False,0.0128,0.0085,0.045,0.9337
+RAW/RAW/MRMS/155.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8219,True,other_wheat_condition,False,0.0317,0.0189,0.1276,0.8219
+RAW/RAW/MRMS/132 (5).jpg,MR-MS,yellow_rust,other_wheat_condition,0.8223,True,other_wheat_condition,False,0.0076,0.0084,0.1617,0.8223
+RAW/RAW/MRMS/902.jpg,MR-MS,yellow_rust,other_wheat_condition,0.9635,True,other_wheat_condition,False,0.0022,0.0041,0.0301,0.9635
+RAW/RAW/MRMS/141.jpg,MR-MS,yellow_rust,other_wheat_condition,0.8401,True,other_wheat_condition,False,0.0405,0.0049,0.1145,0.8401
+RAW/RAW/MS/920.jpg,MS,yellow_rust,other_wheat_condition,0.987,True,other_wheat_condition,False,0.0007,0.0057,0.0066,0.987
+RAW/RAW/MS/126 (6).jpg,MS,yellow_rust,other_wheat_condition,0.9962,True,other_wheat_condition,False,0.0001,0.0008,0.0029,0.9962
+RAW/RAW/MS/126 (8).jpg,MS,yellow_rust,other_wheat_condition,0.6083,False,ABSTAIN,False,0.0047,0.0055,0.3815,0.6083
+RAW/RAW/MS/119 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9909,True,other_wheat_condition,False,0.001,0.0031,0.005,0.9909
+RAW/RAW/MS/784 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8699,True,other_wheat_condition,False,0.0175,0.0249,0.0877,0.8699
+RAW/RAW/MS/139 (3).jpg,MS,yellow_rust,other_wheat_condition,0.8457,True,other_wheat_condition,False,0.055,0.0515,0.0478,0.8457
+RAW/RAW/MS/193.jpg,MS,yellow_rust,other_wheat_condition,0.8383,True,other_wheat_condition,False,0.0101,0.0269,0.1247,0.8383
+RAW/RAW/MS/73 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9142,True,other_wheat_condition,False,0.0028,0.0302,0.0529,0.9142
+RAW/RAW/MS/90.jpg,MS,yellow_rust,other_wheat_condition,0.9883,True,other_wheat_condition,False,0.0015,0.0074,0.0028,0.9883
+RAW/RAW/MS/774.jpg,MS,yellow_rust,other_wheat_condition,0.9728,True,other_wheat_condition,False,0.0014,0.0078,0.018,0.9728
+RAW/RAW/MS/361 (2).jpg,MS,yellow_rust,other_wheat_condition,0.7645,True,other_wheat_condition,False,0.0226,0.0531,0.1598,0.7645
+RAW/RAW/MS/133 (5).jpg,MS,yellow_rust,other_wheat_condition,0.9601,True,other_wheat_condition,False,0.0041,0.0025,0.0333,0.9601
+RAW/RAW/MS/34 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9839,True,other_wheat_condition,False,0.0026,0.0093,0.0042,0.9839
+RAW/RAW/MS/368 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8948,True,other_wheat_condition,False,0.0244,0.0193,0.0615,0.8948
+RAW/RAW/MS/1084.jpg,MS,yellow_rust,other_wheat_condition,0.926,True,other_wheat_condition,False,0.018,0.0156,0.0404,0.926
+RAW/RAW/MS/571 (2).jpg,MS,yellow_rust,other_wheat_condition,0.925,True,other_wheat_condition,False,0.0008,0.0167,0.0575,0.925
+RAW/RAW/MS/1176.jpg,MS,yellow_rust,other_wheat_condition,0.9592,True,other_wheat_condition,False,0.0033,0.0244,0.0131,0.9592
+RAW/RAW/MS/469.jpg,MS,yellow_rust,other_wheat_condition,0.6622,False,ABSTAIN,False,0.0267,0.044,0.2671,0.6622
+RAW/RAW/MS/1072.jpg,MS,yellow_rust,other_wheat_condition,0.5569,False,ABSTAIN,False,0.0175,0.1065,0.3191,0.5569
+RAW/RAW/MS/199 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9164,True,other_wheat_condition,False,0.009,0.0154,0.0592,0.9164
+RAW/RAW/MS/145.jpg,MS,yellow_rust,other_wheat_condition,0.8386,True,other_wheat_condition,False,0.0103,0.0543,0.0967,0.8386
+RAW/RAW/MS/184 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9954,True,other_wheat_condition,False,0.0003,0.0017,0.0026,0.9954
+RAW/RAW/MS/83 (5).jpg,MS,yellow_rust,other_wheat_condition,0.9696,True,other_wheat_condition,False,0.0042,0.017,0.0092,0.9696
+RAW/RAW/MS/14 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9893,True,other_wheat_condition,False,0.0026,0.0047,0.0034,0.9893
+RAW/RAW/MS/55.jpg,MS,yellow_rust,other_wheat_condition,0.8936,True,other_wheat_condition,False,0.0025,0.0616,0.0424,0.8936
+RAW/RAW/MS/53 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9849,True,other_wheat_condition,False,0.0015,0.0055,0.0081,0.9849
+RAW/RAW/MS/23.jpg,MS,yellow_rust,other_wheat_condition,0.9724,True,other_wheat_condition,False,0.0015,0.0051,0.021,0.9724
+RAW/RAW/MS/1267.jpg,MS,yellow_rust,other_wheat_condition,0.9963,True,other_wheat_condition,False,0.0003,0.0005,0.0029,0.9963
+RAW/RAW/MS/65 (2).jpg,MS,yellow_rust,other_wheat_condition,0.947,True,other_wheat_condition,False,0.0053,0.0214,0.0263,0.947
+RAW/RAW/MS/26 (4).jpg,MS,yellow_rust,other_wheat_condition,0.8475,True,other_wheat_condition,False,0.0139,0.051,0.0875,0.8475
+RAW/RAW/MS/225 (2).jpg,MS,yellow_rust,other_wheat_condition,0.992,True,other_wheat_condition,False,0.0004,0.0019,0.0057,0.992
+RAW/RAW/MS/101 (3).jpg,MS,yellow_rust,other_wheat_condition,0.979,True,other_wheat_condition,False,0.0064,0.0012,0.0134,0.979
+RAW/RAW/MS/143 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8577,True,other_wheat_condition,False,0.0073,0.0135,0.1216,0.8577
+RAW/RAW/MS/37 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9712,True,other_wheat_condition,False,0.0069,0.0082,0.0137,0.9712
+RAW/RAW/MS/79 (4).jpg,MS,yellow_rust,other_wheat_condition,0.963,True,other_wheat_condition,False,0.0014,0.0116,0.0241,0.963
+RAW/RAW/MS/783.jpg,MS,yellow_rust,other_wheat_condition,0.9768,True,other_wheat_condition,False,0.0016,0.0108,0.0108,0.9768
+RAW/RAW/MS/747.jpg,MS,yellow_rust,other_wheat_condition,0.7648,True,other_wheat_condition,False,0.0051,0.0045,0.2256,0.7648
+RAW/RAW/MS/262 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9482,True,other_wheat_condition,False,0.0121,0.025,0.0147,0.9482
+RAW/RAW/MS/264 (2).jpg,MS,yellow_rust,other_wheat_condition,0.947,True,other_wheat_condition,False,0.0079,0.0113,0.0338,0.947
+RAW/RAW/MS/864 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8746,True,other_wheat_condition,False,0.0141,0.0054,0.1059,0.8746
+RAW/RAW/MS/114 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9898,True,other_wheat_condition,False,0.0016,0.003,0.0056,0.9898
+RAW/RAW/MS/620 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9702,True,other_wheat_condition,False,0.0126,0.0058,0.0114,0.9702
+RAW/RAW/MS/742.jpg,MS,yellow_rust,other_wheat_condition,0.8586,True,other_wheat_condition,False,0.0087,0.0825,0.0502,0.8586
+RAW/RAW/MS/382.jpg,MS,yellow_rust,other_wheat_condition,0.9314,True,other_wheat_condition,False,0.0042,0.0155,0.0488,0.9314
+RAW/RAW/MS/110.jpg,MS,yellow_rust,other_wheat_condition,0.985,True,other_wheat_condition,False,0.0019,0.0065,0.0067,0.985
+RAW/RAW/MS/316 (2).jpg,MS,yellow_rust,other_wheat_condition,0.7153,False,ABSTAIN,False,0.0209,0.0091,0.2546,0.7153
+RAW/RAW/MS/893.jpg,MS,yellow_rust,other_wheat_condition,0.8531,True,other_wheat_condition,False,0.0534,0.0159,0.0776,0.8531
+RAW/RAW/MS/123.jpg,MS,yellow_rust,other_wheat_condition,0.8931,True,other_wheat_condition,False,0.0122,0.0096,0.0851,0.8931
+RAW/RAW/MS/142 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9018,True,other_wheat_condition,False,0.0116,0.0267,0.0598,0.9018
+RAW/RAW/MS/759 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8689,True,other_wheat_condition,False,0.0069,0.061,0.0631,0.8689
+RAW/RAW/MS/244 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8641,True,other_wheat_condition,False,0.0043,0.0068,0.1249,0.8641
+RAW/RAW/MS/1053.jpg,MS,yellow_rust,other_wheat_condition,0.6734,False,ABSTAIN,False,0.0026,0.0264,0.2976,0.6734
+RAW/RAW/MS/634.jpg,MS,yellow_rust,other_wheat_condition,0.9863,True,other_wheat_condition,False,0.0005,0.003,0.0101,0.9863
+RAW/RAW/MS/185.jpg,MS,yellow_rust,other_wheat_condition,0.9775,True,other_wheat_condition,False,0.0053,0.0068,0.0105,0.9775
+RAW/RAW/MS/45 (3).jpg,MS,yellow_rust,other_wheat_condition,0.8752,True,other_wheat_condition,False,0.0127,0.0219,0.0903,0.8752
+RAW/RAW/MS/122 (6).jpg,MS,yellow_rust,other_wheat_condition,0.9276,True,other_wheat_condition,False,0.0068,0.0103,0.0553,0.9276
+RAW/RAW/MS/657.jpg,MS,yellow_rust,other_wheat_condition,0.8681,True,other_wheat_condition,False,0.0147,0.0542,0.0631,0.8681
+RAW/RAW/MS/97 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8894,True,other_wheat_condition,False,0.009,0.0041,0.0975,0.8894
+RAW/RAW/MS/269.jpg,MS,yellow_rust,other_wheat_condition,0.953,True,other_wheat_condition,False,0.002,0.0095,0.0355,0.953
+RAW/RAW/MS/88 (5).jpg,MS,yellow_rust,other_wheat_condition,0.9886,True,other_wheat_condition,False,0.0003,0.0073,0.0038,0.9886
+RAW/RAW/MS/117 (6).jpg,MS,yellow_rust,other_wheat_condition,0.9823,True,other_wheat_condition,False,0.0044,0.0086,0.0048,0.9823
+RAW/RAW/MS/800.jpg,MS,yellow_rust,other_wheat_condition,0.9122,True,other_wheat_condition,False,0.0051,0.0091,0.0736,0.9122
+RAW/RAW/MS/88 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9693,True,other_wheat_condition,False,0.0036,0.0021,0.0251,0.9693
+RAW/RAW/MS/1155.jpg,MS,yellow_rust,other_wheat_condition,0.6625,False,ABSTAIN,False,0.0523,0.0401,0.2452,0.6625
+RAW/RAW/MS/118 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9969,True,other_wheat_condition,False,0.0003,0.0009,0.0019,0.9969
+RAW/RAW/MS/780.jpg,MS,yellow_rust,other_wheat_condition,0.987,True,other_wheat_condition,False,0.0027,0.0037,0.0066,0.987
+RAW/RAW/MS/550.jpg,MS,yellow_rust,other_wheat_condition,0.9192,True,other_wheat_condition,False,0.0034,0.0218,0.0556,0.9192
+RAW/RAW/MS/448.jpg,MS,yellow_rust,other_wheat_condition,0.962,True,other_wheat_condition,False,0.0021,0.0065,0.0294,0.962
+RAW/RAW/MS/426.jpg,MS,yellow_rust,other_wheat_condition,0.9096,True,other_wheat_condition,False,0.0032,0.0824,0.0048,0.9096
+RAW/RAW/MS/198 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8412,True,other_wheat_condition,False,0.0187,0.0241,0.116,0.8412
+RAW/RAW/MS/870.jpg,MS,yellow_rust,other_wheat_condition,0.9116,True,other_wheat_condition,False,0.0184,0.0053,0.0646,0.9116
+RAW/RAW/MS/1148.jpg,MS,yellow_rust,other_wheat_condition,0.9477,True,other_wheat_condition,False,0.0086,0.0285,0.0152,0.9477
+RAW/RAW/MS/137 (5).jpg,MS,yellow_rust,other_wheat_condition,0.9675,True,other_wheat_condition,False,0.0076,0.0074,0.0174,0.9675
+RAW/RAW/MS/47 (3).jpg,MS,yellow_rust,other_wheat_condition,0.916,True,other_wheat_condition,False,0.0053,0.0048,0.0738,0.916
+RAW/RAW/MS/96.jpg,MS,yellow_rust,other_wheat_condition,0.7895,True,other_wheat_condition,False,0.0094,0.1313,0.0699,0.7895
+RAW/RAW/MS/9 (5).jpg,MS,yellow_rust,other_wheat_condition,0.9076,True,other_wheat_condition,False,0.0069,0.0142,0.0713,0.9076
+RAW/RAW/MS/207 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9934,True,other_wheat_condition,False,0.0003,0.0035,0.0029,0.9934
+RAW/RAW/MS/1.jpg,MS,yellow_rust,other_wheat_condition,0.9933,True,other_wheat_condition,False,0.001,0.0031,0.0027,0.9933
+RAW/RAW/MS/360.jpg,MS,yellow_rust,other_wheat_condition,0.8307,True,other_wheat_condition,False,0.0092,0.0456,0.1145,0.8307
+RAW/RAW/MS/620.jpg,MS,yellow_rust,other_wheat_condition,0.986,True,other_wheat_condition,False,0.0011,0.0036,0.0093,0.986
+RAW/RAW/MS/68 (5).jpg,MS,yellow_rust,other_wheat_condition,0.8846,True,other_wheat_condition,False,0.037,0.0246,0.0539,0.8846
+RAW/RAW/MS/162 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9834,True,other_wheat_condition,False,0.0026,0.0057,0.0082,0.9834
+RAW/RAW/MS/122.jpg,MS,yellow_rust,other_wheat_condition,0.8973,True,other_wheat_condition,False,0.0089,0.0184,0.0754,0.8973
+RAW/RAW/MS/73 (3).jpg,MS,yellow_rust,other_wheat_condition,0.8872,True,other_wheat_condition,False,0.0036,0.0697,0.0394,0.8872
+RAW/RAW/MS/57 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9113,True,other_wheat_condition,False,0.0044,0.0457,0.0387,0.9113
+RAW/RAW/MS/178 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9334,True,other_wheat_condition,False,0.0063,0.0184,0.0419,0.9334
+RAW/RAW/MS/112 (6).jpg,MS,yellow_rust,other_wheat_condition,0.7029,False,ABSTAIN,False,0.0097,0.0362,0.2512,0.7029
+RAW/RAW/MS/700.jpg,MS,yellow_rust,other_wheat_condition,0.9752,True,other_wheat_condition,False,0.0027,0.0102,0.0119,0.9752
+RAW/RAW/MS/91.jpg,MS,yellow_rust,yellow_rust,0.4324,False,ABSTAIN,True,0.0186,0.4324,0.1193,0.4298
+RAW/RAW/MS/60 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9873,True,other_wheat_condition,False,0.001,0.0021,0.0096,0.9873
+RAW/RAW/MS/107.jpg,MS,yellow_rust,other_wheat_condition,0.926,True,other_wheat_condition,False,0.0138,0.0199,0.0403,0.926
+RAW/RAW/MS/214 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9439,True,other_wheat_condition,False,0.0015,0.0042,0.0505,0.9439
+RAW/RAW/MS/12 (4).jpg,MS,yellow_rust,other_wheat_condition,0.958,True,other_wheat_condition,False,0.0104,0.0134,0.0182,0.958
+RAW/RAW/MS/20.jpg,MS,yellow_rust,other_wheat_condition,0.8966,True,other_wheat_condition,False,0.0053,0.0438,0.0543,0.8966
+RAW/RAW/MS/152 (3).jpg,MS,yellow_rust,other_wheat_condition,0.5989,False,ABSTAIN,False,0.0063,0.0157,0.379,0.5989
+RAW/RAW/MS/210.jpg,MS,yellow_rust,other_wheat_condition,0.8668,True,other_wheat_condition,False,0.0028,0.1147,0.0157,0.8668
+RAW/RAW/MS/17 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9241,True,other_wheat_condition,False,0.0341,0.0114,0.0304,0.9241
+RAW/RAW/MS/525 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9465,True,other_wheat_condition,False,0.0276,0.009,0.0169,0.9465
+RAW/RAW/MS/984.jpg,MS,yellow_rust,other_wheat_condition,0.9959,True,other_wheat_condition,False,0.0006,0.002,0.0015,0.9959
+RAW/RAW/MS/115 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9684,True,other_wheat_condition,False,0.0057,0.0063,0.0196,0.9684
+RAW/RAW/MS/86.jpg,MS,yellow_rust,other_wheat_condition,0.9499,True,other_wheat_condition,False,0.0032,0.006,0.0409,0.9499
+RAW/RAW/MS/504.jpg,MS,yellow_rust,other_wheat_condition,0.9238,True,other_wheat_condition,False,0.0373,0.0073,0.0317,0.9238
+RAW/RAW/MS/789 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8792,True,other_wheat_condition,False,0.008,0.0713,0.0415,0.8792
+RAW/RAW/MS/471.jpg,MS,yellow_rust,other_wheat_condition,0.9466,True,other_wheat_condition,False,0.0049,0.0248,0.0238,0.9466
+RAW/RAW/MS/237 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9767,True,other_wheat_condition,False,0.0022,0.0112,0.0098,0.9767
+RAW/RAW/MS/272.jpg,MS,yellow_rust,other_wheat_condition,0.9711,True,other_wheat_condition,False,0.0016,0.0062,0.0211,0.9711
+RAW/RAW/MS/182 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9372,True,other_wheat_condition,False,0.0116,0.0124,0.0388,0.9372
+RAW/RAW/MS/941.jpg,MS,yellow_rust,other_wheat_condition,0.8787,True,other_wheat_condition,False,0.0022,0.0119,0.1071,0.8787
+RAW/RAW/MS/29.jpg,MS,yellow_rust,other_wheat_condition,0.9845,True,other_wheat_condition,False,0.0019,0.0048,0.0089,0.9845
+RAW/RAW/MS/111 (7).jpg,MS,yellow_rust,other_wheat_condition,0.9677,True,other_wheat_condition,False,0.0031,0.0053,0.024,0.9677
+RAW/RAW/MS/386.jpg,MS,yellow_rust,other_wheat_condition,0.9826,True,other_wheat_condition,False,0.004,0.0059,0.0075,0.9826
+RAW/RAW/MS/83.jpg,MS,yellow_rust,other_wheat_condition,0.642,False,ABSTAIN,False,0.0555,0.0523,0.2501,0.642
+RAW/RAW/MS/256 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8681,True,other_wheat_condition,False,0.0149,0.0021,0.115,0.8681
+RAW/RAW/MS/101 (6).jpg,MS,yellow_rust,other_wheat_condition,0.5887,False,ABSTAIN,False,0.0572,0.042,0.312,0.5887
+RAW/RAW/MS/12 (5).jpg,MS,yellow_rust,other_wheat_condition,0.9431,True,other_wheat_condition,False,0.0043,0.0187,0.034,0.9431
+RAW/RAW/MS/111 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9969,True,other_wheat_condition,False,0.0004,0.0021,0.0007,0.9969
+RAW/RAW/MS/153 (5).jpg,MS,yellow_rust,other_wheat_condition,0.994,True,other_wheat_condition,False,0.0004,0.0042,0.0013,0.994
+RAW/RAW/MS/507 (2).jpg,MS,yellow_rust,other_wheat_condition,0.7679,True,other_wheat_condition,False,0.0205,0.0928,0.1188,0.7679
+RAW/RAW/MS/1356.jpg,MS,yellow_rust,other_wheat_condition,0.9269,True,other_wheat_condition,False,0.0077,0.0045,0.0609,0.9269
+RAW/RAW/MS/884.jpg,MS,yellow_rust,other_wheat_condition,0.9615,True,other_wheat_condition,False,0.0028,0.0178,0.0178,0.9615
+RAW/RAW/MS/144 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8238,True,other_wheat_condition,False,0.0033,0.1086,0.0643,0.8238
+RAW/RAW/MS/794.jpg,MS,yellow_rust,other_wheat_condition,0.9403,True,other_wheat_condition,False,0.0068,0.0201,0.0328,0.9403
+RAW/RAW/MS/35 (4).jpg,MS,yellow_rust,other_wheat_condition,0.7487,False,ABSTAIN,False,0.0177,0.0251,0.2085,0.7487
+RAW/RAW/MS/70 (5).jpg,MS,yellow_rust,other_wheat_condition,0.901,True,other_wheat_condition,False,0.0095,0.014,0.0756,0.901
+RAW/RAW/MS/65 (5).jpg,MS,yellow_rust,other_wheat_condition,0.7278,False,ABSTAIN,False,0.0067,0.0765,0.1889,0.7278
+RAW/RAW/MS/727 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9653,True,other_wheat_condition,False,0.0052,0.0133,0.0162,0.9653
+RAW/RAW/MS/727.jpg,MS,yellow_rust,other_wheat_condition,0.8034,True,other_wheat_condition,False,0.0055,0.1046,0.0865,0.8034
+RAW/RAW/MS/146 (3).jpg,MS,yellow_rust,other_wheat_condition,0.5099,False,ABSTAIN,False,0.0047,0.014,0.4713,0.5099
+RAW/RAW/MS/98 (3).jpg,MS,yellow_rust,other_wheat_condition,0.8403,True,other_wheat_condition,False,0.0131,0.0185,0.1281,0.8403
+RAW/RAW/MS/93 (5).jpg,MS,yellow_rust,other_wheat_condition,0.9473,True,other_wheat_condition,False,0.0125,0.0112,0.029,0.9473
+RAW/RAW/MS/445.jpg,MS,yellow_rust,other_wheat_condition,0.8552,True,other_wheat_condition,False,0.0033,0.0427,0.0988,0.8552
+RAW/RAW/MS/737.jpg,MS,yellow_rust,other_wheat_condition,0.8612,True,other_wheat_condition,False,0.0112,0.0472,0.0804,0.8612
+RAW/RAW/MS/114 (5).jpg,MS,yellow_rust,other_wheat_condition,0.9825,True,other_wheat_condition,False,0.0028,0.0047,0.01,0.9825
+RAW/RAW/MS/182.jpg,MS,yellow_rust,other_wheat_condition,0.9346,True,other_wheat_condition,False,0.0035,0.0043,0.0577,0.9346
+RAW/RAW/MS/89 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9773,True,other_wheat_condition,False,0.0023,0.0011,0.0193,0.9773
+RAW/RAW/MS/216 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9017,True,other_wheat_condition,False,0.0194,0.0169,0.0619,0.9017
+RAW/RAW/MS/565 (2).jpg,MS,yellow_rust,other_wheat_condition,0.7043,False,ABSTAIN,False,0.0248,0.0125,0.2583,0.7043
+RAW/RAW/MS/668.jpg,MS,yellow_rust,other_wheat_condition,0.9487,True,other_wheat_condition,False,0.002,0.0284,0.0209,0.9487
+RAW/RAW/MS/572 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9784,True,other_wheat_condition,False,0.003,0.0061,0.0125,0.9784
+RAW/RAW/MS/107 (6).jpg,MS,yellow_rust,other_wheat_condition,0.9578,True,other_wheat_condition,False,0.0086,0.0026,0.031,0.9578
+RAW/RAW/MS/383.jpg,MS,yellow_rust,other_wheat_condition,0.9816,True,other_wheat_condition,False,0.0024,0.0092,0.0068,0.9816
+RAW/RAW/MS/179.jpg,MS,yellow_rust,other_wheat_condition,0.9622,True,other_wheat_condition,False,0.0016,0.0128,0.0233,0.9622
+RAW/RAW/MS/147.jpg,MS,yellow_rust,other_wheat_condition,0.9543,True,other_wheat_condition,False,0.0031,0.0036,0.039,0.9543
+RAW/RAW/MS/643 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8991,True,other_wheat_condition,False,0.0126,0.009,0.0793,0.8991
+RAW/RAW/MS/481.jpg,MS,yellow_rust,other_wheat_condition,0.9599,True,other_wheat_condition,False,0.0007,0.004,0.0354,0.9599
+RAW/RAW/MS/158 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9721,True,other_wheat_condition,False,0.005,0.004,0.0189,0.9721
+RAW/RAW/MS/4 (4).jpg,MS,yellow_rust,septoria,0.8188,True,septoria,False,0.0057,0.0072,0.8188,0.1683
+RAW/RAW/MS/201 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9087,True,other_wheat_condition,False,0.0078,0.0193,0.0642,0.9087
+RAW/RAW/MS/177.jpg,MS,yellow_rust,other_wheat_condition,0.6564,False,ABSTAIN,False,0.0364,0.0352,0.272,0.6564
+RAW/RAW/MS/69 (5).jpg,MS,yellow_rust,other_wheat_condition,0.7882,True,other_wheat_condition,False,0.0268,0.0276,0.1574,0.7882
+RAW/RAW/MS/1348.jpg,MS,yellow_rust,other_wheat_condition,0.9088,True,other_wheat_condition,False,0.006,0.0143,0.0708,0.9088
+RAW/RAW/MS/152 (6).jpg,MS,yellow_rust,other_wheat_condition,0.547,False,ABSTAIN,False,0.0073,0.059,0.3868,0.547
+RAW/RAW/MS/316.jpg,MS,yellow_rust,other_wheat_condition,0.6822,False,ABSTAIN,False,0.0189,0.0061,0.2928,0.6822
+RAW/RAW/MS/66.jpg,MS,yellow_rust,other_wheat_condition,0.9796,True,other_wheat_condition,False,0.0013,0.0015,0.0177,0.9796
+RAW/RAW/MS/57 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8629,True,other_wheat_condition,False,0.0087,0.0093,0.1191,0.8629
+RAW/RAW/MS/176 (2).jpg,MS,yellow_rust,other_wheat_condition,0.926,True,other_wheat_condition,False,0.0212,0.0186,0.0343,0.926
+RAW/RAW/MS/543.jpg,MS,yellow_rust,other_wheat_condition,0.7741,True,other_wheat_condition,False,0.0027,0.0243,0.1989,0.7741
+RAW/RAW/MS/680.jpg,MS,yellow_rust,other_wheat_condition,0.5596,False,ABSTAIN,False,0.046,0.0514,0.343,0.5596
+RAW/RAW/MS/29 (4).jpg,MS,yellow_rust,other_wheat_condition,0.8773,True,other_wheat_condition,False,0.0041,0.0408,0.0778,0.8773
+RAW/RAW/MS/130 (2).jpg,MS,yellow_rust,other_wheat_condition,0.7891,True,other_wheat_condition,False,0.0115,0.0331,0.1664,0.7891
+RAW/RAW/MS/151 (4).jpg,MS,yellow_rust,other_wheat_condition,0.8906,True,other_wheat_condition,False,0.0023,0.0046,0.1026,0.8906
+RAW/RAW/MS/91 (3).jpg,MS,yellow_rust,other_wheat_condition,0.9183,True,other_wheat_condition,False,0.0033,0.0311,0.0474,0.9183
+RAW/RAW/MS/711.jpg,MS,yellow_rust,other_wheat_condition,0.9506,True,other_wheat_condition,False,0.0011,0.0041,0.0442,0.9506
+RAW/RAW/MS/127.jpg,MS,yellow_rust,other_wheat_condition,0.939,True,other_wheat_condition,False,0.0032,0.0273,0.0305,0.939
+RAW/RAW/MS/375.jpg,MS,yellow_rust,other_wheat_condition,0.9465,True,other_wheat_condition,False,0.008,0.0215,0.024,0.9465
+RAW/RAW/MS/432.jpg,MS,yellow_rust,other_wheat_condition,0.9471,True,other_wheat_condition,False,0.0077,0.0279,0.0173,0.9471
+RAW/RAW/MS/537.jpg,MS,yellow_rust,other_wheat_condition,0.8128,True,other_wheat_condition,False,0.0013,0.0919,0.0941,0.8128
+RAW/RAW/MS/515 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9846,True,other_wheat_condition,False,0.0027,0.0092,0.0036,0.9846
+RAW/RAW/MS/109.jpg,MS,yellow_rust,other_wheat_condition,0.8024,True,other_wheat_condition,False,0.0045,0.1164,0.0767,0.8024
+RAW/RAW/MS/128 (3).jpg,MS,yellow_rust,other_wheat_condition,0.8322,True,other_wheat_condition,False,0.0019,0.0064,0.1595,0.8322
+RAW/RAW/MS/298.jpg,MS,yellow_rust,other_wheat_condition,0.9918,True,other_wheat_condition,False,0.0012,0.0042,0.0028,0.9918
+RAW/RAW/MS/8 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9364,True,other_wheat_condition,False,0.0032,0.0029,0.0576,0.9364
+RAW/RAW/MS/108 (4).jpg,MS,yellow_rust,other_wheat_condition,0.8744,True,other_wheat_condition,False,0.0054,0.0403,0.08,0.8744
+RAW/RAW/MS/62 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9966,True,other_wheat_condition,False,0.0003,0.0006,0.0025,0.9966
+RAW/RAW/MS/324.jpg,MS,yellow_rust,other_wheat_condition,0.9303,True,other_wheat_condition,False,0.0114,0.0118,0.0465,0.9303
+RAW/RAW/MS/898.jpg,MS,yellow_rust,other_wheat_condition,0.9537,True,other_wheat_condition,False,0.0021,0.0064,0.0378,0.9537
+RAW/RAW/MS/179 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8662,True,other_wheat_condition,False,0.0096,0.0179,0.1062,0.8662
+RAW/RAW/MS/66 (3).jpg,MS,yellow_rust,other_wheat_condition,0.7164,False,ABSTAIN,False,0.0217,0.045,0.2169,0.7164
+RAW/RAW/MS/93 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9852,True,other_wheat_condition,False,0.0033,0.0073,0.0041,0.9852
+RAW/RAW/MS/247.jpg,MS,yellow_rust,other_wheat_condition,0.7618,True,other_wheat_condition,False,0.0387,0.0587,0.1408,0.7618
+RAW/RAW/MS/126 (7).jpg,MS,yellow_rust,other_wheat_condition,0.7948,True,other_wheat_condition,False,0.0237,0.0145,0.167,0.7948
+RAW/RAW/MS/5.jpg,MS,yellow_rust,other_wheat_condition,0.9508,True,other_wheat_condition,False,0.0104,0.0192,0.0196,0.9508
+RAW/RAW/MS/820.jpg,MS,yellow_rust,other_wheat_condition,0.839,True,other_wheat_condition,False,0.004,0.0193,0.1376,0.839
+RAW/RAW/MS/15.jpg,MS,yellow_rust,other_wheat_condition,0.9739,True,other_wheat_condition,False,0.0043,0.0114,0.0105,0.9739
+RAW/RAW/MS/520.jpg,MS,yellow_rust,other_wheat_condition,0.8591,True,other_wheat_condition,False,0.0032,0.0157,0.122,0.8591
+RAW/RAW/MS/481 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9675,True,other_wheat_condition,False,0.004,0.013,0.0155,0.9675
+RAW/RAW/MS/647.jpg,MS,yellow_rust,other_wheat_condition,0.7405,False,ABSTAIN,False,0.0083,0.0164,0.2347,0.7405
+RAW/RAW/MS/1156.jpg,MS,yellow_rust,other_wheat_condition,0.7723,True,other_wheat_condition,False,0.0682,0.014,0.1454,0.7723
+RAW/RAW/MS/102 (4).jpg,MS,yellow_rust,other_wheat_condition,0.8205,True,other_wheat_condition,False,0.0107,0.0144,0.1544,0.8205
+RAW/RAW/MS/167 (4).jpg,MS,yellow_rust,other_wheat_condition,0.8148,True,other_wheat_condition,False,0.0028,0.0067,0.1757,0.8148
+RAW/RAW/MS/380 (2).jpg,MS,yellow_rust,other_wheat_condition,0.8522,True,other_wheat_condition,False,0.0455,0.0076,0.0947,0.8522
+RAW/RAW/MS/156.jpg,MS,yellow_rust,other_wheat_condition,0.8631,True,other_wheat_condition,False,0.0022,0.0673,0.0673,0.8631
+RAW/RAW/MS/73 (6).jpg,MS,yellow_rust,other_wheat_condition,0.9289,True,other_wheat_condition,False,0.0086,0.0029,0.0596,0.9289
+RAW/RAW/MS/183.jpg,MS,yellow_rust,other_wheat_condition,0.9922,True,other_wheat_condition,False,0.0015,0.0033,0.003,0.9922
+RAW/RAW/MS/124.jpg,MS,yellow_rust,other_wheat_condition,0.9892,True,other_wheat_condition,False,0.0012,0.0052,0.0043,0.9892
+RAW/RAW/MS/100 (4).jpg,MS,yellow_rust,other_wheat_condition,0.9007,True,other_wheat_condition,False,0.0079,0.0216,0.0698,0.9007
+RAW/RAW/MS/763.jpg,MS,yellow_rust,other_wheat_condition,0.8814,True,other_wheat_condition,False,0.0426,0.0268,0.0493,0.8814
+RAW/RAW/MS/208 (2).jpg,MS,yellow_rust,other_wheat_condition,0.9635,True,other_wheat_condition,False,0.0012,0.0203,0.0149,0.9635
+RAW/RAW/MS/118 (6).jpg,MS,yellow_rust,other_wheat_condition,0.993,True,other_wheat_condition,False,0.0009,0.0019,0.0043,0.993
+RAW/RAW/MS/579.jpg,MS,yellow_rust,other_wheat_condition,0.9984,True,other_wheat_condition,False,0.0002,0.0007,0.0007,0.9984
+RAW/RAW/S/104 (2).jpg,S,yellow_rust,other_wheat_condition,0.9657,True,other_wheat_condition,False,0.0005,0.0139,0.0198,0.9657
+RAW/RAW/S/1314.jpg,S,yellow_rust,other_wheat_condition,0.9447,True,other_wheat_condition,False,0.0012,0.0449,0.0092,0.9447
+RAW/RAW/S/1183.jpg,S,yellow_rust,other_wheat_condition,0.9747,True,other_wheat_condition,False,0.0026,0.0096,0.0131,0.9747
+RAW/RAW/S/21 (3).jpg,S,yellow_rust,other_wheat_condition,0.9933,True,other_wheat_condition,False,0.0008,0.0047,0.0012,0.9933
+RAW/RAW/S/210.jpg,S,yellow_rust,other_wheat_condition,0.9849,True,other_wheat_condition,False,0.0021,0.0098,0.0031,0.9849
+RAW/RAW/S/169 (5).jpg,S,yellow_rust,other_wheat_condition,0.9583,True,other_wheat_condition,False,0.0036,0.0293,0.0088,0.9583
+RAW/RAW/S/56 (5).jpg,S,yellow_rust,other_wheat_condition,0.9509,True,other_wheat_condition,False,0.003,0.0111,0.0349,0.9509
+RAW/RAW/S/69.jpg,S,yellow_rust,other_wheat_condition,0.9442,True,other_wheat_condition,False,0.0056,0.0263,0.0238,0.9442
+RAW/RAW/S/170 (2).jpg,S,yellow_rust,other_wheat_condition,0.9972,True,other_wheat_condition,False,0.0003,0.0014,0.0011,0.9972
+RAW/RAW/S/78 (3).jpg,S,yellow_rust,other_wheat_condition,0.9534,True,other_wheat_condition,False,0.0079,0.03,0.0086,0.9534
+RAW/RAW/S/256 (2).jpg,S,yellow_rust,other_wheat_condition,0.9903,True,other_wheat_condition,False,0.001,0.0061,0.0026,0.9903
+RAW/RAW/S/510 (2).jpg,S,yellow_rust,other_wheat_condition,0.9308,True,other_wheat_condition,False,0.0021,0.0222,0.0449,0.9308
+RAW/RAW/S/513.jpg,S,yellow_rust,other_wheat_condition,0.8933,True,other_wheat_condition,False,0.0037,0.0585,0.0445,0.8933
+RAW/RAW/S/865.jpg,S,yellow_rust,other_wheat_condition,0.9561,True,other_wheat_condition,False,0.0023,0.0196,0.022,0.9561
+RAW/RAW/S/1032.jpg,S,yellow_rust,other_wheat_condition,0.9848,True,other_wheat_condition,False,0.0013,0.0134,0.0005,0.9848
+RAW/RAW/S/1058.jpg,S,yellow_rust,other_wheat_condition,0.9652,True,other_wheat_condition,False,0.0028,0.0297,0.0022,0.9652
+RAW/RAW/S/109.jpg,S,yellow_rust,other_wheat_condition,0.9972,True,other_wheat_condition,False,0.0003,0.0018,0.0006,0.9972
+RAW/RAW/S/85 (3).jpg,S,yellow_rust,other_wheat_condition,0.9814,True,other_wheat_condition,False,0.0053,0.0083,0.005,0.9814
+RAW/RAW/S/223 (2).jpg,S,yellow_rust,other_wheat_condition,0.9695,True,other_wheat_condition,False,0.0024,0.0232,0.0049,0.9695
+RAW/RAW/S/258.jpg,S,yellow_rust,other_wheat_condition,0.9929,True,other_wheat_condition,False,0.0013,0.0037,0.0021,0.9929
+RAW/RAW/S/1336.jpg,S,yellow_rust,other_wheat_condition,0.9554,True,other_wheat_condition,False,0.009,0.0069,0.0286,0.9554
+RAW/RAW/S/241 (2).jpg,S,yellow_rust,other_wheat_condition,0.9883,True,other_wheat_condition,False,0.0019,0.0072,0.0026,0.9883
+RAW/RAW/S/637.jpg,S,yellow_rust,other_wheat_condition,0.9731,True,other_wheat_condition,False,0.0026,0.0064,0.0178,0.9731
+RAW/RAW/S/23 (2).jpg,S,yellow_rust,other_wheat_condition,0.9959,True,other_wheat_condition,False,0.0002,0.0029,0.001,0.9959
+RAW/RAW/S/165.jpg,S,yellow_rust,other_wheat_condition,0.9355,True,other_wheat_condition,False,0.0176,0.0256,0.0212,0.9355
+RAW/RAW/S/210 (3).jpg,S,yellow_rust,other_wheat_condition,0.9877,True,other_wheat_condition,False,0.0016,0.0086,0.002,0.9877
+RAW/RAW/S/166 (3).jpg,S,yellow_rust,other_wheat_condition,0.9642,True,other_wheat_condition,False,0.0113,0.0031,0.0215,0.9642
+RAW/RAW/S/594.jpg,S,yellow_rust,other_wheat_condition,0.9961,True,other_wheat_condition,False,0.0003,0.0026,0.001,0.9961
+RAW/RAW/S/37 (2).jpg,S,yellow_rust,other_wheat_condition,0.998,True,other_wheat_condition,False,0.0002,0.0017,0.0002,0.998
+RAW/RAW/S/91.jpg,S,yellow_rust,other_wheat_condition,0.7618,True,other_wheat_condition,False,0.0145,0.012,0.2116,0.7618
+RAW/RAW/S/985.jpg,S,yellow_rust,other_wheat_condition,0.8284,True,other_wheat_condition,False,0.0421,0.0293,0.1002,0.8284
+RAW/RAW/S/169 (7).jpg,S,yellow_rust,other_wheat_condition,0.9422,True,other_wheat_condition,False,0.0024,0.03,0.0255,0.9422
+RAW/RAW/S/95 (5).jpg,S,yellow_rust,other_wheat_condition,0.9852,True,other_wheat_condition,False,0.0012,0.0034,0.0102,0.9852
+RAW/RAW/S/108.jpg,S,yellow_rust,other_wheat_condition,0.9982,True,other_wheat_condition,False,0.0002,0.0015,0.0001,0.9982
+RAW/RAW/S/227.jpg,S,yellow_rust,other_wheat_condition,0.998,True,other_wheat_condition,False,0.0003,0.0004,0.0013,0.998
+RAW/RAW/S/1006.jpg,S,yellow_rust,other_wheat_condition,0.9844,True,other_wheat_condition,False,0.0007,0.0108,0.0042,0.9844
+RAW/RAW/S/99.jpg,S,yellow_rust,other_wheat_condition,0.9972,True,other_wheat_condition,False,0.0006,0.002,0.0002,0.9972
+RAW/RAW/S/648.jpg,S,yellow_rust,other_wheat_condition,0.9211,True,other_wheat_condition,False,0.0026,0.0236,0.0527,0.9211
+RAW/RAW/S/238.jpg,S,yellow_rust,other_wheat_condition,0.9928,True,other_wheat_condition,False,0.0013,0.0011,0.0048,0.9928
+RAW/RAW/S/1038.jpg,S,yellow_rust,other_wheat_condition,0.9504,True,other_wheat_condition,False,0.0056,0.0055,0.0385,0.9504
+RAW/RAW/S/10.jpg,S,yellow_rust,other_wheat_condition,0.9574,True,other_wheat_condition,False,0.0043,0.0339,0.0043,0.9574
+RAW/RAW/S/32 (3).jpg,S,yellow_rust,other_wheat_condition,0.9285,True,other_wheat_condition,False,0.0021,0.0353,0.0342,0.9285
+RAW/RAW/S/853.jpg,S,yellow_rust,other_wheat_condition,0.9725,True,other_wheat_condition,False,0.0047,0.0139,0.0089,0.9725
+RAW/RAW/S/8.jpg,S,yellow_rust,other_wheat_condition,0.9516,True,other_wheat_condition,False,0.0061,0.0045,0.0378,0.9516
+RAW/RAW/S/237.jpg,S,yellow_rust,other_wheat_condition,0.9821,True,other_wheat_condition,False,0.0029,0.0099,0.005,0.9821
+RAW/RAW/S/113.jpg,S,yellow_rust,other_wheat_condition,0.9724,True,other_wheat_condition,False,0.0014,0.0029,0.0233,0.9724
+RAW/RAW/S/929.jpg,S,yellow_rust,other_wheat_condition,0.9973,True,other_wheat_condition,False,0.0003,0.0017,0.0007,0.9973
+RAW/RAW/S/763.jpg,S,yellow_rust,other_wheat_condition,0.9836,True,other_wheat_condition,False,0.0015,0.0132,0.0017,0.9836
+RAW/RAW/S/349 (2).jpg,S,yellow_rust,other_wheat_condition,0.8972,True,other_wheat_condition,False,0.0027,0.018,0.0822,0.8972
+RAW/RAW/S/292 (2).jpg,S,yellow_rust,other_wheat_condition,0.9803,True,other_wheat_condition,False,0.0009,0.003,0.0158,0.9803
+RAW/RAW/S/803.jpg,S,yellow_rust,other_wheat_condition,0.9921,True,other_wheat_condition,False,0.0017,0.0042,0.002,0.9921
+RAW/RAW/S/32.jpg,S,yellow_rust,other_wheat_condition,0.9903,True,other_wheat_condition,False,0.0027,0.0066,0.0004,0.9903
+RAW/RAW/S/88.jpg,S,yellow_rust,other_wheat_condition,0.9689,True,other_wheat_condition,False,0.0109,0.0147,0.0055,0.9689
+RAW/RAW/S/603.jpg,S,yellow_rust,other_wheat_condition,0.9174,True,other_wheat_condition,False,0.0115,0.0395,0.0317,0.9174
+RAW/RAW/S/156.jpg,S,yellow_rust,other_wheat_condition,0.993,True,other_wheat_condition,False,0.0006,0.0032,0.0033,0.993
+RAW/RAW/S/965.jpg,S,yellow_rust,other_wheat_condition,0.9878,True,other_wheat_condition,False,0.0017,0.0073,0.0032,0.9878
+RAW/RAW/S/28 (3).jpg,S,yellow_rust,other_wheat_condition,0.9688,True,other_wheat_condition,False,0.0065,0.0066,0.0181,0.9688
+RAW/RAW/S/106.jpg,S,yellow_rust,other_wheat_condition,0.9416,True,other_wheat_condition,False,0.0027,0.0073,0.0483,0.9416
+RAW/RAW/S/301.jpg,S,yellow_rust,other_wheat_condition,0.8933,True,other_wheat_condition,False,0.0022,0.0171,0.0874,0.8933
+RAW/RAW/S/82 (2).jpg,S,yellow_rust,other_wheat_condition,0.936,True,other_wheat_condition,False,0.0063,0.0308,0.0269,0.936
+RAW/RAW/S/90 (5).jpg,S,yellow_rust,other_wheat_condition,0.926,True,other_wheat_condition,False,0.0052,0.0344,0.0344,0.926
+RAW/RAW/S/3 (4).jpg,S,yellow_rust,other_wheat_condition,0.9801,True,other_wheat_condition,False,0.0014,0.0144,0.0041,0.9801
+RAW/RAW/S/365.jpg,S,yellow_rust,other_wheat_condition,0.9766,True,other_wheat_condition,False,0.0046,0.0104,0.0083,0.9766
+RAW/RAW/S/217 (3).jpg,S,yellow_rust,other_wheat_condition,0.985,True,other_wheat_condition,False,0.0014,0.0115,0.0021,0.985
+RAW/RAW/S/92 (3).jpg,S,yellow_rust,other_wheat_condition,0.9351,True,other_wheat_condition,False,0.0059,0.0462,0.0128,0.9351
+RAW/RAW/S/234.jpg,S,yellow_rust,other_wheat_condition,0.9784,True,other_wheat_condition,False,0.0017,0.0163,0.0037,0.9784
+RAW/RAW/S/1169.jpg,S,yellow_rust,other_wheat_condition,0.8494,True,other_wheat_condition,False,0.0157,0.0207,0.1142,0.8494
+RAW/RAW/S/694.jpg,S,yellow_rust,other_wheat_condition,0.98,True,other_wheat_condition,False,0.0017,0.0171,0.0012,0.98
+RAW/RAW/S/1252.jpg,S,yellow_rust,other_wheat_condition,0.9979,True,other_wheat_condition,False,0.0002,0.0017,0.0002,0.9979
+RAW/RAW/S/102 (3).jpg,S,yellow_rust,other_wheat_condition,0.9457,True,other_wheat_condition,False,0.004,0.0111,0.0393,0.9457
+RAW/RAW/S/163 (2).jpg,S,yellow_rust,other_wheat_condition,0.968,True,other_wheat_condition,False,0.0035,0.0123,0.0162,0.968
+RAW/RAW/S/174.jpg,S,yellow_rust,other_wheat_condition,0.9785,True,other_wheat_condition,False,0.0047,0.0083,0.0085,0.9785
+RAW/RAW/S/1255.jpg,S,yellow_rust,other_wheat_condition,0.9858,True,other_wheat_condition,False,0.0005,0.0097,0.004,0.9858
+RAW/RAW/S/687.jpg,S,yellow_rust,other_wheat_condition,0.9987,True,other_wheat_condition,False,0.0002,0.001,0.0001,0.9987
+RAW/RAW/S/462.jpg,S,yellow_rust,other_wheat_condition,0.9888,True,other_wheat_condition,False,0.0005,0.0097,0.0009,0.9888
+RAW/RAW/S/900.jpg,S,yellow_rust,other_wheat_condition,0.9806,True,other_wheat_condition,False,0.0038,0.0062,0.0094,0.9806
+RAW/RAW/S/95 (2).jpg,S,yellow_rust,other_wheat_condition,0.9582,True,other_wheat_condition,False,0.0019,0.0386,0.0014,0.9582
+RAW/RAW/S/349.jpg,S,yellow_rust,other_wheat_condition,0.9986,True,other_wheat_condition,False,0.0001,0.0011,0.0002,0.9986
+RAW/RAW/S/932.jpg,S,yellow_rust,other_wheat_condition,0.9991,True,other_wheat_condition,False,0.0004,0.0005,0.0001,0.9991
+RAW/RAW/S/195.jpg,S,yellow_rust,other_wheat_condition,0.9934,True,other_wheat_condition,False,0.0011,0.0019,0.0036,0.9934
+RAW/RAW/S/112 (2).jpg,S,yellow_rust,other_wheat_condition,0.9139,True,other_wheat_condition,False,0.0116,0.055,0.0195,0.9139
+RAW/RAW/S/170 (5).jpg,S,yellow_rust,other_wheat_condition,0.715,False,ABSTAIN,False,0.0102,0.0589,0.216,0.715
+RAW/RAW/S/77 (5).jpg,S,yellow_rust,other_wheat_condition,0.9956,True,other_wheat_condition,False,0.0006,0.0031,0.0008,0.9956
+RAW/RAW/S/473.jpg,S,yellow_rust,other_wheat_condition,0.9266,True,other_wheat_condition,False,0.0008,0.0093,0.0633,0.9266
+RAW/RAW/S/254.jpg,S,yellow_rust,other_wheat_condition,0.9089,True,other_wheat_condition,False,0.0066,0.0154,0.0691,0.9089
+RAW/RAW/S/91 (3).jpg,S,yellow_rust,other_wheat_condition,0.9627,True,other_wheat_condition,False,0.0041,0.0323,0.001,0.9627
+RAW/RAW/S/460.jpg,S,yellow_rust,other_wheat_condition,0.9925,True,other_wheat_condition,False,0.002,0.0049,0.0006,0.9925
+RAW/RAW/S/102 (5).jpg,S,yellow_rust,other_wheat_condition,0.9412,True,other_wheat_condition,False,0.0043,0.0019,0.0527,0.9412
+RAW/RAW/S/554.jpg,S,yellow_rust,other_wheat_condition,0.9275,True,other_wheat_condition,False,0.0093,0.0408,0.0224,0.9275
+RAW/RAW/S/933.jpg,S,yellow_rust,other_wheat_condition,0.9949,True,other_wheat_condition,False,0.0016,0.0033,0.0001,0.9949
+RAW/RAW/S/230.jpg,S,yellow_rust,other_wheat_condition,0.9435,True,other_wheat_condition,False,0.0097,0.0057,0.0411,0.9435
+RAW/RAW/S/540.jpg,S,yellow_rust,other_wheat_condition,0.9858,True,other_wheat_condition,False,0.0015,0.0073,0.0054,0.9858
+RAW/RAW/S/1097.jpg,S,yellow_rust,other_wheat_condition,0.9797,True,other_wheat_condition,False,0.0011,0.0181,0.001,0.9797
+RAW/RAW/S/208.jpg,S,yellow_rust,other_wheat_condition,0.9987,True,other_wheat_condition,False,0.0009,0.0003,0.0001,0.9987
+RAW/RAW/S/358.jpg,S,yellow_rust,other_wheat_condition,0.9928,True,other_wheat_condition,False,0.0004,0.0039,0.0029,0.9928
+RAW/RAW/S/615.jpg,S,yellow_rust,other_wheat_condition,0.9643,True,other_wheat_condition,False,0.0052,0.0188,0.0117,0.9643
+RAW/RAW/S/1327.jpg,S,yellow_rust,other_wheat_condition,0.9576,True,other_wheat_condition,False,0.0063,0.0194,0.0168,0.9576
+RAW/RAW/S/357.jpg,S,yellow_rust,other_wheat_condition,0.9986,True,other_wheat_condition,False,0.0002,0.0009,0.0003,0.9986
+RAW/RAW/S/597.jpg,S,yellow_rust,other_wheat_condition,0.9865,True,other_wheat_condition,False,0.0016,0.0078,0.0041,0.9865
+RAW/RAW/S/274.jpg,S,yellow_rust,other_wheat_condition,0.9959,True,other_wheat_condition,False,0.0006,0.0026,0.0009,0.9959
+RAW/RAW/S/341.jpg,S,yellow_rust,other_wheat_condition,0.9731,True,other_wheat_condition,False,0.0034,0.0141,0.0094,0.9731
+RAW/RAW/S/399.jpg,S,yellow_rust,other_wheat_condition,0.9287,True,other_wheat_condition,False,0.008,0.0284,0.0349,0.9287
+RAW/RAW/S/2.jpg,S,yellow_rust,other_wheat_condition,0.9553,True,other_wheat_condition,False,0.0026,0.0241,0.0179,0.9553
+RAW/RAW/S/194.jpg,S,yellow_rust,other_wheat_condition,0.9922,True,other_wheat_condition,False,0.0011,0.0052,0.0015,0.9922
+RAW/RAW/S/162 (2).jpg,S,yellow_rust,other_wheat_condition,0.9722,True,other_wheat_condition,False,0.0048,0.0078,0.0152,0.9722
+RAW/RAW/S/115 (2).jpg,S,yellow_rust,other_wheat_condition,0.9962,True,other_wheat_condition,False,0.0004,0.0019,0.0016,0.9962
+RAW/RAW/S/309.jpg,S,yellow_rust,other_wheat_condition,0.9969,True,other_wheat_condition,False,0.0005,0.0025,0.0002,0.9969
+RAW/RAW/S/99 (5).jpg,S,yellow_rust,other_wheat_condition,0.9679,True,other_wheat_condition,False,0.0016,0.0061,0.0244,0.9679
+RAW/RAW/S/290.jpg,S,yellow_rust,other_wheat_condition,0.9695,True,other_wheat_condition,False,0.0016,0.0245,0.0044,0.9695
+RAW/RAW/S/773.jpg,S,yellow_rust,other_wheat_condition,0.9869,True,other_wheat_condition,False,0.0006,0.0095,0.0031,0.9869
+RAW/RAW/S/56.jpg,S,yellow_rust,other_wheat_condition,0.9839,True,other_wheat_condition,False,0.0016,0.0111,0.0034,0.9839
+RAW/RAW/S/522.jpg,S,yellow_rust,other_wheat_condition,0.9771,True,other_wheat_condition,False,0.0039,0.0171,0.0019,0.9771
+RAW/RAW/S/354.jpg,S,yellow_rust,other_wheat_condition,0.986,True,other_wheat_condition,False,0.0003,0.0126,0.0011,0.986
+RAW/RAW/S/562.jpg,S,yellow_rust,other_wheat_condition,0.9735,True,other_wheat_condition,False,0.0007,0.0217,0.0041,0.9735
+RAW/RAW/S/1124.jpg,S,yellow_rust,other_wheat_condition,0.899,True,other_wheat_condition,False,0.0051,0.0119,0.084,0.899
+RAW/RAW/S/596.jpg,S,yellow_rust,other_wheat_condition,0.997,True,other_wheat_condition,False,0.0001,0.0027,0.0002,0.997
+RAW/RAW/S/107.jpg,S,yellow_rust,other_wheat_condition,0.9917,True,other_wheat_condition,False,0.0012,0.0051,0.002,0.9917
+RAW/RAW/S/108 (2).jpg,S,yellow_rust,other_wheat_condition,0.9958,True,other_wheat_condition,False,0.0006,0.002,0.0017,0.9958
+RAW/RAW/S/269.jpg,S,yellow_rust,other_wheat_condition,0.9649,True,other_wheat_condition,False,0.0018,0.0155,0.0178,0.9649
+RAW/RAW/S/99 (2).jpg,S,yellow_rust,other_wheat_condition,0.9835,True,other_wheat_condition,False,0.0032,0.0093,0.004,0.9835
+RAW/RAW/S/13.jpg,S,yellow_rust,other_wheat_condition,0.7536,True,other_wheat_condition,False,0.0111,0.1527,0.0826,0.7536
+RAW/RAW/S/56 (6).jpg,S,yellow_rust,other_wheat_condition,0.9958,True,other_wheat_condition,False,0.0008,0.0033,0.0002,0.9958
+RAW/RAW/S/488 (3).jpg,S,yellow_rust,other_wheat_condition,0.9837,True,other_wheat_condition,False,0.0018,0.0128,0.0017,0.9837
+RAW/RAW/S/336.jpg,S,yellow_rust,other_wheat_condition,0.9976,True,other_wheat_condition,False,0.0004,0.0017,0.0003,0.9976
+RAW/RAW/S/668 (2).jpg,S,yellow_rust,other_wheat_condition,0.9902,True,other_wheat_condition,False,0.0009,0.0041,0.0048,0.9902
+RAW/RAW/S/691.jpg,S,yellow_rust,other_wheat_condition,0.9932,True,other_wheat_condition,False,0.0005,0.0057,0.0006,0.9932
+RAW/RAW/S/102 (2).jpg,S,yellow_rust,other_wheat_condition,0.9649,True,other_wheat_condition,False,0.001,0.0128,0.0214,0.9649
+RAW/RAW/S/1008.jpg,S,yellow_rust,other_wheat_condition,0.9946,True,other_wheat_condition,False,0.0013,0.0007,0.0033,0.9946
+RAW/RAW/S/146 (2).jpg,S,yellow_rust,other_wheat_condition,0.9111,True,other_wheat_condition,False,0.0073,0.0198,0.0618,0.9111
+RAW/RAW/S/1254.jpg,S,yellow_rust,other_wheat_condition,0.9604,True,other_wheat_condition,False,0.0018,0.0127,0.025,0.9604
+RAW/RAW/S/279 (2).jpg,S,yellow_rust,other_wheat_condition,0.9904,True,other_wheat_condition,False,0.0008,0.0073,0.0015,0.9904
+RAW/RAW/S/149 (3).jpg,S,yellow_rust,other_wheat_condition,0.9743,True,other_wheat_condition,False,0.0006,0.0221,0.003,0.9743
+RAW/RAW/S/200 (2).jpg,S,yellow_rust,other_wheat_condition,0.9531,True,other_wheat_condition,False,0.0018,0.0219,0.0232,0.9531
+RAW/RAW/S/35.jpg,S,yellow_rust,other_wheat_condition,0.9941,True,other_wheat_condition,False,0.001,0.0039,0.001,0.9941
+RAW/RAW/S/753.jpg,S,yellow_rust,other_wheat_condition,0.9644,True,other_wheat_condition,False,0.0018,0.018,0.0158,0.9644
+RAW/RAW/S/542.jpg,S,yellow_rust,other_wheat_condition,0.9398,True,other_wheat_condition,False,0.0146,0.01,0.0356,0.9398
+RAW/RAW/S/1261.jpg,S,yellow_rust,other_wheat_condition,0.972,True,other_wheat_condition,False,0.0024,0.0043,0.0213,0.972
+RAW/RAW/S/308.jpg,S,yellow_rust,other_wheat_condition,0.9754,True,other_wheat_condition,False,0.0006,0.0112,0.0127,0.9754
+RAW/RAW/S/61 (4).jpg,S,yellow_rust,other_wheat_condition,0.9782,True,other_wheat_condition,False,0.0071,0.0113,0.0034,0.9782
+RAW/RAW/S/84 (3).jpg,S,yellow_rust,other_wheat_condition,0.9724,True,other_wheat_condition,False,0.0017,0.0198,0.0061,0.9724
+RAW/RAW/S/225.jpg,S,yellow_rust,other_wheat_condition,0.9819,True,other_wheat_condition,False,0.0012,0.0163,0.0006,0.9819
+RAW/RAW/S/209.jpg,S,yellow_rust,other_wheat_condition,0.9947,True,other_wheat_condition,False,0.0025,0.0014,0.0015,0.9947
+RAW/RAW/S/128 (4).jpg,S,yellow_rust,other_wheat_condition,0.9803,True,other_wheat_condition,False,0.001,0.0109,0.0078,0.9803
+RAW/RAW/S/381.jpg,S,yellow_rust,other_wheat_condition,0.9965,True,other_wheat_condition,False,0.0003,0.0029,0.0003,0.9965
+RAW/RAW/S/424.jpg,S,yellow_rust,other_wheat_condition,0.9884,True,other_wheat_condition,False,0.0008,0.0067,0.0042,0.9884
+RAW/RAW/S/177 (3).jpg,S,yellow_rust,other_wheat_condition,0.99,True,other_wheat_condition,False,0.0023,0.0032,0.0045,0.99
+RAW/RAW/S/101 (4).jpg,S,yellow_rust,other_wheat_condition,0.9662,True,other_wheat_condition,False,0.0073,0.0072,0.0193,0.9662
+RAW/RAW/S/321.jpg,S,yellow_rust,other_wheat_condition,0.7546,True,other_wheat_condition,False,0.0033,0.0183,0.2238,0.7546
+RAW/RAW/S/1270.jpg,S,yellow_rust,other_wheat_condition,0.9732,True,other_wheat_condition,False,0.0012,0.025,0.0007,0.9732
+RAW/RAW/S/311.jpg,S,yellow_rust,other_wheat_condition,0.9674,True,other_wheat_condition,False,0.0015,0.024,0.0071,0.9674
+RAW/RAW/S/969.jpg,S,yellow_rust,septoria,0.5819,False,ABSTAIN,False,0.0134,0.1415,0.5819,0.2631
+RAW/RAW/S/1259.jpg,S,yellow_rust,other_wheat_condition,0.9769,True,other_wheat_condition,False,0.0019,0.0203,0.0009,0.9769
+RAW/RAW/S/100 (6).jpg,S,yellow_rust,other_wheat_condition,0.9905,True,other_wheat_condition,False,0.0009,0.0036,0.0049,0.9905
+RAW/RAW/S/760.jpg,S,yellow_rust,other_wheat_condition,0.8662,True,other_wheat_condition,False,0.0032,0.0117,0.119,0.8662
+RAW/RAW/S/70.jpg,S,yellow_rust,other_wheat_condition,0.9918,True,other_wheat_condition,False,0.0018,0.0042,0.0022,0.9918
+RAW/RAW/S/1245.jpg,S,yellow_rust,other_wheat_condition,0.9984,True,other_wheat_condition,False,0.0003,0.0012,0.0002,0.9984
+RAW/RAW/S/275.jpg,S,yellow_rust,other_wheat_condition,0.9944,True,other_wheat_condition,False,0.0018,0.0011,0.0027,0.9944
+RAW/RAW/S/1367.jpg,S,yellow_rust,other_wheat_condition,0.9642,True,other_wheat_condition,False,0.0206,0.005,0.0101,0.9642
+RAW/RAW/S/1381.jpg,S,yellow_rust,other_wheat_condition,0.9755,True,other_wheat_condition,False,0.004,0.0187,0.0019,0.9755
+RAW/RAW/S/80 (2).jpg,S,yellow_rust,other_wheat_condition,0.8969,True,other_wheat_condition,False,0.0041,0.0449,0.0541,0.8969
+RAW/RAW/S/209 (2).jpg,S,yellow_rust,other_wheat_condition,0.9948,True,other_wheat_condition,False,0.0014,0.0025,0.0014,0.9948
+RAW/RAW/S/1061.jpg,S,yellow_rust,other_wheat_condition,0.9981,True,other_wheat_condition,False,0.0004,0.0014,0.0001,0.9981
+RAW/RAW/S/1141.jpg,S,yellow_rust,other_wheat_condition,0.9746,True,other_wheat_condition,False,0.0081,0.0072,0.0101,0.9746
+RAW/RAW/S/179 (4).jpg,S,yellow_rust,other_wheat_condition,0.9901,True,other_wheat_condition,False,0.0012,0.0047,0.004,0.9901
+RAW/RAW/S/282.jpg,S,yellow_rust,other_wheat_condition,0.9968,True,other_wheat_condition,False,0.0004,0.002,0.0008,0.9968
+RAW/RAW/S/55.jpg,S,yellow_rust,other_wheat_condition,0.961,True,other_wheat_condition,False,0.0066,0.0097,0.0226,0.961
+RAW/RAW/S/340 (2).jpg,S,yellow_rust,other_wheat_condition,0.9746,True,other_wheat_condition,False,0.0022,0.006,0.0172,0.9746
+RAW/RAW/S/84 (4).jpg,S,yellow_rust,other_wheat_condition,0.8416,True,other_wheat_condition,False,0.0058,0.0139,0.1387,0.8416
+RAW/RAW/S/146.jpg,S,yellow_rust,other_wheat_condition,0.9576,True,other_wheat_condition,False,0.0036,0.017,0.0218,0.9576
+RAW/RAW/S/772.jpg,S,yellow_rust,other_wheat_condition,0.9941,True,other_wheat_condition,False,0.0003,0.0051,0.0006,0.9941
+RAW/RAW/S/930.jpg,S,yellow_rust,other_wheat_condition,0.9,True,other_wheat_condition,False,0.0114,0.0209,0.0677,0.9
+RAW/RAW/S/544.jpg,S,yellow_rust,other_wheat_condition,0.9907,True,other_wheat_condition,False,0.0009,0.0045,0.004,0.9907
+RAW/RAW/S/228.jpg,S,yellow_rust,other_wheat_condition,0.9961,True,other_wheat_condition,False,0.0005,0.0032,0.0002,0.9961
+RAW/RAW/S/1369.jpg,S,yellow_rust,other_wheat_condition,0.991,True,other_wheat_condition,False,0.0022,0.0033,0.0035,0.991
+RAW/RAW/S/4.jpg,S,yellow_rust,other_wheat_condition,0.9761,True,other_wheat_condition,False,0.0024,0.0198,0.0017,0.9761
+RAW/RAW/S/189 (2).jpg,S,yellow_rust,other_wheat_condition,0.9961,True,other_wheat_condition,False,0.0005,0.003,0.0003,0.9961
+RAW/RAW/S/116 (4).jpg,S,yellow_rust,other_wheat_condition,0.989,True,other_wheat_condition,False,0.0017,0.0088,0.0005,0.989
+RAW/RAW/S/97.jpg,S,yellow_rust,other_wheat_condition,0.9796,True,other_wheat_condition,False,0.0014,0.0163,0.0027,0.9796
+RAW/RAW/S/409.jpg,S,yellow_rust,other_wheat_condition,0.9275,True,other_wheat_condition,False,0.0029,0.0376,0.0319,0.9275
+RAW/RAW/S/151.jpg,S,yellow_rust,other_wheat_condition,0.9965,True,other_wheat_condition,False,0.0005,0.0025,0.0006,0.9965
+RAW/RAW/S/40.jpg,S,yellow_rust,other_wheat_condition,0.9736,True,other_wheat_condition,False,0.004,0.0084,0.0141,0.9736
+RAW/RAW/S/14.jpg,S,yellow_rust,other_wheat_condition,0.9277,True,other_wheat_condition,False,0.001,0.0195,0.0518,0.9277
+RAW/RAW/S/4 (2).jpg,S,yellow_rust,other_wheat_condition,0.9835,True,other_wheat_condition,False,0.0032,0.0078,0.0055,0.9835
+RAW/RAW/S/808.jpg,S,yellow_rust,other_wheat_condition,0.9671,True,other_wheat_condition,False,0.0038,0.0093,0.0198,0.9671
+RAW/RAW/S/188.jpg,S,yellow_rust,other_wheat_condition,0.9973,True,other_wheat_condition,False,0.0003,0.0018,0.0007,0.9973
+RAW/RAW/S/524.jpg,S,yellow_rust,other_wheat_condition,0.9947,True,other_wheat_condition,False,0.0006,0.0027,0.0019,0.9947
+RAW/RAW/S/115.jpg,S,yellow_rust,other_wheat_condition,0.9973,True,other_wheat_condition,False,0.0005,0.0012,0.0011,0.9973
+RAW/RAW/S/13 (2).jpg,S,yellow_rust,other_wheat_condition,0.9825,True,other_wheat_condition,False,0.0025,0.0087,0.0063,0.9825
+RAW/RAW/S/117 (2).jpg,S,yellow_rust,other_wheat_condition,0.9829,True,other_wheat_condition,False,0.0044,0.0114,0.0013,0.9829
+RAW/RAW/S/172 (5).jpg,S,yellow_rust,other_wheat_condition,0.988,True,other_wheat_condition,False,0.0022,0.0053,0.0045,0.988
+RAW/RAW/S/130.jpg,S,yellow_rust,other_wheat_condition,0.9906,True,other_wheat_condition,False,0.0007,0.0072,0.0015,0.9906
+RAW/RAW/S/219.jpg,S,yellow_rust,other_wheat_condition,0.9906,True,other_wheat_condition,False,0.0005,0.0084,0.0005,0.9906
+RAW/RAW/S/182.jpg,S,yellow_rust,other_wheat_condition,0.9735,True,other_wheat_condition,False,0.0083,0.011,0.0072,0.9735
+RAW/RAW/S/1017.jpg,S,yellow_rust,other_wheat_condition,0.989,True,other_wheat_condition,False,0.001,0.0076,0.0024,0.989
+RAW/RAW/S/381 (2).jpg,S,yellow_rust,other_wheat_condition,0.9708,True,other_wheat_condition,False,0.0042,0.0081,0.0169,0.9708
+RAW/RAW/S/124.jpg,S,yellow_rust,other_wheat_condition,0.9901,True,other_wheat_condition,False,0.0012,0.0066,0.0021,0.9901
+RAW/RAW/S/166 (2).jpg,S,yellow_rust,other_wheat_condition,0.9644,True,other_wheat_condition,False,0.0066,0.0209,0.0081,0.9644
+RAW/RAW/S/216 (2).jpg,S,yellow_rust,other_wheat_condition,0.9906,True,other_wheat_condition,False,0.0043,0.0018,0.0034,0.9906
+RAW/RAW/S/337 (2).jpg,S,yellow_rust,other_wheat_condition,0.9886,True,other_wheat_condition,False,0.0016,0.0054,0.0044,0.9886
+RAW/RAW/S/401 (2).jpg,S,yellow_rust,other_wheat_condition,0.8947,True,other_wheat_condition,False,0.0098,0.0219,0.0736,0.8947

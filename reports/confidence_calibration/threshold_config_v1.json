@@ -1,0 +1,15 @@
+{
+  "model": "convnext_tiny_kaggle_four_class_v1",
+  "classes": [
+    "healthy",
+    "yellow_rust",
+    "septoria",
+    "other_wheat_condition"
+  ],
+  "confidence_threshold": 0.75,
+  "ece_percent": 0.407,
+  "test_set_accuracy": 97.0,
+  "test_set_answered_accuracy": 98.73,
+  "test_set_coverage": 95.63,
+  "abstention_message": "\u26a0\ufe0f Result Uncertain. The model is not confident enough to make a reliable prediction. Please retake the photo in better lighting or consult an agricultural expert."
+}
